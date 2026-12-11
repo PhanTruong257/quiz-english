@@ -42,6 +42,60 @@ function speakWord(term?: string) {
   window.speechSynthesis.speak(utter);
 }
 
+let sharedAudioCtx: AudioContext | null = null;
+
+function playFeedbackSound(isCorrect: boolean) {
+  if (typeof window === "undefined") return;
+  try {
+    const AudioCtx =
+      window.AudioContext ||
+      (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+    if (!AudioCtx) return;
+    if (!sharedAudioCtx) sharedAudioCtx = new AudioCtx();
+    if (sharedAudioCtx.state === "suspended") {
+      sharedAudioCtx.resume();
+    }
+    const ctx = sharedAudioCtx;
+    const now = ctx.currentTime;
+
+    if (isCorrect) {
+      // Cheerful "ting-ting!" ascending bell chime (C6 -> E6)
+      [
+        { freq: 1046.5, start: 0, dur: 0.14 },
+        { freq: 1318.5, start: 0.09, dur: 0.24 },
+      ].forEach(({ freq, start, dur }) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(freq, now + start);
+        gain.gain.setValueAtTime(0.001, now + start);
+        gain.gain.exponentialRampToValueAtTime(0.22, now + start + 0.015);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + start + dur);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now + start);
+        osc.stop(now + start + dur);
+      });
+    } else {
+      // Gentle low descending error tone
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(220, now);
+      osc.frequency.exponentialRampToValueAtTime(140, now + 0.22);
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.exponentialRampToValueAtTime(0.24, now + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.25);
+    }
+  } catch {
+    // ignore audio errors
+  }
+}
+
 interface Props {
   dataset: VocabDataset;
 }
@@ -208,6 +262,7 @@ export default function VocabQuizApp({ dataset }: Props) {
       setSelectedIdx(idx);
       const isCorrect = options[idx]?.stt === currentItem.stt;
       recordResult(currentItem.stt, isCorrect);
+      if (autoSpeak) playFeedbackSound(isCorrect);
 
       if (isCorrect) {
         setCorrectItems((prev) => [...prev, currentItem]);
@@ -216,9 +271,11 @@ export default function VocabQuizApp({ dataset }: Props) {
         setWrongItems((prev) => [...prev, currentItem]);
         setStreak(0);
       }
-      if (mode === "vi2en") speakWord(currentItem.term);
+      if (mode === "vi2en") {
+        setTimeout(() => speakWord(currentItem.term), autoSpeak ? 240 : 0);
+      }
     },
-    [selectedIdx, currentItem, options, recordResult, mode]
+    [selectedIdx, currentItem, options, recordResult, mode, autoSpeak]
   );
 
   const goNext = useCallback(() => {
@@ -290,7 +347,7 @@ export default function VocabQuizApp({ dataset }: Props) {
   }, [allItems, searchText, browsePart]);
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-6 pb-16">
+    <div className="mx-auto max-w-3xl px-3 py-4 pb-28 sm:px-4 sm:py-6 sm:pb-16">
       {/* Header */}
       <header className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <div>
@@ -579,13 +636,13 @@ export default function VocabQuizApp({ dataset }: Props) {
 
       {/* QUIZ TAB - RUNNING */}
       {tab === "quiz" && view === "running" && currentItem && (
-        <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/60">
-          <div className="mb-3 flex items-center justify-between text-sm text-slate-500">
+        <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-lg shadow-slate-200/60 sm:p-6">
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-sm text-slate-500">
             <span>
               Câu <strong className="text-slate-900">{currentIdx + 1}</strong> /{" "}
               {sessionItems.length}
             </span>
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-2 sm:gap-3">
               {streak >= 2 && (
                 <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-700 ring-1 ring-amber-200">
                   <Flame className="h-3.5 w-3.5" /> {streak} chuỗi
@@ -596,18 +653,18 @@ export default function VocabQuizApp({ dataset }: Props) {
               </span>
               <button
                 onClick={() => setAutoSpeak((v) => !v)}
-                className={`rounded-lg border px-2.5 py-1 text-xs font-medium transition ${
+                className={`rounded-lg border px-2.5 py-1.5 text-xs font-medium transition ${
                   autoSpeak
                     ? "border-indigo-200 bg-indigo-50 text-indigo-700"
                     : "border-slate-200 bg-slate-50 text-slate-500"
                 }`}
-                title="Bật/tắt tự động phát âm khi chuyển câu"
+                title="Bật/tắt âm thanh (tự đọc từ & tiếng đúng/sai)"
               >
-                🔊 Tự đọc: {autoSpeak ? "BẬT" : "TẮT"}
+                🔊 Âm thanh: {autoSpeak ? "BẬT" : "TẮT"}
               </button>
               <button
                 onClick={() => setView("setup")}
-                className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-600 hover:border-slate-300 hover:text-slate-900"
+                className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs font-medium text-slate-600 hover:border-slate-300 hover:text-slate-900"
               >
                 Thoát
               </button>
@@ -678,19 +735,21 @@ export default function VocabQuizApp({ dataset }: Props) {
                 )}
               </div>
 
-              <div className="grid grid-cols-2 gap-3">
-                <button
-                  onClick={() => handleFlashcardJudge(false)}
-                  className="rounded-xl bg-rose-600 py-3 font-semibold text-white transition hover:bg-rose-700"
-                >
-                  Chưa nhớ (Ôn lại)
-                </button>
-                <button
-                  onClick={() => handleFlashcardJudge(true)}
-                  className="rounded-xl bg-emerald-600 py-3 font-semibold text-white transition hover:bg-emerald-700"
-                >
-                  Đã nhớ
-                </button>
+              <div className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 p-3 backdrop-blur sm:static sm:border-0 sm:bg-transparent sm:p-0">
+                <div className="mx-auto grid max-w-3xl grid-cols-2 gap-3">
+                  <button
+                    onClick={() => handleFlashcardJudge(false)}
+                    className="rounded-xl bg-rose-600 py-3.5 text-sm font-semibold text-white transition active:scale-[0.98] hover:bg-rose-700 sm:py-3 sm:text-base"
+                  >
+                    Chưa nhớ (Ôn lại)
+                  </button>
+                  <button
+                    onClick={() => handleFlashcardJudge(true)}
+                    className="rounded-xl bg-emerald-600 py-3.5 text-sm font-semibold text-white transition active:scale-[0.98] hover:bg-emerald-700 sm:py-3 sm:text-base"
+                  >
+                    Đã nhớ
+                  </button>
+                </div>
               </div>
             </div>
           ) : (
@@ -740,58 +799,70 @@ export default function VocabQuizApp({ dataset }: Props) {
                       key={opt.stt}
                       disabled={selectedIdx !== null}
                       onClick={() => handleSelectOption(idx)}
-                      className={`flex items-start gap-3 rounded-xl border-2 px-4 py-3.5 text-left text-sm transition sm:text-base ${cls}`}
+                      className={`flex min-h-[54px] items-center gap-3 rounded-xl border-2 px-3.5 py-3.5 text-left text-[15px] transition active:scale-[0.99] sm:px-4 sm:text-base ${cls}`}
                     >
-                      <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-slate-200/80 text-xs font-bold text-slate-700">
+                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-slate-200/80 text-xs font-bold text-slate-700">
                         {idx + 1}
                       </span>
-                      <span>{label}</span>
+                      <span className="leading-snug">{label}</span>
                     </button>
                   );
                 })}
               </div>
 
               {selectedIdx !== null && (
-                <div
-                  className={`mt-5 rounded-xl border p-4 ${
-                    options[selectedIdx]?.stt === currentItem.stt
-                      ? "border-emerald-200 bg-emerald-50/60"
-                      : "border-rose-200 bg-rose-50/60"
-                  }`}
-                >
-                  <div className="mb-2 flex items-center justify-between gap-2">
-                    {options[selectedIdx]?.stt === currentItem.stt ? (
-                      <span className="inline-flex items-center gap-1.5 font-bold text-emerald-700">
-                        <CheckCircle2 className="h-5 w-5" /> Chính xác!
-                      </span>
-                    ) : (
-                      <span className="inline-flex items-center gap-1.5 font-bold text-rose-700">
-                        <XCircle className="h-5 w-5" /> Chưa đúng
-                      </span>
+                <>
+                  <div
+                    className={`mt-5 rounded-xl border p-4 ${
+                      options[selectedIdx]?.stt === currentItem.stt
+                        ? "border-emerald-200 bg-emerald-50/60"
+                        : "border-rose-200 bg-rose-50/60"
+                    }`}
+                  >
+                    <div className="mb-2 flex items-center justify-between gap-2">
+                      {options[selectedIdx]?.stt === currentItem.stt ? (
+                        <span className="inline-flex items-center gap-1.5 font-bold text-emerald-700">
+                          <CheckCircle2 className="h-5 w-5" /> Chính xác!
+                        </span>
+                      ) : (
+                        <span className="inline-flex items-center gap-1.5 font-bold text-rose-700">
+                          <XCircle className="h-5 w-5" /> Chưa đúng
+                        </span>
+                      )}
+                      <button
+                        onClick={goNext}
+                        className="hidden rounded-lg bg-indigo-600 px-4 py-1.5 text-sm font-semibold text-white hover:bg-indigo-700 sm:inline-flex"
+                      >
+                        Tiếp theo →
+                      </button>
+                    </div>
+                    <div className="text-sm">
+                      <strong className="text-slate-900">{currentItem.term}</strong>{" "}
+                      <span className="font-medium text-indigo-600">{currentItem.ipa}</span> —{" "}
+                      <span className="text-slate-800">{currentItem.meaning_vi}</span>
+                    </div>
+                    {currentItem.notes && (
+                      <div className="mt-2 whitespace-pre-line border-t border-slate-200 pt-2 text-xs text-slate-600 sm:text-sm">
+                        {currentItem.notes}
+                      </div>
                     )}
+                  </div>
+
+                  {/* Mobile sticky bottom Next button */}
+                  <div className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 p-3 backdrop-blur sm:hidden">
                     <button
                       onClick={goNext}
-                      className="rounded-lg bg-indigo-600 px-4 py-1.5 text-sm font-semibold text-white hover:bg-indigo-700"
+                      className="w-full rounded-xl bg-indigo-600 py-3.5 text-base font-semibold text-white shadow-md shadow-indigo-200 active:scale-[0.99]"
                     >
-                      Tiếp theo →
+                      {currentIdx + 1 >= sessionItems.length ? "Xem kết quả →" : "Câu tiếp theo →"}
                     </button>
                   </div>
-                  <div className="text-sm">
-                    <strong className="text-slate-900">{currentItem.term}</strong>{" "}
-                    <span className="font-medium text-indigo-600">{currentItem.ipa}</span> —{" "}
-                    <span className="text-slate-800">{currentItem.meaning_vi}</span>
-                  </div>
-                  {currentItem.notes && (
-                    <div className="mt-2 whitespace-pre-line border-t border-slate-200 pt-2 text-xs text-slate-600 sm:text-sm">
-                      {currentItem.notes}
-                    </div>
-                  )}
-                </div>
+                </>
               )}
             </div>
           )}
 
-          <p className="mt-4 text-center text-xs text-slate-400">
+          <p className="mt-4 hidden text-center text-xs text-slate-400 sm:block">
             Phím tắt: 1–4 chọn đáp án · Enter/Space sang câu tiếp · R nghe phát âm
           </p>
         </section>
