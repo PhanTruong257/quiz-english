@@ -3,11 +3,11 @@
 @tailwind utilities;
 
 :root {
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 body {
-  background: radial-gradient(circle at top, #1e1b4b 0%, #0f172a 55%);
-  color: #f1f5f9;
+  background: linear-gradient(180deg, #eef2ff 0%, #f8fafc 45%, #f1f5f9 100%);
+  color: #0f172a;
   min-height: 100vh;
 }

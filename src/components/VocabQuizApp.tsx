@@ -53,14 +53,12 @@ export default function VocabQuizApp({ dataset }: Props) {
   const [tab, setTab] = useState<"quiz" | "browse">("quiz");
   const [view, setView] = useState<"setup" | "running" | "summary">("setup");
 
-  // Setup state
   const [mode, setMode] = useState<QuizMode>("en2vi");
   const [partFilter, setPartFilter] = useState<string>("ALL");
   const [levelFilter, setLevelFilter] = useState<string>("ALL");
   const [masteryFilter, setMasteryFilter] = useState<MasteryFilter>("ALL");
   const [limit, setLimit] = useState<string>("30");
 
-  // Persistent progress
   const [progress, setProgress] = useState<ProgressMap>({});
 
   useEffect(() => {
@@ -81,36 +79,32 @@ export default function VocabQuizApp({ dataset }: Props) {
     }
   }, []);
 
-  const recordResult = useCallback(
-    (stt: number, isCorrect: boolean) => {
-      setProgress((prev) => {
-        const cur = prev[stt] || {
-          correct: 0,
-          wrong: 0,
+  const recordResult = useCallback((stt: number, isCorrect: boolean) => {
+    setProgress((prev) => {
+      const cur = prev[stt] || {
+        correct: 0,
+        wrong: 0,
+        lastResult: isCorrect ? "correct" : "wrong",
+        updatedAt: Date.now(),
+      };
+      const next: ProgressMap = {
+        ...prev,
+        [stt]: {
+          correct: cur.correct + (isCorrect ? 1 : 0),
+          wrong: cur.wrong + (isCorrect ? 0 : 1),
           lastResult: isCorrect ? "correct" : "wrong",
           updatedAt: Date.now(),
-        };
-        const next: ProgressMap = {
-          ...prev,
-          [stt]: {
-            correct: cur.correct + (isCorrect ? 1 : 0),
-            wrong: cur.wrong + (isCorrect ? 0 : 1),
-            lastResult: isCorrect ? "correct" : "wrong",
-            updatedAt: Date.now(),
-          },
-        };
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
-        } catch {
-          // ignore
-        }
-        return next;
-      });
-    },
-    []
-  );
+        },
+      };
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  }, []);
 
-  // Running quiz state
   const [sessionItems, setSessionItems] = useState<VocabItem[]>([]);
   const [currentIdx, setCurrentIdx] = useState(0);
   const [options, setOptions] = useState<VocabItem[]>([]);
@@ -123,7 +117,6 @@ export default function VocabQuizApp({ dataset }: Props) {
   const [elapsedSecs, setElapsedSecs] = useState(0);
   const [copyMsg, setCopyMsg] = useState("");
 
-  // Browse state
   const [searchText, setSearchText] = useState("");
   const [browsePart, setBrowsePart] = useState("ALL");
 
@@ -288,22 +281,22 @@ export default function VocabQuizApp({ dataset }: Props) {
       {/* Header */}
       <header className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-xl font-bold tracking-tight text-slate-100 sm:text-2xl">
+          <h1 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
             ETS 2026 — Test 01 Vocab Quiz
           </h1>
-          <p className="text-xs text-slate-400 sm:text-sm">
+          <p className="text-xs text-slate-500 sm:text-sm">
             {meta.sheet} • {allItems.length} từ cần ôn (FALSE) / {meta.totalInSheet} từ • Cập nhật{" "}
             {meta.updatedAt}
           </p>
         </div>
 
-        <div className="flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-800/80 p-1">
+        <div className="flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white p-1 shadow-sm">
           <button
             onClick={() => setTab("quiz")}
-            className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition ${
+            className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-semibold transition ${
               tab === "quiz"
-                ? "bg-indigo-600 text-white"
-                : "text-slate-300 hover:text-white"
+                ? "bg-indigo-600 text-white shadow-sm"
+                : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
             }`}
           >
             <Sparkles className="h-4 w-4" />
@@ -311,10 +304,10 @@ export default function VocabQuizApp({ dataset }: Props) {
           </button>
           <button
             onClick={() => setTab("browse")}
-            className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition ${
+            className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-semibold transition ${
               tab === "browse"
-                ? "bg-indigo-600 text-white"
-                : "text-slate-300 hover:text-white"
+                ? "bg-indigo-600 text-white shadow-sm"
+                : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
             }`}
           >
             <BookOpen className="h-4 w-4" />
@@ -325,7 +318,7 @@ export default function VocabQuizApp({ dataset }: Props) {
 
       {/* BROWSE TAB */}
       {tab === "browse" && (
-        <section className="rounded-2xl border border-slate-700/80 bg-slate-800/90 p-5 shadow-2xl">
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-lg shadow-slate-200/60">
           <div className="mb-4 flex flex-col gap-3 sm:flex-row">
             <div className="relative flex-1">
               <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
@@ -334,13 +327,13 @@ export default function VocabQuizApp({ dataset }: Props) {
                 value={searchText}
                 onChange={(e) => setSearchText(e.target.value)}
                 placeholder="Tìm theo từ tiếng Anh, nghĩa tiếng Việt hoặc STT..."
-                className="w-full rounded-xl border border-slate-700 bg-slate-900/70 py-2.5 pl-9 pr-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-xl border border-slate-200 bg-slate-50 py-2.5 pl-9 pr-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:outline-none"
               />
             </div>
             <select
               value={browsePart}
               onChange={(e) => setBrowsePart(e.target.value)}
-              className="rounded-xl border border-slate-700 bg-slate-900/70 px-3 py-2.5 text-sm text-slate-100"
+              className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm text-slate-800 focus:border-indigo-500 focus:outline-none"
             >
               <option value="ALL">Tất cả Part</option>
               {parts.map((p) => (
@@ -351,7 +344,7 @@ export default function VocabQuizApp({ dataset }: Props) {
             </select>
           </div>
 
-          <div className="mb-3 text-xs text-slate-400">
+          <div className="mb-3 text-xs font-medium text-slate-500">
             Hiển thị {browseItems.length} từ
           </div>
 
@@ -361,36 +354,36 @@ export default function VocabQuizApp({ dataset }: Props) {
               return (
                 <div
                   key={item.stt}
-                  className="rounded-xl border border-slate-700/70 bg-slate-900/60 p-3.5"
+                  className="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="rounded-md bg-slate-800 px-2 py-0.5 text-xs font-semibold text-slate-400">
+                      <span className="rounded-md bg-slate-200/80 px-2 py-0.5 text-xs font-semibold text-slate-600">
                         #{item.stt}
                       </span>
-                      <span className="text-base font-bold text-white">{item.term}</span>
-                      <span className="text-sm text-indigo-300">{item.ipa}</span>
+                      <span className="text-base font-bold text-slate-900">{item.term}</span>
+                      <span className="text-sm font-medium text-indigo-600">{item.ipa}</span>
                       <button
                         onClick={() => speakWord(item.term)}
-                        className="rounded-lg border border-slate-700 bg-slate-800 p-1 text-slate-300 hover:border-indigo-500 hover:text-white"
+                        className="rounded-lg border border-slate-200 bg-white p-1 text-slate-600 hover:border-indigo-400 hover:text-indigo-600"
                         title="Nghe phát âm"
                       >
                         <Volume2 className="h-3.5 w-3.5" />
                       </button>
                     </div>
                     <div className="flex items-center gap-1.5 text-xs">
-                      <span className="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">
+                      <span className="rounded-full bg-white px-2.5 py-0.5 text-slate-600 ring-1 ring-slate-200">
                         {item.part} • {item.question}
                       </span>
-                      <span className="rounded-full bg-indigo-500/20 px-2 py-0.5 font-semibold text-indigo-300">
+                      <span className="rounded-full bg-indigo-50 px-2.5 py-0.5 font-semibold text-indigo-700 ring-1 ring-indigo-200">
                         {item.level}
                       </span>
                       {p && (
                         <span
-                          className={`rounded-full px-2 py-0.5 font-semibold ${
+                          className={`rounded-full px-2.5 py-0.5 font-semibold ${
                             p.lastResult === "correct"
-                              ? "bg-emerald-500/20 text-emerald-300"
-                              : "bg-rose-500/20 text-rose-300"
+                              ? "bg-emerald-50 text-emerald-700 ring-1 ring-emerald-200"
+                              : "bg-rose-50 text-rose-700 ring-1 ring-rose-200"
                           }`}
                         >
                           {p.lastResult === "correct" ? "Đã đúng" : "Từng sai"}
@@ -398,11 +391,12 @@ export default function VocabQuizApp({ dataset }: Props) {
                       )}
                     </div>
                   </div>
-                  <div className="mt-1.5 text-sm text-emerald-300">
-                    <span className="text-slate-400">({item.pos})</span> {item.meaning_vi}
+                  <div className="mt-1.5 text-sm font-medium text-emerald-700">
+                    <span className="font-normal text-slate-500">({item.pos})</span>{" "}
+                    {item.meaning_vi}
                   </div>
                   {item.notes && (
-                    <div className="mt-2 whitespace-pre-line border-t border-slate-800 pt-2 text-xs text-slate-300">
+                    <div className="mt-2 whitespace-pre-line border-t border-slate-200 pt-2 text-xs text-slate-600">
                       {item.notes}
                     </div>
                   )}
@@ -416,30 +410,29 @@ export default function VocabQuizApp({ dataset }: Props) {
       {/* QUIZ TAB - SETUP */}
       {tab === "quiz" && view === "setup" && (
         <div className="space-y-4">
-          {/* Local progress overview */}
           <div className="grid grid-cols-3 gap-3">
-            <div className="rounded-2xl border border-slate-700/80 bg-slate-800/80 p-3.5 text-center">
-              <div className="text-xl font-extrabold text-indigo-300">
+            <div className="rounded-2xl border border-slate-200 bg-white p-3.5 text-center shadow-sm">
+              <div className="text-xl font-extrabold text-indigo-600">
                 {statsOverview.practiced}/{allItems.length}
               </div>
-              <div className="text-xs text-slate-400">Từ đã ôn</div>
+              <div className="text-xs font-medium text-slate-500">Từ đã ôn</div>
             </div>
-            <div className="rounded-2xl border border-slate-700/80 bg-slate-800/80 p-3.5 text-center">
-              <div className="text-xl font-extrabold text-emerald-400">
+            <div className="rounded-2xl border border-slate-200 bg-white p-3.5 text-center shadow-sm">
+              <div className="text-xl font-extrabold text-emerald-600">
                 {statsOverview.mastered}
               </div>
-              <div className="text-xs text-slate-400">Lần gần nhất đúng</div>
+              <div className="text-xs font-medium text-slate-500">Lần gần nhất đúng</div>
             </div>
-            <div className="rounded-2xl border border-slate-700/80 bg-slate-800/80 p-3.5 text-center">
-              <div className="text-xl font-extrabold text-rose-400">
+            <div className="rounded-2xl border border-slate-200 bg-white p-3.5 text-center shadow-sm">
+              <div className="text-xl font-extrabold text-rose-600">
                 {statsOverview.needReview}
               </div>
-              <div className="text-xs text-slate-400">Lần gần nhất sai</div>
+              <div className="text-xs font-medium text-slate-500">Lần gần nhất sai</div>
             </div>
           </div>
 
-          <section className="rounded-2xl border border-slate-700/80 bg-slate-800/90 p-6 shadow-2xl">
-            <div className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-slate-400">
+          <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/60">
+            <div className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
               1. Chọn chế độ kiểm tra
             </div>
             <div className="mb-6 grid gap-3 sm:grid-cols-3">
@@ -465,26 +458,26 @@ export default function VocabQuizApp({ dataset }: Props) {
                   onClick={() => setMode(m.id)}
                   className={`rounded-xl border-2 p-3.5 text-left transition ${
                     mode === m.id
-                      ? "border-indigo-500 bg-indigo-500/15"
-                      : "border-slate-700 bg-slate-900/50 hover:border-indigo-400/60"
+                      ? "border-indigo-600 bg-indigo-50/70"
+                      : "border-slate-200 bg-slate-50/60 hover:border-indigo-300 hover:bg-white"
                   }`}
                 >
-                  <div className="font-bold text-slate-100">{m.title}</div>
-                  <div className="mt-1 text-xs text-slate-400">{m.desc}</div>
+                  <div className="font-bold text-slate-900">{m.title}</div>
+                  <div className="mt-1 text-xs text-slate-500">{m.desc}</div>
                 </button>
               ))}
             </div>
 
-            <div className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-slate-400">
+            <div className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
               2. Bộ lọc câu hỏi
             </div>
             <div className="mb-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               <div>
-                <label className="mb-1 block text-xs text-slate-400">Part</label>
+                <label className="mb-1 block text-xs font-medium text-slate-500">Part</label>
                 <select
                   value={partFilter}
                   onChange={(e) => setPartFilter(e.target.value)}
-                  className="w-full rounded-xl border border-slate-700 bg-slate-900/70 px-3 py-2.5 text-sm text-slate-100"
+                  className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm text-slate-800 focus:border-indigo-500 focus:outline-none"
                 >
                   <option value="ALL">Tất cả Part</option>
                   {parts.map((p) => (
@@ -496,11 +489,11 @@ export default function VocabQuizApp({ dataset }: Props) {
               </div>
 
               <div>
-                <label className="mb-1 block text-xs text-slate-400">Level</label>
+                <label className="mb-1 block text-xs font-medium text-slate-500">Level</label>
                 <select
                   value={levelFilter}
                   onChange={(e) => setLevelFilter(e.target.value)}
-                  className="w-full rounded-xl border border-slate-700 bg-slate-900/70 px-3 py-2.5 text-sm text-slate-100"
+                  className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm text-slate-800 focus:border-indigo-500 focus:outline-none"
                 >
                   <option value="ALL">Tất cả Level</option>
                   {["B1", "B2", "C1", "C2"].map((lv) => (
@@ -512,11 +505,13 @@ export default function VocabQuizApp({ dataset }: Props) {
               </div>
 
               <div>
-                <label className="mb-1 block text-xs text-slate-400">Trạng thái ôn</label>
+                <label className="mb-1 block text-xs font-medium text-slate-500">
+                  Trạng thái ôn
+                </label>
                 <select
                   value={masteryFilter}
                   onChange={(e) => setMasteryFilter(e.target.value as MasteryFilter)}
-                  className="w-full rounded-xl border border-slate-700 bg-slate-900/70 px-3 py-2.5 text-sm text-slate-100"
+                  className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm text-slate-800 focus:border-indigo-500 focus:outline-none"
                 >
                   <option value="ALL">Tất cả (306 từ FALSE)</option>
                   <option value="NEW_OR_WEAK">Chưa thuộc / Mới</option>
@@ -526,11 +521,13 @@ export default function VocabQuizApp({ dataset }: Props) {
               </div>
 
               <div>
-                <label className="mb-1 block text-xs text-slate-400">Số câu mỗi lượt</label>
+                <label className="mb-1 block text-xs font-medium text-slate-500">
+                  Số câu mỗi lượt
+                </label>
                 <select
                   value={limit}
                   onChange={(e) => setLimit(e.target.value)}
-                  className="w-full rounded-xl border border-slate-700 bg-slate-900/70 px-3 py-2.5 text-sm text-slate-100"
+                  className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm text-slate-800 focus:border-indigo-500 focus:outline-none"
                 >
                   <option value="20">20 câu</option>
                   <option value="30">30 câu</option>
@@ -543,7 +540,7 @@ export default function VocabQuizApp({ dataset }: Props) {
             <button
               onClick={() => startSession(filteredPool)}
               disabled={filteredPool.length === 0}
-              className="w-full rounded-xl bg-indigo-600 py-3 text-base font-semibold text-white transition hover:bg-indigo-500 disabled:cursor-not-allowed disabled:opacity-40"
+              className="w-full rounded-xl bg-indigo-600 py-3 text-base font-semibold text-white shadow-md shadow-indigo-200 transition hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-40"
             >
               Bắt đầu làm bài (
               {limit === "ALL"
@@ -556,7 +553,7 @@ export default function VocabQuizApp({ dataset }: Props) {
               <div className="mt-4 flex justify-end">
                 <button
                   onClick={() => saveProgress({})}
-                  className="inline-flex items-center gap-1.5 text-xs text-slate-400 hover:text-rose-400"
+                  className="inline-flex items-center gap-1.5 text-xs text-slate-400 hover:text-rose-600"
                 >
                   <Trash2 className="h-3.5 w-3.5" />
                   Xóa lịch sử ôn trên trình duyệt
@@ -569,48 +566,48 @@ export default function VocabQuizApp({ dataset }: Props) {
 
       {/* QUIZ TAB - RUNNING */}
       {tab === "quiz" && view === "running" && currentItem && (
-        <section className="rounded-2xl border border-slate-700/80 bg-slate-800/90 p-6 shadow-2xl">
-          <div className="mb-3 flex items-center justify-between text-sm text-slate-400">
+        <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/60">
+          <div className="mb-3 flex items-center justify-between text-sm text-slate-500">
             <span>
-              Câu <strong className="text-slate-100">{currentIdx + 1}</strong> /{" "}
+              Câu <strong className="text-slate-900">{currentIdx + 1}</strong> /{" "}
               {sessionItems.length}
             </span>
             <div className="flex items-center gap-3">
               {streak >= 2 && (
-                <span className="inline-flex items-center gap-1 rounded-full bg-amber-500/15 px-2.5 py-0.5 text-xs font-semibold text-amber-300">
+                <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-700 ring-1 ring-amber-200">
                   <Flame className="h-3.5 w-3.5" /> {streak} chuỗi
                 </span>
               )}
               <span>
-                Đúng: <strong className="text-emerald-400">{correctItems.length}</strong>
+                Đúng: <strong className="text-emerald-600">{correctItems.length}</strong>
               </span>
               <button
                 onClick={() => setView("setup")}
-                className="rounded-lg border border-slate-700 px-2.5 py-1 text-xs text-slate-300 hover:border-slate-500"
+                className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-600 hover:border-slate-300 hover:text-slate-900"
               >
                 Thoát
               </button>
             </div>
           </div>
 
-          <div className="mb-5 h-2 w-full overflow-hidden rounded-full bg-slate-900">
+          <div className="mb-5 h-2.5 w-full overflow-hidden rounded-full bg-slate-100">
             <div
-              className="h-full bg-gradient-to-r from-indigo-500 to-emerald-400 transition-all duration-300"
+              className="h-full bg-gradient-to-r from-indigo-600 to-emerald-500 transition-all duration-300"
               style={{ width: `${(currentIdx / sessionItems.length) * 100}%` }}
             />
           </div>
 
           <div className="mb-4 flex flex-wrap gap-2 text-xs">
-            <span className="rounded-full border border-slate-700 bg-slate-900/70 px-2.5 py-1 text-slate-300">
+            <span className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 font-medium text-slate-600">
               STT {currentItem.stt}
             </span>
-            <span className="rounded-full border border-slate-700 bg-slate-900/70 px-2.5 py-1 text-slate-300">
+            <span className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 font-medium text-slate-600">
               {currentItem.part} • Câu {currentItem.question}
             </span>
-            <span className="rounded-full border border-slate-700 bg-slate-900/70 px-2.5 py-1 text-slate-300">
+            <span className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 font-medium text-slate-600">
               {currentItem.pos}
             </span>
-            <span className="rounded-full border border-indigo-500/40 bg-indigo-500/15 px-2.5 py-1 font-semibold text-indigo-300">
+            <span className="rounded-full border border-indigo-200 bg-indigo-50 px-2.5 py-1 font-semibold text-indigo-700">
               {currentItem.level}
             </span>
           </div>
@@ -619,10 +616,10 @@ export default function VocabQuizApp({ dataset }: Props) {
             <div>
               <div
                 onClick={() => setFcFlipped((v) => !v)}
-                className="mb-4 flex min-h-[220px] cursor-pointer flex-col items-center justify-center rounded-2xl border border-slate-700 bg-slate-900/60 p-6 text-center transition hover:border-indigo-500/60"
+                className="mb-4 flex min-h-[220px] cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-slate-200 bg-slate-50/80 p-6 text-center transition hover:border-indigo-400"
               >
                 <div className="flex flex-wrap items-center justify-center gap-3">
-                  <span className="text-2xl font-extrabold text-white sm:text-3xl">
+                  <span className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
                     {currentItem.term}
                   </span>
                   <button
@@ -630,24 +627,26 @@ export default function VocabQuizApp({ dataset }: Props) {
                       e.stopPropagation();
                       speakWord(currentItem.term);
                     }}
-                    className="inline-flex items-center gap-1 rounded-xl border border-slate-700 bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-200 hover:border-indigo-500"
+                    className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 shadow-sm hover:border-indigo-400 hover:text-indigo-600"
                   >
                     <Volume2 className="h-4 w-4" /> Nghe
                   </button>
                 </div>
-                <div className="mt-1.5 text-base text-indigo-300">{currentItem.ipa}</div>
+                <div className="mt-1.5 text-base font-medium text-indigo-600">
+                  {currentItem.ipa}
+                </div>
 
                 {!fcFlipped ? (
                   <p className="mt-5 text-xs text-slate-400">
                     Bấm vào thẻ (hoặc phím Space) để lật xem nghĩa
                   </p>
                 ) : (
-                  <div className="mt-5 w-full border-t border-slate-700 pt-4 text-left">
-                    <div className="text-lg font-bold text-emerald-300">
+                  <div className="mt-5 w-full border-t border-slate-200 pt-4 text-left">
+                    <div className="text-lg font-bold text-emerald-700">
                       {currentItem.meaning_vi}
                     </div>
                     {currentItem.notes && (
-                      <div className="mt-2 whitespace-pre-line text-sm text-slate-300">
+                      <div className="mt-2 whitespace-pre-line text-sm text-slate-600">
                         {currentItem.notes}
                       </div>
                     )}
@@ -658,13 +657,13 @@ export default function VocabQuizApp({ dataset }: Props) {
               <div className="grid grid-cols-2 gap-3">
                 <button
                   onClick={() => handleFlashcardJudge(false)}
-                  className="rounded-xl bg-rose-600/90 py-3 font-semibold text-white transition hover:bg-rose-500"
+                  className="rounded-xl bg-rose-600 py-3 font-semibold text-white transition hover:bg-rose-700"
                 >
                   Chưa nhớ (Ôn lại)
                 </button>
                 <button
                   onClick={() => handleFlashcardJudge(true)}
-                  className="rounded-xl bg-emerald-500 py-3 font-semibold text-slate-950 transition hover:bg-emerald-400"
+                  className="rounded-xl bg-emerald-600 py-3 font-semibold text-white transition hover:bg-emerald-700"
                 >
                   Đã nhớ
                 </button>
@@ -674,20 +673,20 @@ export default function VocabQuizApp({ dataset }: Props) {
             <div>
               <div className="mb-5">
                 <div className="flex flex-wrap items-center gap-3">
-                  <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+                  <h2 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
                     {mode === "en2vi" ? currentItem.term : currentItem.meaning_vi}
                   </h2>
                   {mode === "en2vi" && (
                     <button
                       onClick={() => speakWord(currentItem.term)}
-                      className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900/80 px-3 py-1.5 text-xs font-medium text-slate-200 hover:border-indigo-500"
+                      className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-600"
                       title="Nghe phát âm (R)"
                     >
                       <Volume2 className="h-4 w-4" /> Nghe
                     </button>
                   )}
                 </div>
-                <div className="mt-1 text-sm text-indigo-300">
+                <div className="mt-1 text-sm font-medium text-indigo-600">
                   {mode === "en2vi"
                     ? currentItem.ipa
                     : `${currentItem.pos} (${currentItem.level})`}
@@ -699,13 +698,13 @@ export default function VocabQuizApp({ dataset }: Props) {
                   const isChosen = selectedIdx === idx;
                   const isCorrectOpt = opt.stt === currentItem.stt;
                   let cls =
-                    "border-slate-700 bg-slate-900/60 text-slate-100 hover:border-indigo-500";
+                    "border-slate-200 bg-slate-50/70 text-slate-800 hover:border-indigo-400 hover:bg-indigo-50/40";
                   if (selectedIdx !== null) {
                     if (isCorrectOpt)
-                      cls = "border-emerald-500 bg-emerald-500/15 text-emerald-100";
+                      cls = "border-emerald-500 bg-emerald-50 text-emerald-950 font-medium";
                     else if (isChosen)
-                      cls = "border-rose-500 bg-rose-500/15 text-rose-100";
-                    else cls = "border-slate-800 bg-slate-900/40 text-slate-400";
+                      cls = "border-rose-500 bg-rose-50 text-rose-950";
+                    else cls = "border-slate-100 bg-slate-50 text-slate-400";
                   }
                   const label =
                     mode === "en2vi"
@@ -719,7 +718,7 @@ export default function VocabQuizApp({ dataset }: Props) {
                       onClick={() => handleSelectOption(idx)}
                       className={`flex items-start gap-3 rounded-xl border-2 px-4 py-3.5 text-left text-sm transition sm:text-base ${cls}`}
                     >
-                      <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-white/10 text-xs font-bold">
+                      <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-slate-200/80 text-xs font-bold text-slate-700">
                         {idx + 1}
                       </span>
                       <span>{label}</span>
@@ -732,34 +731,34 @@ export default function VocabQuizApp({ dataset }: Props) {
                 <div
                   className={`mt-5 rounded-xl border p-4 ${
                     options[selectedIdx]?.stt === currentItem.stt
-                      ? "border-emerald-500/40 bg-emerald-950/20"
-                      : "border-rose-500/40 bg-rose-950/20"
+                      ? "border-emerald-200 bg-emerald-50/60"
+                      : "border-rose-200 bg-rose-50/60"
                   }`}
                 >
                   <div className="mb-2 flex items-center justify-between gap-2">
                     {options[selectedIdx]?.stt === currentItem.stt ? (
-                      <span className="inline-flex items-center gap-1.5 font-bold text-emerald-400">
+                      <span className="inline-flex items-center gap-1.5 font-bold text-emerald-700">
                         <CheckCircle2 className="h-5 w-5" /> Chính xác!
                       </span>
                     ) : (
-                      <span className="inline-flex items-center gap-1.5 font-bold text-rose-400">
+                      <span className="inline-flex items-center gap-1.5 font-bold text-rose-700">
                         <XCircle className="h-5 w-5" /> Chưa đúng
                       </span>
                     )}
                     <button
                       onClick={goNext}
-                      className="rounded-lg bg-indigo-600 px-4 py-1.5 text-sm font-semibold text-white hover:bg-indigo-500"
+                      className="rounded-lg bg-indigo-600 px-4 py-1.5 text-sm font-semibold text-white hover:bg-indigo-700"
                     >
                       Tiếp theo →
                     </button>
                   </div>
                   <div className="text-sm">
-                    <strong className="text-white">{currentItem.term}</strong>{" "}
-                    <span className="text-indigo-300">{currentItem.ipa}</span> —{" "}
-                    <span className="text-slate-200">{currentItem.meaning_vi}</span>
+                    <strong className="text-slate-900">{currentItem.term}</strong>{" "}
+                    <span className="font-medium text-indigo-600">{currentItem.ipa}</span> —{" "}
+                    <span className="text-slate-800">{currentItem.meaning_vi}</span>
                   </div>
                   {currentItem.notes && (
-                    <div className="mt-2 whitespace-pre-line border-t border-slate-700/70 pt-2 text-xs text-slate-300 sm:text-sm">
+                    <div className="mt-2 whitespace-pre-line border-t border-slate-200 pt-2 text-xs text-slate-600 sm:text-sm">
                       {currentItem.notes}
                     </div>
                   )}
@@ -768,7 +767,7 @@ export default function VocabQuizApp({ dataset }: Props) {
             </div>
           )}
 
-          <p className="mt-4 text-center text-xs text-slate-500">
+          <p className="mt-4 text-center text-xs text-slate-400">
             Phím tắt: 1–4 chọn đáp án · Enter/Space sang câu tiếp · R nghe phát âm
           </p>
         </section>
@@ -776,9 +775,9 @@ export default function VocabQuizApp({ dataset }: Props) {
 
       {/* QUIZ TAB - SUMMARY */}
       {tab === "quiz" && view === "summary" && (
-        <section className="rounded-2xl border border-slate-700/80 bg-slate-800/90 p-6 shadow-2xl">
-          <h2 className="text-xl font-bold text-white">Hoàn thành lượt ôn tập!</h2>
-          <p className="text-sm text-slate-400">
+        <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/60">
+          <h2 className="text-xl font-bold text-slate-900">Hoàn thành lượt ôn tập!</h2>
+          <p className="text-sm text-slate-500">
             Chế độ:{" "}
             {mode === "en2vi"
               ? "Anh → Việt"
@@ -788,50 +787,50 @@ export default function VocabQuizApp({ dataset }: Props) {
           </p>
 
           <div className="my-5 grid grid-cols-3 gap-3">
-            <div className="rounded-xl border border-slate-700 bg-slate-900/60 p-4 text-center">
-              <div className="text-2xl font-extrabold text-emerald-400">
+            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-center">
+              <div className="text-2xl font-extrabold text-emerald-600">
                 {correctItems.length}/{sessionItems.length}
               </div>
-              <div className="text-xs text-slate-400">Số câu đúng</div>
+              <div className="text-xs font-medium text-slate-500">Số câu đúng</div>
             </div>
-            <div className="rounded-xl border border-slate-700 bg-slate-900/60 p-4 text-center">
-              <div className="text-2xl font-extrabold text-indigo-300">
+            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-center">
+              <div className="text-2xl font-extrabold text-indigo-600">
                 {sessionItems.length
                   ? Math.round((correctItems.length / sessionItems.length) * 100)
                   : 0}
                 %
               </div>
-              <div className="text-xs text-slate-400">Chính xác</div>
+              <div className="text-xs font-medium text-slate-500">Chính xác</div>
             </div>
-            <div className="rounded-xl border border-slate-700 bg-slate-900/60 p-4 text-center">
-              <div className="text-2xl font-extrabold text-slate-100">
+            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-center">
+              <div className="text-2xl font-extrabold text-slate-800">
                 {elapsedSecs >= 60
                   ? `${Math.floor(elapsedSecs / 60)}m ${elapsedSecs % 60}s`
                   : `${elapsedSecs}s`}
               </div>
-              <div className="text-xs text-slate-400">Thời gian</div>
+              <div className="text-xs font-medium text-slate-500">Thời gian</div>
             </div>
           </div>
 
           {wrongItems.length > 0 && (
             <div className="mb-5">
-              <div className="mb-2 text-xs font-semibold uppercase tracking-wider text-slate-400">
+              <div className="mb-2 text-xs font-semibold uppercase tracking-wider text-slate-500">
                 Các từ vừa làm sai ({wrongItems.length})
               </div>
               <div className="max-h-72 space-y-2 overflow-y-auto pr-1">
                 {wrongItems.map((w) => (
                   <div
                     key={w.stt}
-                    className="rounded-xl border border-slate-700 bg-slate-900/60 p-3 text-sm"
+                    className="rounded-xl border border-rose-200 bg-rose-50/50 p-3 text-sm"
                   >
                     <div className="flex flex-wrap items-center gap-2">
-                      <strong className="text-rose-300">{w.term}</strong>
-                      <span className="text-xs text-indigo-300">{w.ipa}</span>
-                      <span className="text-xs text-slate-400">
+                      <strong className="text-rose-700">{w.term}</strong>
+                      <span className="text-xs font-medium text-indigo-600">{w.ipa}</span>
+                      <span className="text-xs text-slate-500">
                         ({w.part} • {w.level})
                       </span>
                     </div>
-                    <div className="mt-0.5 text-slate-200">{w.meaning_vi}</div>
+                    <div className="mt-0.5 text-slate-800">{w.meaning_vi}</div>
                   </div>
                 ))}
               </div>
@@ -842,7 +841,7 @@ export default function VocabQuizApp({ dataset }: Props) {
             {wrongItems.length > 0 && (
               <button
                 onClick={() => startSession(wrongItems, true)}
-                className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-500"
+                className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700"
               >
                 <RotateCcw className="h-4 w-4" />
                 Làm lại các câu sai
@@ -861,20 +860,20 @@ export default function VocabQuizApp({ dataset }: Props) {
                     : "Chưa có từ nào đúng ở lượt này."
                 );
               }}
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900 px-4 py-2.5 text-sm font-semibold text-slate-200 hover:border-slate-500"
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50"
             >
               <Copy className="h-4 w-4" />
               Copy STT các từ đã đúng
             </button>
             <button
               onClick={() => setView("setup")}
-              className="rounded-xl border border-slate-700 bg-slate-900 px-4 py-2.5 text-sm font-semibold text-slate-200 hover:border-slate-500"
+              className="rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50"
             >
               Về màn hình chính
             </button>
           </div>
 
-          {copyMsg && <p className="mt-3 text-xs text-emerald-300">{copyMsg}</p>}
+          {copyMsg && <p className="mt-3 text-xs font-medium text-emerald-700">{copyMsg}</p>}
         </section>
       )}
     </div>
