@@ -1,0 +1,882 @@
+"use client";
+
+import React, { useCallback, useEffect, useMemo, useState } from "react";
+import {
+  BookOpen,
+  CheckCircle2,
+  Copy,
+  Flame,
+  RotateCcw,
+  Search,
+  Sparkles,
+  Trash2,
+  Volume2,
+  XCircle,
+} from "lucide-react";
+import type {
+  MasteryFilter,
+  ProgressMap,
+  QuizMode,
+  VocabDataset,
+  VocabItem,
+} from "@/types/vocab";
+
+const STORAGE_KEY = "toeic_ets2026_test1_progress_v1";
+
+function shuffle<T>(arr: T[]): T[] {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function speakWord(term?: string) {
+  if (!term || typeof window === "undefined" || !("speechSynthesis" in window)) return;
+  const clean = term.replace(/\[.*?\]/g, "").trim();
+  window.speechSynthesis.cancel();
+  const utter = new SpeechSynthesisUtterance(clean);
+  utter.lang = "en-US";
+  utter.rate = 0.95;
+  window.speechSynthesis.speak(utter);
+}
+
+interface Props {
+  dataset: VocabDataset;
+}
+
+export default function VocabQuizApp({ dataset }: Props) {
+  const allItems = dataset.items;
+  const meta = dataset.meta;
+
+  const [tab, setTab] = useState<"quiz" | "browse">("quiz");
+  const [view, setView] = useState<"setup" | "running" | "summary">("setup");
+
+  // Setup state
+  const [mode, setMode] = useState<QuizMode>("en2vi");
+  const [partFilter, setPartFilter] = useState<string>("ALL");
+  const [levelFilter, setLevelFilter] = useState<string>("ALL");
+  const [masteryFilter, setMasteryFilter] = useState<MasteryFilter>("ALL");
+  const [limit, setLimit] = useState<string>("30");
+
+  // Persistent progress
+  const [progress, setProgress] = useState<ProgressMap>({});
+
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) setProgress(JSON.parse(saved) as ProgressMap);
+    } catch {
+      // ignore storage errors
+    }
+  }, []);
+
+  const saveProgress = useCallback((next: ProgressMap) => {
+    setProgress(next);
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+    } catch {
+      // ignore storage errors
+    }
+  }, []);
+
+  const recordResult = useCallback(
+    (stt: number, isCorrect: boolean) => {
+      setProgress((prev) => {
+        const cur = prev[stt] || {
+          correct: 0,
+          wrong: 0,
+          lastResult: isCorrect ? "correct" : "wrong",
+          updatedAt: Date.now(),
+        };
+        const next: ProgressMap = {
+          ...prev,
+          [stt]: {
+            correct: cur.correct + (isCorrect ? 1 : 0),
+            wrong: cur.wrong + (isCorrect ? 0 : 1),
+            lastResult: isCorrect ? "correct" : "wrong",
+            updatedAt: Date.now(),
+          },
+        };
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+        } catch {
+          // ignore
+        }
+        return next;
+      });
+    },
+    []
+  );
+
+  // Running quiz state
+  const [sessionItems, setSessionItems] = useState<VocabItem[]>([]);
+  const [currentIdx, setCurrentIdx] = useState(0);
+  const [options, setOptions] = useState<VocabItem[]>([]);
+  const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
+  const [fcFlipped, setFcFlipped] = useState(false);
+  const [correctItems, setCorrectItems] = useState<VocabItem[]>([]);
+  const [wrongItems, setWrongItems] = useState<VocabItem[]>([]);
+  const [streak, setStreak] = useState(0);
+  const [startTime, setStartTime] = useState(0);
+  const [elapsedSecs, setElapsedSecs] = useState(0);
+  const [copyMsg, setCopyMsg] = useState("");
+
+  // Browse state
+  const [searchText, setSearchText] = useState("");
+  const [browsePart, setBrowsePart] = useState("ALL");
+
+  const parts = useMemo(
+    () => [...new Set(allItems.map((x) => x.part).filter(Boolean))].sort(),
+    [allItems]
+  );
+
+  const statsOverview = useMemo(() => {
+    let practiced = 0;
+    let mastered = 0;
+    let needReview = 0;
+    for (const item of allItems) {
+      const p = progress[item.stt];
+      if (!p) continue;
+      practiced++;
+      if (p.lastResult === "correct" && p.correct >= 1) mastered++;
+      if (p.lastResult === "wrong") needReview++;
+    }
+    return { practiced, mastered, needReview };
+  }, [allItems, progress]);
+
+  const filteredPool = useMemo(() => {
+    return allItems.filter((item) => {
+      if (partFilter !== "ALL" && item.part !== partFilter) return false;
+      if (levelFilter !== "ALL" && !item.level.includes(levelFilter)) return false;
+      const p = progress[item.stt];
+      if (masteryFilter === "NEW_OR_WEAK") {
+        if (p && p.lastResult === "correct" && p.correct >= 2) return false;
+      } else if (masteryFilter === "WRONG_BEFORE") {
+        if (!p || p.wrong === 0) return false;
+      } else if (masteryFilter === "MASTERED") {
+        if (!p || p.lastResult !== "correct") return false;
+      }
+      return true;
+    });
+  }, [allItems, partFilter, levelFilter, masteryFilter, progress]);
+
+  const buildOptions = useCallback(
+    (target: VocabItem) => {
+      const samePos = allItems.filter((x) => x.stt !== target.stt && x.pos === target.pos);
+      const others = allItems.filter((x) => x.stt !== target.stt && x.pos !== target.pos);
+      const distractors = [...shuffle(samePos), ...shuffle(others)].slice(0, 3);
+      return shuffle([target, ...distractors]);
+    },
+    [allItems]
+  );
+
+  const startSession = useCallback(
+    (pool: VocabItem[], isRetry = false) => {
+      const shuffled = shuffle(pool);
+      const picked =
+        isRetry || limit === "ALL" ? shuffled : shuffled.slice(0, Number(limit));
+      if (picked.length === 0) return;
+
+      setSessionItems(picked);
+      setCurrentIdx(0);
+      setOptions(buildOptions(picked[0]));
+      setSelectedIdx(null);
+      setFcFlipped(false);
+      setCorrectItems([]);
+      setWrongItems([]);
+      setStreak(0);
+      setStartTime(Date.now());
+      setCopyMsg("");
+      setView("running");
+    },
+    [limit, buildOptions]
+  );
+
+  const currentItem = sessionItems[currentIdx];
+
+  const handleSelectOption = useCallback(
+    (idx: number) => {
+      if (selectedIdx !== null || !currentItem) return;
+      setSelectedIdx(idx);
+      const isCorrect = options[idx]?.stt === currentItem.stt;
+      recordResult(currentItem.stt, isCorrect);
+
+      if (isCorrect) {
+        setCorrectItems((prev) => [...prev, currentItem]);
+        setStreak((s) => s + 1);
+      } else {
+        setWrongItems((prev) => [...prev, currentItem]);
+        setStreak(0);
+      }
+      if (mode === "vi2en") speakWord(currentItem.term);
+    },
+    [selectedIdx, currentItem, options, recordResult, mode]
+  );
+
+  const goNext = useCallback(() => {
+    const next = currentIdx + 1;
+    if (next >= sessionItems.length) {
+      setElapsedSecs(Math.max(1, Math.round((Date.now() - startTime) / 1000)));
+      setView("summary");
+      return;
+    }
+    setCurrentIdx(next);
+    setOptions(buildOptions(sessionItems[next]));
+    setSelectedIdx(null);
+    setFcFlipped(false);
+  }, [currentIdx, sessionItems, startTime, buildOptions]);
+
+  const handleFlashcardJudge = useCallback(
+    (isCorrect: boolean) => {
+      if (!currentItem) return;
+      recordResult(currentItem.stt, isCorrect);
+      if (isCorrect) {
+        setCorrectItems((prev) => [...prev, currentItem]);
+        setStreak((s) => s + 1);
+      } else {
+        setWrongItems((prev) => [...prev, currentItem]);
+        setStreak(0);
+      }
+      goNext();
+    },
+    [currentItem, recordResult, goNext]
+  );
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (tab !== "quiz" || view !== "running" || !currentItem) return;
+      if (mode === "flashcard") {
+        if (e.code === "Space") {
+          e.preventDefault();
+          setFcFlipped((v) => !v);
+        } else if (e.key.toLowerCase() === "r") {
+          speakWord(currentItem.term);
+        }
+        return;
+      }
+
+      if (selectedIdx === null && ["1", "2", "3", "4"].includes(e.key)) {
+        handleSelectOption(Number(e.key) - 1);
+      } else if (selectedIdx !== null && (e.key === "Enter" || e.code === "Space")) {
+        e.preventDefault();
+        goNext();
+      } else if (e.key.toLowerCase() === "r") {
+        speakWord(currentItem.term);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [tab, view, currentItem, mode, selectedIdx, handleSelectOption, goNext]);
+
+  const browseItems = useMemo(() => {
+    const q = searchText.trim().toLowerCase();
+    return allItems.filter((item) => {
+      if (browsePart !== "ALL" && item.part !== browsePart) return false;
+      if (!q) return true;
+      return (
+        item.term.toLowerCase().includes(q) ||
+        item.meaning_vi.toLowerCase().includes(q) ||
+        String(item.stt).includes(q)
+      );
+    });
+  }, [allItems, searchText, browsePart]);
+
+  return (
+    <div className="mx-auto max-w-3xl px-4 py-6 pb-16">
+      {/* Header */}
+      <header className="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h1 className="text-xl font-bold tracking-tight text-slate-100 sm:text-2xl">
+            ETS 2026 — Test 01 Vocab Quiz
+          </h1>
+          <p className="text-xs text-slate-400 sm:text-sm">
+            {meta.sheet} • {allItems.length} từ cần ôn (FALSE) / {meta.totalInSheet} từ • Cập nhật{" "}
+            {meta.updatedAt}
+          </p>
+        </div>
+
+        <div className="flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-800/80 p-1">
+          <button
+            onClick={() => setTab("quiz")}
+            className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition ${
+              tab === "quiz"
+                ? "bg-indigo-600 text-white"
+                : "text-slate-300 hover:text-white"
+            }`}
+          >
+            <Sparkles className="h-4 w-4" />
+            Làm Quiz
+          </button>
+          <button
+            onClick={() => setTab("browse")}
+            className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition ${
+              tab === "browse"
+                ? "bg-indigo-600 text-white"
+                : "text-slate-300 hover:text-white"
+            }`}
+          >
+            <BookOpen className="h-4 w-4" />
+            Tra cứu ({allItems.length})
+          </button>
+        </div>
+      </header>
+
+      {/* BROWSE TAB */}
+      {tab === "browse" && (
+        <section className="rounded-2xl border border-slate-700/80 bg-slate-800/90 p-5 shadow-2xl">
+          <div className="mb-4 flex flex-col gap-3 sm:flex-row">
+            <div className="relative flex-1">
+              <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+              <input
+                type="text"
+                value={searchText}
+                onChange={(e) => setSearchText(e.target.value)}
+                placeholder="Tìm theo từ tiếng Anh, nghĩa tiếng Việt hoặc STT..."
+                className="w-full rounded-xl border border-slate-700 bg-slate-900/70 py-2.5 pl-9 pr-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-indigo-500 focus:outline-none"
+              />
+            </div>
+            <select
+              value={browsePart}
+              onChange={(e) => setBrowsePart(e.target.value)}
+              className="rounded-xl border border-slate-700 bg-slate-900/70 px-3 py-2.5 text-sm text-slate-100"
+            >
+              <option value="ALL">Tất cả Part</option>
+              {parts.map((p) => (
+                <option key={p} value={p}>
+                  {p}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <div className="mb-3 text-xs text-slate-400">
+            Hiển thị {browseItems.length} từ
+          </div>
+
+          <div className="max-h-[65vh] space-y-2.5 overflow-y-auto pr-1">
+            {browseItems.map((item) => {
+              const p = progress[item.stt];
+              return (
+                <div
+                  key={item.stt}
+                  className="rounded-xl border border-slate-700/70 bg-slate-900/60 p-3.5"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="rounded-md bg-slate-800 px-2 py-0.5 text-xs font-semibold text-slate-400">
+                        #{item.stt}
+                      </span>
+                      <span className="text-base font-bold text-white">{item.term}</span>
+                      <span className="text-sm text-indigo-300">{item.ipa}</span>
+                      <button
+                        onClick={() => speakWord(item.term)}
+                        className="rounded-lg border border-slate-700 bg-slate-800 p-1 text-slate-300 hover:border-indigo-500 hover:text-white"
+                        title="Nghe phát âm"
+                      >
+                        <Volume2 className="h-3.5 w-3.5" />
+                      </button>
+                    </div>
+                    <div className="flex items-center gap-1.5 text-xs">
+                      <span className="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">
+                        {item.part} • {item.question}
+                      </span>
+                      <span className="rounded-full bg-indigo-500/20 px-2 py-0.5 font-semibold text-indigo-300">
+                        {item.level}
+                      </span>
+                      {p && (
+                        <span
+                          className={`rounded-full px-2 py-0.5 font-semibold ${
+                            p.lastResult === "correct"
+                              ? "bg-emerald-500/20 text-emerald-300"
+                              : "bg-rose-500/20 text-rose-300"
+                          }`}
+                        >
+                          {p.lastResult === "correct" ? "Đã đúng" : "Từng sai"}
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                  <div className="mt-1.5 text-sm text-emerald-300">
+                    <span className="text-slate-400">({item.pos})</span> {item.meaning_vi}
+                  </div>
+                  {item.notes && (
+                    <div className="mt-2 whitespace-pre-line border-t border-slate-800 pt-2 text-xs text-slate-300">
+                      {item.notes}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
+      {/* QUIZ TAB - SETUP */}
+      {tab === "quiz" && view === "setup" && (
+        <div className="space-y-4">
+          {/* Local progress overview */}
+          <div className="grid grid-cols-3 gap-3">
+            <div className="rounded-2xl border border-slate-700/80 bg-slate-800/80 p-3.5 text-center">
+              <div className="text-xl font-extrabold text-indigo-300">
+                {statsOverview.practiced}/{allItems.length}
+              </div>
+              <div className="text-xs text-slate-400">Từ đã ôn</div>
+            </div>
+            <div className="rounded-2xl border border-slate-700/80 bg-slate-800/80 p-3.5 text-center">
+              <div className="text-xl font-extrabold text-emerald-400">
+                {statsOverview.mastered}
+              </div>
+              <div className="text-xs text-slate-400">Lần gần nhất đúng</div>
+            </div>
+            <div className="rounded-2xl border border-slate-700/80 bg-slate-800/80 p-3.5 text-center">
+              <div className="text-xl font-extrabold text-rose-400">
+                {statsOverview.needReview}
+              </div>
+              <div className="text-xs text-slate-400">Lần gần nhất sai</div>
+            </div>
+          </div>
+
+          <section className="rounded-2xl border border-slate-700/80 bg-slate-800/90 p-6 shadow-2xl">
+            <div className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-slate-400">
+              1. Chọn chế độ kiểm tra
+            </div>
+            <div className="mb-6 grid gap-3 sm:grid-cols-3">
+              {[
+                {
+                  id: "en2vi" as QuizMode,
+                  title: "Anh → Việt",
+                  desc: "Nhìn từ tiếng Anh, chọn đúng nghĩa tiếng Việt",
+                },
+                {
+                  id: "vi2en" as QuizMode,
+                  title: "Việt → Anh",
+                  desc: "Nhìn nghĩa tiếng Việt, chọn đúng từ tiếng Anh",
+                },
+                {
+                  id: "flashcard" as QuizMode,
+                  title: "Flashcard",
+                  desc: "Lật thẻ xem nghĩa, IPA, ví dụ & tự chấm",
+                },
+              ].map((m) => (
+                <button
+                  key={m.id}
+                  onClick={() => setMode(m.id)}
+                  className={`rounded-xl border-2 p-3.5 text-left transition ${
+                    mode === m.id
+                      ? "border-indigo-500 bg-indigo-500/15"
+                      : "border-slate-700 bg-slate-900/50 hover:border-indigo-400/60"
+                  }`}
+                >
+                  <div className="font-bold text-slate-100">{m.title}</div>
+                  <div className="mt-1 text-xs text-slate-400">{m.desc}</div>
+                </button>
+              ))}
+            </div>
+
+            <div className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-slate-400">
+              2. Bộ lọc câu hỏi
+            </div>
+            <div className="mb-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              <div>
+                <label className="mb-1 block text-xs text-slate-400">Part</label>
+                <select
+                  value={partFilter}
+                  onChange={(e) => setPartFilter(e.target.value)}
+                  className="w-full rounded-xl border border-slate-700 bg-slate-900/70 px-3 py-2.5 text-sm text-slate-100"
+                >
+                  <option value="ALL">Tất cả Part</option>
+                  {parts.map((p) => (
+                    <option key={p} value={p}>
+                      {p}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs text-slate-400">Level</label>
+                <select
+                  value={levelFilter}
+                  onChange={(e) => setLevelFilter(e.target.value)}
+                  className="w-full rounded-xl border border-slate-700 bg-slate-900/70 px-3 py-2.5 text-sm text-slate-100"
+                >
+                  <option value="ALL">Tất cả Level</option>
+                  {["B1", "B2", "C1", "C2"].map((lv) => (
+                    <option key={lv} value={lv}>
+                      {lv}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs text-slate-400">Trạng thái ôn</label>
+                <select
+                  value={masteryFilter}
+                  onChange={(e) => setMasteryFilter(e.target.value as MasteryFilter)}
+                  className="w-full rounded-xl border border-slate-700 bg-slate-900/70 px-3 py-2.5 text-sm text-slate-100"
+                >
+                  <option value="ALL">Tất cả (306 từ FALSE)</option>
+                  <option value="NEW_OR_WEAK">Chưa thuộc / Mới</option>
+                  <option value="WRONG_BEFORE">Chỉ các từ từng sai</option>
+                  <option value="MASTERED">Các từ đã trả lời đúng</option>
+                </select>
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs text-slate-400">Số câu mỗi lượt</label>
+                <select
+                  value={limit}
+                  onChange={(e) => setLimit(e.target.value)}
+                  className="w-full rounded-xl border border-slate-700 bg-slate-900/70 px-3 py-2.5 text-sm text-slate-100"
+                >
+                  <option value="20">20 câu</option>
+                  <option value="30">30 câu</option>
+                  <option value="50">50 câu</option>
+                  <option value="ALL">Tất cả từ đã lọc</option>
+                </select>
+              </div>
+            </div>
+
+            <button
+              onClick={() => startSession(filteredPool)}
+              disabled={filteredPool.length === 0}
+              className="w-full rounded-xl bg-indigo-600 py-3 text-base font-semibold text-white transition hover:bg-indigo-500 disabled:cursor-not-allowed disabled:opacity-40"
+            >
+              Bắt đầu làm bài (
+              {limit === "ALL"
+                ? filteredPool.length
+                : Math.min(filteredPool.length, Number(limit))}{" "}
+              / {filteredPool.length} từ khớp)
+            </button>
+
+            {statsOverview.practiced > 0 && (
+              <div className="mt-4 flex justify-end">
+                <button
+                  onClick={() => saveProgress({})}
+                  className="inline-flex items-center gap-1.5 text-xs text-slate-400 hover:text-rose-400"
+                >
+                  <Trash2 className="h-3.5 w-3.5" />
+                  Xóa lịch sử ôn trên trình duyệt
+                </button>
+              </div>
+            )}
+          </section>
+        </div>
+      )}
+
+      {/* QUIZ TAB - RUNNING */}
+      {tab === "quiz" && view === "running" && currentItem && (
+        <section className="rounded-2xl border border-slate-700/80 bg-slate-800/90 p-6 shadow-2xl">
+          <div className="mb-3 flex items-center justify-between text-sm text-slate-400">
+            <span>
+              Câu <strong className="text-slate-100">{currentIdx + 1}</strong> /{" "}
+              {sessionItems.length}
+            </span>
+            <div className="flex items-center gap-3">
+              {streak >= 2 && (
+                <span className="inline-flex items-center gap-1 rounded-full bg-amber-500/15 px-2.5 py-0.5 text-xs font-semibold text-amber-300">
+                  <Flame className="h-3.5 w-3.5" /> {streak} chuỗi
+                </span>
+              )}
+              <span>
+                Đúng: <strong className="text-emerald-400">{correctItems.length}</strong>
+              </span>
+              <button
+                onClick={() => setView("setup")}
+                className="rounded-lg border border-slate-700 px-2.5 py-1 text-xs text-slate-300 hover:border-slate-500"
+              >
+                Thoát
+              </button>
+            </div>
+          </div>
+
+          <div className="mb-5 h-2 w-full overflow-hidden rounded-full bg-slate-900">
+            <div
+              className="h-full bg-gradient-to-r from-indigo-500 to-emerald-400 transition-all duration-300"
+              style={{ width: `${(currentIdx / sessionItems.length) * 100}%` }}
+            />
+          </div>
+
+          <div className="mb-4 flex flex-wrap gap-2 text-xs">
+            <span className="rounded-full border border-slate-700 bg-slate-900/70 px-2.5 py-1 text-slate-300">
+              STT {currentItem.stt}
+            </span>
+            <span className="rounded-full border border-slate-700 bg-slate-900/70 px-2.5 py-1 text-slate-300">
+              {currentItem.part} • Câu {currentItem.question}
+            </span>
+            <span className="rounded-full border border-slate-700 bg-slate-900/70 px-2.5 py-1 text-slate-300">
+              {currentItem.pos}
+            </span>
+            <span className="rounded-full border border-indigo-500/40 bg-indigo-500/15 px-2.5 py-1 font-semibold text-indigo-300">
+              {currentItem.level}
+            </span>
+          </div>
+
+          {mode === "flashcard" ? (
+            <div>
+              <div
+                onClick={() => setFcFlipped((v) => !v)}
+                className="mb-4 flex min-h-[220px] cursor-pointer flex-col items-center justify-center rounded-2xl border border-slate-700 bg-slate-900/60 p-6 text-center transition hover:border-indigo-500/60"
+              >
+                <div className="flex flex-wrap items-center justify-center gap-3">
+                  <span className="text-2xl font-extrabold text-white sm:text-3xl">
+                    {currentItem.term}
+                  </span>
+                  <button
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      speakWord(currentItem.term);
+                    }}
+                    className="inline-flex items-center gap-1 rounded-xl border border-slate-700 bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-200 hover:border-indigo-500"
+                  >
+                    <Volume2 className="h-4 w-4" /> Nghe
+                  </button>
+                </div>
+                <div className="mt-1.5 text-base text-indigo-300">{currentItem.ipa}</div>
+
+                {!fcFlipped ? (
+                  <p className="mt-5 text-xs text-slate-400">
+                    Bấm vào thẻ (hoặc phím Space) để lật xem nghĩa
+                  </p>
+                ) : (
+                  <div className="mt-5 w-full border-t border-slate-700 pt-4 text-left">
+                    <div className="text-lg font-bold text-emerald-300">
+                      {currentItem.meaning_vi}
+                    </div>
+                    {currentItem.notes && (
+                      <div className="mt-2 whitespace-pre-line text-sm text-slate-300">
+                        {currentItem.notes}
+                      </div>
+                    )}
+                  </div>
+                )}
+              </div>
+
+              <div className="grid grid-cols-2 gap-3">
+                <button
+                  onClick={() => handleFlashcardJudge(false)}
+                  className="rounded-xl bg-rose-600/90 py-3 font-semibold text-white transition hover:bg-rose-500"
+                >
+                  Chưa nhớ (Ôn lại)
+                </button>
+                <button
+                  onClick={() => handleFlashcardJudge(true)}
+                  className="rounded-xl bg-emerald-500 py-3 font-semibold text-slate-950 transition hover:bg-emerald-400"
+                >
+                  Đã nhớ
+                </button>
+              </div>
+            </div>
+          ) : (
+            <div>
+              <div className="mb-5">
+                <div className="flex flex-wrap items-center gap-3">
+                  <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+                    {mode === "en2vi" ? currentItem.term : currentItem.meaning_vi}
+                  </h2>
+                  {mode === "en2vi" && (
+                    <button
+                      onClick={() => speakWord(currentItem.term)}
+                      className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900/80 px-3 py-1.5 text-xs font-medium text-slate-200 hover:border-indigo-500"
+                      title="Nghe phát âm (R)"
+                    >
+                      <Volume2 className="h-4 w-4" /> Nghe
+                    </button>
+                  )}
+                </div>
+                <div className="mt-1 text-sm text-indigo-300">
+                  {mode === "en2vi"
+                    ? currentItem.ipa
+                    : `${currentItem.pos} (${currentItem.level})`}
+                </div>
+              </div>
+
+              <div className="grid gap-2.5">
+                {options.map((opt, idx) => {
+                  const isChosen = selectedIdx === idx;
+                  const isCorrectOpt = opt.stt === currentItem.stt;
+                  let cls =
+                    "border-slate-700 bg-slate-900/60 text-slate-100 hover:border-indigo-500";
+                  if (selectedIdx !== null) {
+                    if (isCorrectOpt)
+                      cls = "border-emerald-500 bg-emerald-500/15 text-emerald-100";
+                    else if (isChosen)
+                      cls = "border-rose-500 bg-rose-500/15 text-rose-100";
+                    else cls = "border-slate-800 bg-slate-900/40 text-slate-400";
+                  }
+                  const label =
+                    mode === "en2vi"
+                      ? opt.meaning_vi
+                      : `${opt.term}${opt.ipa ? `  (${opt.ipa})` : ""}`;
+
+                  return (
+                    <button
+                      key={opt.stt}
+                      disabled={selectedIdx !== null}
+                      onClick={() => handleSelectOption(idx)}
+                      className={`flex items-start gap-3 rounded-xl border-2 px-4 py-3.5 text-left text-sm transition sm:text-base ${cls}`}
+                    >
+                      <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-white/10 text-xs font-bold">
+                        {idx + 1}
+                      </span>
+                      <span>{label}</span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              {selectedIdx !== null && (
+                <div
+                  className={`mt-5 rounded-xl border p-4 ${
+                    options[selectedIdx]?.stt === currentItem.stt
+                      ? "border-emerald-500/40 bg-emerald-950/20"
+                      : "border-rose-500/40 bg-rose-950/20"
+                  }`}
+                >
+                  <div className="mb-2 flex items-center justify-between gap-2">
+                    {options[selectedIdx]?.stt === currentItem.stt ? (
+                      <span className="inline-flex items-center gap-1.5 font-bold text-emerald-400">
+                        <CheckCircle2 className="h-5 w-5" /> Chính xác!
+                      </span>
+                    ) : (
+                      <span className="inline-flex items-center gap-1.5 font-bold text-rose-400">
+                        <XCircle className="h-5 w-5" /> Chưa đúng
+                      </span>
+                    )}
+                    <button
+                      onClick={goNext}
+                      className="rounded-lg bg-indigo-600 px-4 py-1.5 text-sm font-semibold text-white hover:bg-indigo-500"
+                    >
+                      Tiếp theo →
+                    </button>
+                  </div>
+                  <div className="text-sm">
+                    <strong className="text-white">{currentItem.term}</strong>{" "}
+                    <span className="text-indigo-300">{currentItem.ipa}</span> —{" "}
+                    <span className="text-slate-200">{currentItem.meaning_vi}</span>
+                  </div>
+                  {currentItem.notes && (
+                    <div className="mt-2 whitespace-pre-line border-t border-slate-700/70 pt-2 text-xs text-slate-300 sm:text-sm">
+                      {currentItem.notes}
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
+          )}
+
+          <p className="mt-4 text-center text-xs text-slate-500">
+            Phím tắt: 1–4 chọn đáp án · Enter/Space sang câu tiếp · R nghe phát âm
+          </p>
+        </section>
+      )}
+
+      {/* QUIZ TAB - SUMMARY */}
+      {tab === "quiz" && view === "summary" && (
+        <section className="rounded-2xl border border-slate-700/80 bg-slate-800/90 p-6 shadow-2xl">
+          <h2 className="text-xl font-bold text-white">Hoàn thành lượt ôn tập!</h2>
+          <p className="text-sm text-slate-400">
+            Chế độ:{" "}
+            {mode === "en2vi"
+              ? "Anh → Việt"
+              : mode === "vi2en"
+              ? "Việt → Anh"
+              : "Flashcard"}
+          </p>
+
+          <div className="my-5 grid grid-cols-3 gap-3">
+            <div className="rounded-xl border border-slate-700 bg-slate-900/60 p-4 text-center">
+              <div className="text-2xl font-extrabold text-emerald-400">
+                {correctItems.length}/{sessionItems.length}
+              </div>
+              <div className="text-xs text-slate-400">Số câu đúng</div>
+            </div>
+            <div className="rounded-xl border border-slate-700 bg-slate-900/60 p-4 text-center">
+              <div className="text-2xl font-extrabold text-indigo-300">
+                {sessionItems.length
+                  ? Math.round((correctItems.length / sessionItems.length) * 100)
+                  : 0}
+                %
+              </div>
+              <div className="text-xs text-slate-400">Chính xác</div>
+            </div>
+            <div className="rounded-xl border border-slate-700 bg-slate-900/60 p-4 text-center">
+              <div className="text-2xl font-extrabold text-slate-100">
+                {elapsedSecs >= 60
+                  ? `${Math.floor(elapsedSecs / 60)}m ${elapsedSecs % 60}s`
+                  : `${elapsedSecs}s`}
+              </div>
+              <div className="text-xs text-slate-400">Thời gian</div>
+            </div>
+          </div>
+
+          {wrongItems.length > 0 && (
+            <div className="mb-5">
+              <div className="mb-2 text-xs font-semibold uppercase tracking-wider text-slate-400">
+                Các từ vừa làm sai ({wrongItems.length})
+              </div>
+              <div className="max-h-72 space-y-2 overflow-y-auto pr-1">
+                {wrongItems.map((w) => (
+                  <div
+                    key={w.stt}
+                    className="rounded-xl border border-slate-700 bg-slate-900/60 p-3 text-sm"
+                  >
+                    <div className="flex flex-wrap items-center gap-2">
+                      <strong className="text-rose-300">{w.term}</strong>
+                      <span className="text-xs text-indigo-300">{w.ipa}</span>
+                      <span className="text-xs text-slate-400">
+                        ({w.part} • {w.level})
+                      </span>
+                    </div>
+                    <div className="mt-0.5 text-slate-200">{w.meaning_vi}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <div className="flex flex-wrap gap-2.5">
+            {wrongItems.length > 0 && (
+              <button
+                onClick={() => startSession(wrongItems, true)}
+                className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-500"
+              >
+                <RotateCcw className="h-4 w-4" />
+                Làm lại các câu sai
+              </button>
+            )}
+            <button
+              onClick={() => {
+                const stts = correctItems
+                  .map((x) => x.stt)
+                  .sort((a, b) => a - b)
+                  .join(", ");
+                if (stts) navigator.clipboard?.writeText(stts);
+                setCopyMsg(
+                  stts
+                    ? `Đã copy ${correctItems.length} STT: ${stts}`
+                    : "Chưa có từ nào đúng ở lượt này."
+                );
+              }}
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900 px-4 py-2.5 text-sm font-semibold text-slate-200 hover:border-slate-500"
+            >
+              <Copy className="h-4 w-4" />
+              Copy STT các từ đã đúng
+            </button>
+            <button
+              onClick={() => setView("setup")}
+              className="rounded-xl border border-slate-700 bg-slate-900 px-4 py-2.5 text-sm font-semibold text-slate-200 hover:border-slate-500"
+            >
+              Về màn hình chính
+            </button>
+          </div>
+
+          {copyMsg && <p className="mt-3 text-xs text-emerald-300">{copyMsg}</p>}
+        </section>
+      )}
+    </div>
+  );
+}

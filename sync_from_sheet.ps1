@@ -23,8 +23,16 @@ foreach ($r in $rows) {
     }
 }
 
-$json = $items | ConvertTo-Json -Depth 5
-$jsContent = "window.VOCAB_META = { sheet: 'ETS-2026 - Test 01', totalInSheet: $($rows.Count), quizCount: $($items.Count), updatedAt: '$(Get-Date -Format 'yyyy-MM-dd HH:mm')' };`nwindow.VOCAB_DATA = $json;`n"
-$outPath = Join-Path $PSScriptRoot "data\vocab.js"
-[System.IO.File]::WriteAllText($outPath, $jsContent, [System.Text.UTF8Encoding]::new($false))
-Write-Host "Updated data/vocab.js with $($items.Count) FALSE items (out of $($rows.Count) total)."
+$payload = [PSCustomObject]@{
+    meta = [PSCustomObject]@{
+        sheet = "ETS-2026 - Test 01"
+        totalInSheet = $rows.Count
+        quizCount = $items.Count
+        updatedAt = (Get-Date -Format "yyyy-MM-dd HH:mm")
+    }
+    items = $items
+}
+
+$outPath = Join-Path $PSScriptRoot "src\data\ets2026-test1.json"
+[System.IO.File]::WriteAllText($outPath, ($payload | ConvertTo-Json -Depth 6), [System.Text.UTF8Encoding]::new($false))
+Write-Host "Updated src/data/ets2026-test1.json with $($items.Count) FALSE items (out of $($rows.Count) total)."
