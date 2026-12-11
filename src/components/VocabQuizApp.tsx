@@ -113,6 +113,7 @@ export default function VocabQuizApp({ dataset }: Props) {
   const [correctItems, setCorrectItems] = useState<VocabItem[]>([]);
   const [wrongItems, setWrongItems] = useState<VocabItem[]>([]);
   const [streak, setStreak] = useState(0);
+  const [autoSpeak, setAutoSpeak] = useState(true);
   const [startTime, setStartTime] = useState(0);
   const [elapsedSecs, setElapsedSecs] = useState(0);
   const [copyMsg, setCopyMsg] = useState("");
@@ -188,6 +189,18 @@ export default function VocabQuizApp({ dataset }: Props) {
   );
 
   const currentItem = sessionItems[currentIdx];
+
+  useEffect(() => {
+    if (
+      tab === "quiz" &&
+      view === "running" &&
+      autoSpeak &&
+      currentItem &&
+      (mode === "en2vi" || mode === "flashcard")
+    ) {
+      speakWord(currentItem.term);
+    }
+  }, [tab, view, autoSpeak, currentItem, mode]);
 
   const handleSelectOption = useCallback(
     (idx: number) => {
@@ -581,6 +594,17 @@ export default function VocabQuizApp({ dataset }: Props) {
               <span>
                 Đúng: <strong className="text-emerald-600">{correctItems.length}</strong>
               </span>
+              <button
+                onClick={() => setAutoSpeak((v) => !v)}
+                className={`rounded-lg border px-2.5 py-1 text-xs font-medium transition ${
+                  autoSpeak
+                    ? "border-indigo-200 bg-indigo-50 text-indigo-700"
+                    : "border-slate-200 bg-slate-50 text-slate-500"
+                }`}
+                title="Bật/tắt tự động phát âm khi chuyển câu"
+              >
+                🔊 Tự đọc: {autoSpeak ? "BẬT" : "TẮT"}
+              </button>
               <button
                 onClick={() => setView("setup")}
                 className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-600 hover:border-slate-300 hover:text-slate-900"
