@@ -109,7 +109,7 @@ export default function VocabQuizApp({ dataset }: Props) {
 
   const [mode, setMode] = useState<QuizMode>("en2vi");
   const [partFilter, setPartFilter] = useState<string>("ALL");
-  const [levelFilter, setLevelFilter] = useState<string>("ALL");
+  const [selectedLevels, setSelectedLevels] = useState<string[]>([]);
   const [masteryFilter, setMasteryFilter] = useState<MasteryFilter>("ALL");
   const [limit, setLimit] = useState<string>("30");
 
@@ -174,6 +174,23 @@ export default function VocabQuizApp({ dataset }: Props) {
 
   const [searchText, setSearchText] = useState("");
   const [browsePart, setBrowsePart] = useState("ALL");
+  const [browseLevel, setBrowseLevel] = useState("ALL");
+
+  const levelCounts = useMemo(() => {
+    const counts: Record<string, number> = { B1: 0, B2: 0, C1: 0, C2: 0 };
+    for (const item of allItems) {
+      for (const lv of ["B1", "B2", "C1", "C2"]) {
+        if (item.level.includes(lv)) counts[lv]++;
+      }
+    }
+    return counts;
+  }, [allItems]);
+
+  const toggleLevel = useCallback((lv: string) => {
+    setSelectedLevels((prev) =>
+      prev.includes(lv) ? prev.filter((x) => x !== lv) : [...prev, lv]
+    );
+  }, []);
 
   const parts = useMemo(
     () => [...new Set(allItems.map((x) => x.part).filter(Boolean))].sort(),
@@ -197,7 +214,12 @@ export default function VocabQuizApp({ dataset }: Props) {
   const filteredPool = useMemo(() => {
     return allItems.filter((item) => {
       if (partFilter !== "ALL" && item.part !== partFilter) return false;
-      if (levelFilter !== "ALL" && !item.level.includes(levelFilter)) return false;
+      if (
+        selectedLevels.length > 0 &&
+        !selectedLevels.some((lv) => item.level.includes(lv))
+      ) {
+        return false;
+      }
       const p = progress[item.stt];
       if (masteryFilter === "NEW_OR_WEAK") {
         if (p && p.lastResult === "correct" && p.correct >= 2) return false;
@@ -208,7 +230,7 @@ export default function VocabQuizApp({ dataset }: Props) {
       }
       return true;
     });
-  }, [allItems, partFilter, levelFilter, masteryFilter, progress]);
+  }, [allItems, partFilter, selectedLevels, masteryFilter, progress]);
 
   const buildOptions = useCallback(
     (target: VocabItem) => {
@@ -337,6 +359,7 @@ export default function VocabQuizApp({ dataset }: Props) {
     const q = searchText.trim().toLowerCase();
     return allItems.filter((item) => {
       if (browsePart !== "ALL" && item.part !== browsePart) return false;
+      if (browseLevel !== "ALL" && !item.level.includes(browseLevel)) return false;
       if (!q) return true;
       return (
         item.term.toLowerCase().includes(q) ||
@@ -344,7 +367,7 @@ export default function VocabQuizApp({ dataset }: Props) {
         String(item.stt).includes(q)
       );
     });
-  }, [allItems, searchText, browsePart]);
+  }, [allItems, searchText, browsePart, browseLevel]);
 
   return (
     <div className="mx-auto max-w-3xl px-3 py-4 pb-28 sm:px-4 sm:py-6 sm:pb-16">
@@ -409,6 +432,18 @@ export default function VocabQuizApp({ dataset }: Props) {
               {parts.map((p) => (
                 <option key={p} value={p}>
                   {p}
+                </option>
+              ))}
+            </select>
+            <select
+              value={browseLevel}
+              onChange={(e) => setBrowseLevel(e.target.value)}
+              className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm text-slate-800 focus:border-indigo-500 focus:outline-none"
+            >
+              <option value="ALL">Tất cả Level</option>
+              {["B1", "B2", "C1", "C2"].map((lv) => (
+                <option key={lv} value={lv}>
+                  {lv} ({levelCounts[lv]})
                 </option>
               ))}
             </select>
@@ -539,36 +574,54 @@ export default function VocabQuizApp({ dataset }: Props) {
             </div>
 
             <div className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
-              2. Bộ lọc câu hỏi
+              2. Chọn Level muốn luyện (chọn được nhiều)
             </div>
-            <div className="mb-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mb-5 flex flex-wrap gap-2">
+              <button
+                type="button"
+                onClick={() => setSelectedLevels([])}
+                className={`rounded-full border px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
+                  selectedLevels.length === 0
+                    ? "border-indigo-600 bg-indigo-600 text-white shadow-sm"
+                    : "border-slate-200 bg-slate-50 text-slate-700 hover:border-indigo-300"
+                }`}
+              >
+                Tất cả ({allItems.length})
+              </button>
+              {["B1", "B2", "C1", "C2"].map((lv) => {
+                const active = selectedLevels.includes(lv);
+                return (
+                  <button
+                    key={lv}
+                    type="button"
+                    onClick={() => toggleLevel(lv)}
+                    className={`rounded-full border px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
+                      active
+                        ? "border-indigo-600 bg-indigo-600 text-white shadow-sm"
+                        : "border-slate-200 bg-slate-50 text-slate-700 hover:border-indigo-300"
+                    }`}
+                  >
+                    {lv} ({levelCounts[lv]})
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
+              3. Bộ lọc bổ sung
+            </div>
+            <div className="mb-6 grid gap-3 sm:grid-cols-3">
               <div>
                 <label className="mb-1 block text-xs font-medium text-slate-500">Part</label>
                 <select
                   value={partFilter}
                   onChange={(e) => setPartFilter(e.target.value)}
-                  className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm text-slate-800 focus:border-indigo-500 focus:outline-none"
+                  className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-base text-slate-800 focus:border-indigo-500 focus:outline-none sm:text-sm"
                 >
                   <option value="ALL">Tất cả Part</option>
                   {parts.map((p) => (
                     <option key={p} value={p}>
                       {p}
-                    </option>
-                  ))}
-                </select>
-              </div>
-
-              <div>
-                <label className="mb-1 block text-xs font-medium text-slate-500">Level</label>
-                <select
-                  value={levelFilter}
-                  onChange={(e) => setLevelFilter(e.target.value)}
-                  className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm text-slate-800 focus:border-indigo-500 focus:outline-none"
-                >
-                  <option value="ALL">Tất cả Level</option>
-                  {["B1", "B2", "C1", "C2"].map((lv) => (
-                    <option key={lv} value={lv}>
-                      {lv}
                     </option>
                   ))}
                 </select>
@@ -581,7 +634,7 @@ export default function VocabQuizApp({ dataset }: Props) {
                 <select
                   value={masteryFilter}
                   onChange={(e) => setMasteryFilter(e.target.value as MasteryFilter)}
-                  className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm text-slate-800 focus:border-indigo-500 focus:outline-none"
+                  className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-base text-slate-800 focus:border-indigo-500 focus:outline-none sm:text-sm"
                 >
                   <option value="ALL">Tất cả (306 từ FALSE)</option>
                   <option value="NEW_OR_WEAK">Chưa thuộc / Mới</option>
@@ -597,7 +650,7 @@ export default function VocabQuizApp({ dataset }: Props) {
                 <select
                   value={limit}
                   onChange={(e) => setLimit(e.target.value)}
-                  className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm text-slate-800 focus:border-indigo-500 focus:outline-none"
+                  className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-base text-slate-800 focus:border-indigo-500 focus:outline-none sm:text-sm"
                 >
                   <option value="20">20 câu</option>
                   <option value="30">30 câu</option>
