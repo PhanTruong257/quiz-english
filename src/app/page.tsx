@@ -1,8 +1,25 @@
-import rawDataset from "@/data/ets2026-test1.json";
-import VocabQuizApp from "@/components/VocabQuizApp";
+import rawTest1 from "@/data/ets2026-test1.json";
+import rawTest2 from "@/data/ets2026-test2.json";
+import TestSelectorShell, { type TestDatasetEntry } from "@/components/TestSelectorShell";
 import type { VocabDataset } from "@/types/vocab";
 
 export default function HomePage() {
-  const dataset = rawDataset as VocabDataset;
-  return <VocabQuizApp dataset={dataset} />;
+  const tests: TestDatasetEntry[] = [
+    {
+      id: "ets2026-test1",
+      label: "ETS 2026 - Test 01",
+      subtitle: "483 từ (306 quiz)",
+      storageKey: "toeic_ets2026_test1_progress_v1",
+      dataset: rawTest1 as VocabDataset,
+    },
+    {
+      id: "ets2026-test2",
+      label: "ETS 2026 - Test 02",
+      subtitle: "369 từ B1–C2",
+      storageKey: "toeic_ets2026_test2_progress_v1",
+      dataset: rawTest2 as VocabDataset,
+    },
+  ];
+
+  return <TestSelectorShell tests={tests} />;
 }

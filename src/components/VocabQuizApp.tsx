@@ -98,9 +98,10 @@ function playFeedbackSound(isCorrect: boolean) {
 
 interface Props {
   dataset: VocabDataset;
+  storageKey?: string;
 }
 
-export default function VocabQuizApp({ dataset }: Props) {
+export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Props) {
   const allItems = dataset.items;
   const meta = dataset.meta;
 
@@ -117,21 +118,21 @@ export default function VocabQuizApp({ dataset }: Props) {
 
   useEffect(() => {
     try {
-      const saved = localStorage.getItem(STORAGE_KEY);
+      const saved = localStorage.getItem(storageKey);
       if (saved) setProgress(JSON.parse(saved) as ProgressMap);
     } catch {
       // ignore storage errors
     }
-  }, []);
+  }, [storageKey]);
 
   const saveProgress = useCallback((next: ProgressMap) => {
     setProgress(next);
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+      localStorage.setItem(storageKey, JSON.stringify(next));
     } catch {
       // ignore storage errors
     }
-  }, []);
+  }, [storageKey]);
 
   const recordResult = useCallback((stt: number, isCorrect: boolean) => {
     setProgress((prev) => {
@@ -151,13 +152,13 @@ export default function VocabQuizApp({ dataset }: Props) {
         },
       };
       try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+        localStorage.setItem(storageKey, JSON.stringify(next));
       } catch {
         // ignore
       }
       return next;
     });
-  }, []);
+  }, [storageKey]);
 
   const [sessionItems, setSessionItems] = useState<VocabItem[]>([]);
   const [currentIdx, setCurrentIdx] = useState(0);
