@@ -440,7 +440,7 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
   }, [allItems, searchText, browsePart, browseLevel]);
 
   return (
-    <div className={`mx-auto px-3 py-4 pb-28 sm:px-4 sm:py-6 sm:pb-16 ${tab === "browse" ? "max-w-7xl" : view === "playing" && mode !== "flashcard" ? "max-w-6xl" : "max-w-3xl"}`}>
+    <div className={`mx-auto px-3 py-4 pb-28 sm:px-4 sm:py-6 sm:pb-16 ${tab === "browse" ? "max-w-7xl" : view === "running" && mode !== "flashcard" ? "max-w-6xl" : "max-w-3xl"}`}>
       {/* Header */}
       <header className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <div>
