@@ -958,8 +958,6 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                 })}
               </div>
 
-              </div>
-
               {selectedIdx !== null && (
                 <div className="lg:col-span-5">
                   <div
@@ -1030,6 +1028,7 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                   </div>
                 </div>
               )}
+              </div>
             </div>
           )}
 
