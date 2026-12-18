@@ -1,0 +1,321 @@
+{
+    "meta":  {
+                 "sheet":  "TOEIC - GRAMMAR",
+                 "total":  39,
+                 "updatedAt":  "2026-12-18 21:47"
+             },
+    "items":  [
+                  {
+                      "stt":  1,
+                      "group":  "1. Từ loại",
+                      "topic":  "Vị trí Tính từ (Adj) bổ nghĩa Danh từ",
+                      "formula":  "1) a/an/the/sở hữu/V + _____ + N → điền Tính từ (Adj)\n2) Linking V (be, seem, remain, become) + _____ → điền Adj",
+                      "trap":  "Cẩn thận bẫy đuôi danh từ (products) hoặc động từ (produce/produces) khi đứng ngay trước danh từ chính (habits).",
+                      "example":  "New hires develop productive habits that streamline daily tasks.\n→ Nhân viên mới hình thành những thói quen hiệu quả giúp tinh giản công việc."
+                  },
+                  {
+                      "stt":  2,
+                      "group":  "1. Từ loại",
+                      "topic":  "Vị trí Trạng từ (Adv)",
+                      "formula":  "1) Adv + Adj (extremely hot, highly productive)\n2) Adv + V / V + (O) + Adv\n3) Đứng đầu câu trước dấu phẩy: _____, S + V",
+                      "trap":  "Chú ý ngoại lệ: sau động từ nối (be, look, feel, seem, become, remain) dùng Tính từ, KHÔNG dùng Trạng từ (trừ khi Adv bổ nghĩa cho Adj phía sau: is completely free).",
+                      "example":  "The kiln in the corner gets extremely hot.\n→ Lò nung ở góc phòng trở nên cực kỳ nóng."
+                  },
+                  {
+                      "stt":  3,
+                      "group":  "1. Từ loại",
+                      "topic":  "Vị trí Danh từ (N) — Chủ ngữ, Tân ngữ \u0026 Danh từ ghép",
+                      "formula":  "1) Làm Chủ ngữ trước Động từ: (a/the/sở hữu/Adj) + _____ + V (chia thì)\n2) Sau Giới từ (of, in, for, with, despite) hoặc Ngoại động từ\n3) Danh từ ghép: N1 + N2 (product line, parking restrictions)",
+                      "trap":  "• Chú ý số ít / số nhiều của Danh từ: nhìn vào động từ chia thì phía sau (have been → chọn restrictions số nhiều) hoặc mạo từ a/an (chọn số ít).\n• Danh từ đếm được đứng một mình KHÔNG có mạo từ a/an/the phía trước (đặc biệt sau unlimited, various, multiple, no) → chọn SỐ NHIỀU (make unlimited transfers, pay no account fees).\n• Phân biệt danh từ chỉ người (producer) vs danh từ chỉ vật/khái niệm (productivity).",
+                      "example":  "The new downtown parking restrictions have been met with opposition.\n→ Các quy định hạn chế đỗ xe mới ở trung tâm đã vấp phải sự phản đối."
+                  },
+                  {
+                      "stt":  4,
+                      "group":  "1. Từ loại",
+                      "topic":  "Tính từ phân từ trước Danh từ (V-ing vs V-ed)",
+                      "formula":  "a/an/the/sở hữu + _____ + N:\n• V-ing = chủ động / đang diễn ra / gây cảm giác (rising prices, lasting impact)\n• V-ed = bị động / đã hoàn tất / người cảm nhận (attached file, revised schedule)",
+                      "trap":  "Bẫy 1: Nội động từ (last, happen, occur, arrive, exist) KHÔNG có V-ed làm tính từ đứng trước N (loại ngay lasted).\nBẫy 2: Bản thân từ gốc đôi khi đã là Tính từ (như last = cuối cùng).",
+                      "example":  "The last antique shop will close down next month. / Please review the attached file.\n→ Cửa hàng đồ cổ cuối cùng sẽ đóng cửa tháng tới. / Vui lòng xem tệp đính kèm."
+                  },
+                  {
+                      "stt":  5,
+                      "group":  "1. Từ loại",
+                      "topic":  "Linking Verb + Tính từ (V-ed vs V-ing)",
+                      "formula":  "S + be / seem / become / feel / remain / look + Tính từ\n• Chủ ngữ NGƯỜI (cảm nhận) → V-ed (pleased, satisfied, interested)\n• Chủ ngữ VẬT (gây ra) → V-ing (pleasing, satisfying, interesting)",
+                      "trap":  "Bẫy: sau seem / feel / remain KHÔNG chọn Trạng từ (-ly) như pleasingly; phải chọn Tính từ.",
+                      "example":  "Customers seemed pleased by the expanded selection of titles.\n→ Khách hàng có vẻ hài lòng với bộ sưu tập đầu sách được mở rộng."
+                  },
+                  {
+                      "stt":  6,
+                      "group":  "1. Từ loại",
+                      "topic":  "Object Complement (Bổ ngữ tân ngữ): find / make / keep / consider + O + Adj",
+                      "formula":  "S + find / make / keep / consider / leave + Tân ngữ (O) + Tính từ (Adj)\n• Tính từ đứng cuối để bổ nghĩa TRỰC TIẾP cho Tân ngữ (O), chứ không bổ nghĩa cho động từ.",
+                      "trap":  "• Bẫy 1: Nhầm chọn Trạng từ (-ly) vì thấy đứng cuối câu sau động từ.\n• Bẫy 2: Phân biệt V-ed (người cảm thấy: satisfied) vs Tính từ chỉ tính chất vật (dịch vụ đáng hài lòng: satisfactory).",
+                      "example":  "We hope you found our services satisfactory.\n→ Chúng tôi hy vọng bạn thấy dịch vụ của chúng tôi đạt yêu cầu."
+                  },
+                  {
+                      "stt":  7,
+                      "group":  "1. Từ loại",
+                      "topic":  "Mệnh đề quan hệ rút gọn (V-ed vs V-ing)",
+                      "formula":  "N + V-ing (chủ động: tự làm) vs. N + V3/ed (bị động: được làm)\nDấu hiệu 2 giây: sau chỗ trống thường là giới từ (set out in..., held at..., submitted by...).",
+                      "trap":  "Không chia thì chính lần 2 nếu câu đã có động từ chính phía sau (ví dụ: ...will be withdrawn).",
+                      "example":  "Reservations that do not meet the conditions set out in the bulletin will be withdrawn.\n→ Các đơn không đáp ứng điều kiện được nêu trong bản tin sẽ bị rút lại."
+                  },
+                  {
+                      "stt":  8,
+                      "group":  "2. Đại từ \u0026 Hạn định",
+                      "topic":  "Đại từ: S / O / Sở hữu / Đại từ sở hữu / Phản thân",
+                      "formula":  "• Chủ ngữ (+ V): he / she / they\n• Tân ngữ (sau V / Giới từ): him / her / them\n• Tính từ sở hữu (+ N): his / her / their (BẮT BUỘC có N sau)\n• Đại từ sở hữu (đứng 1 mình, CẤM có N sau): his / hers / theirs (= của anh ấy/cô ấy/họ, thay cho N đã nhắc trước)\n• Phản thân (đứng 1 mình): himself / herself / themselves → dùng khi (1) S và O cùng 1 người, hoặc (2) cuối câu / sau \u0027by\u0027 để nhấn mạnh \u0027tự làm\u0027",
+                      "trap":  "Phân biệt nhanh hers vs herself (cả 2 đều KHÔNG có N sau):\n• Chọn hers/theirs khi thay cho 1 vật/sự việc đã nhắc (sau than/of/to be: My report is ready, hers isn\u0027t; a friend of hers).\n• Chọn herself/himself khi S và O cùng 1 người (She introduced herself) hoặc nhấn mạnh \u0027tự làm\u0027 (She did it herself / by herself).",
+                      "example":  "Update their contact details. / Our office is larger than hers. / Ms. Ayo led the project herself.\n→ Cập nhật thông tin của họ. / Văn phòng ta lớn hơn của cô ấy. / Bà Ayo tự mình dẫn dắt dự án."
+                  },
+                  {
+                      "stt":  9,
+                      "group":  "2. Đại từ \u0026 Hạn định",
+                      "topic":  "this / that / these / those (và those + V-ing / that of)",
+                      "formula":  "• Số ít: this (này), that (kia)\n• Số nhiều: these (này), those (kia)\n• Công thức tủ TOEIC 1: those + who / V-ing (= những người mà...)\n• Công thức tủ TOEIC 2: that of (số ít) / those of (số nhiều) dùng khi so sánh để tránh lặp danh từ.",
+                      "trap":  "Bẫy hay gặp: trong cụm \"for _____ seeking...\" hay \"_____ who register...\", BẮT BUỘC dùng those (KHÔNG dùng them, they, hay these).",
+                      "example":  "Recommended for those seeking to sharpen their skills. / Sales in March exceeded those of February.\n→ Khuyến nghị cho những ai đang muốn mài giũa kỹ năng. / Doanh số tháng 3 vượt doanh số tháng 2."
+                  },
+                  {
+                      "stt":  10,
+                      "group":  "2. Đại từ \u0026 Hạn định",
+                      "topic":  "any (trong câu phủ định / nghi vấn)",
+                      "formula":  "not + V + any + N (số nhiều / không đếm được)\nNghĩa: không ... bất kỳ ... nào.",
+                      "trap":  "Tránh nhầm với giới từ (between), liên từ (whether + S + V), từ nghi vấn (which). Sau ngoại động từ phủ định + danh từ số nhiều → chọn any.",
+                      "example":  "The manager will not authorize any renovations until the budget is finalized.\n→ Quản lý sẽ không phê duyệt bất kỳ hạng mục cải tạo nào cho đến khi chốt ngân sách."
+                  },
+                  {
+                      "stt":  11,
+                      "group":  "2. Đại từ \u0026 Hạn định",
+                      "topic":  "each / every + Danh từ số ít",
+                      "formula":  "• each / every + N (số ít) + V (số ít)\n• each of + the/sở hữu + N (số nhiều) + V (số ít)",
+                      "trap":  "\"every\" KHÔNG đi trực tiếp với \"of\" (không nói \"every of the members\", phải nói \"each of the members\" hoặc \"every member\").",
+                      "example":  "Every session includes all the materials you will need.\n→ Mỗi buổi học đều bao gồm toàn bộ vật liệu bạn sẽ cần."
+                  },
+                  {
+                      "stt":  12,
+                      "group":  "3. Mệnh đề quan hệ",
+                      "topic":  "Đại từ quan hệ (who / whom / whose / which / that vs. what)",
+                      "formula":  "• Người + who + V | Người + whom + S + V\n• N1 + whose + N2 (sở hữu của N1)\n• Danh từ (người/vật) + that / which + V / S+V\n• Động từ / Giới từ + what + V / S+V (KHÔNG có Danh từ trước what)",
+                      "trap":  "• Dấu hiệu 2 giây của whose: danh từ đứng ngay sau chỗ trống không có mạo từ (a/an/the) phía trước.\n• Phân biệt that vs. what: what = \"cái thứ mà\" (đã có sẵn danh từ bên trong) nên KHÔNG đứng sau danh từ; trước chỗ trống có Danh từ → chọn that/which (a warranty that includes...).",
+                      "example":  "The session will be led by Desmond Attah, who served as operations director.\n→ Buổi học sẽ do ông Desmond Attah, người từng làm giám đốc vận hành, dẫn dắt."
+                  },
+                  {
+                      "stt":  13,
+                      "group":  "3. Mệnh đề quan hệ",
+                      "topic":  "whoever / whichever / whatever vs. who / which",
+                      "formula":  "• who / which: PHẢI có danh từ đứng ngay trước (Attendees who...)\n• whoever / whichever / whatever: KHÔNG có danh từ đứng trước (= bất kỳ ai / cái nào / thứ gì)",
+                      "trap":  "Thấy ngay trước chỗ trống ĐÃ có danh từ (Attendees, items) → loại ngay whoever / whichever.",
+                      "example":  "Attendees who register before noon will receive a badge. / Give the form to whoever is at the desk.\n→ Người tham dự đăng ký trước trưa sẽ nhận bảng tên. / Đưa mẫu đơn cho bất kỳ ai đang ở quầy."
+                  },
+                  {
+                      "stt":  14,
+                      "group":  "4. Động từ",
+                      "topic":  "Thì Hiện tại hoàn thành (has/have + V3/ed)",
+                      "formula":  "Dấu hiệu: over the past + khoảng thời gian, for + số năm, since + mốc quá khứ, so far, recently.",
+                      "trap":  "Thấy \"over the past four seasons / over the last decade\" → chia Hiện tại hoàn thành (has/have + V3), KHÔNG chia Quá khứ đơn.",
+                      "example":  "Attendance has risen by roughly forty percent over the past four seasons.\n→ Lượng khán giả đã tăng khoảng 40% trong bốn mùa diễn qua."
+                  },
+                  {
+                      "stt":  15,
+                      "group":  "4. Động từ",
+                      "topic":  "Thể Bị động (be + V3/ed)",
+                      "formula":  "Dấu hiệu 2 giây: sau chỗ trống KHÔNG có tân ngữ trực tiếp mà thường là giới từ (by, at, in, without) hoặc trạng từ.",
+                      "trap":  "Kiểm tra chủ ngữ là vật/sự việc (reservations, sessions, equipment) → thường chia bị động (will be withdrawn, will be held).",
+                      "example":  "Reservations that do not meet the conditions will be withdrawn without further notice.\n→ Các đơn đặt chỗ không đạt điều kiện sẽ bị rút lại mà không báo trước."
+                  },
+                  {
+                      "stt":  16,
+                      "group":  "4. Động từ",
+                      "topic":  "Ngoại động từ vs. Nội động từ (+ giới từ)",
+                      "formula":  "• Đi thẳng Tân ngữ (Ngoại động từ): assist / help / support / accumulate + O\n• Bắt buộc có WITH: communicate / cooperate / collaborate + with + O\n• Bắt buộc có FOR: compensate + for + N/V-ing (bù đắp cho...) | compensate + AI + for... (bồi thường cho ai)",
+                      "trap":  "Dấu hiệu 2 giây nhìn ngay SAU chỗ trống:\n• Thấy Danh từ người KHÔNG có \u0027with\u0027 → loại communicate, cooperate, collaborate; chọn assist.\n• Thấy \u0027for + N/V-ing\u0027 → loại accumulate (ngoại động từ không đi với for); chọn compensate.",
+                      "example":  "The team will assist clients. / Job seekers can compensate for little experience.\n→ Nhóm sẽ hỗ trợ khách hàng. / Người tìm việc có thể bù đắp cho việc ít kinh nghiệm."
+                  },
+                  {
+                      "stt":  17,
+                      "group":  "5. Giới từ vs. Liên từ",
+                      "topic":  "despite / in spite of vs. although / even though",
+                      "formula":  "• despite / in spite of + Cụm danh từ / V-ing\n• although / even though / though + Mệnh đề (S + V)",
+                      "trap":  "Lỗi hay sai nhất: \"despite of\" là SAI ngữ pháp (chỉ có \"despite\" hoặc \"in spite of\").",
+                      "example":  "Despite bad weather, the crew kept the project on schedule.\n→ Dù thời tiết xấu, đội thi công vẫn giữ dự án đúng tiến độ."
+                  },
+                  {
+                      "stt":  18,
+                      "group":  "5. Giới từ vs. Liên từ",
+                      "topic":  "because of / due to vs. because / since",
+                      "formula":  "• because of / due to / owing to + Cụm danh từ / V-ing\n• because / since / as + Mệnh đề (S + V)",
+                      "trap":  "Nhìn sau chỗ trống: nếu không có động từ chia thì (chỉ có cụm danh từ) → chọn giới từ (because of / due to).",
+                      "example":  "We apologize for any inconvenience caused by the temporary maintenance.\n→ Chúng tôi xin lỗi vì mọi bất tiện do việc bảo trì tạm thời gây ra."
+                  },
+                  {
+                      "stt":  19,
+                      "group":  "5. Giới từ vs. Liên từ",
+                      "topic":  "prior to vs. before",
+                      "formula":  "• prior to + Cụm danh từ / V-ing (trang trọng)\n• before + Cụm danh từ / V-ing / Mệnh đề (S + V)",
+                      "trap":  "\"prior\" KHÔNG đứng một mình trước danh từ/mệnh đề (phải có \"to\" nếu là giới từ: prior to...). Sau chỗ trống là S + V → chọn before.",
+                      "example":  "Gather in the lobby before the performance begins.\n→ Tập trung tại sảnh trước khi buổi diễn bắt đầu."
+                  },
+                  {
+                      "stt":  20,
+                      "group":  "5. Giới từ vs. Liên từ",
+                      "topic":  "for vs. during vs. while",
+                      "formula":  "• for + khoảng thời gian có con số (for 14 days, for two decades)\n• during + cụm danh từ sự kiện/giai đoạn (during the opening month)\n• while + Mệnh đề (S + V) hoặc V-ing",
+                      "trap":  "Không dùng \"during + số lượng thời gian\" trong các câu chia mốc thời gian đếm được; thấy \"two weeks / 18 years\" → ưu tiên for.",
+                      "example":  "Each item may be borrowed for a maximum of fourteen days.\n→ Mỗi món đồ có thể được mượn tối đa mười bốn ngày."
+                  },
+                  {
+                      "stt":  21,
+                      "group":  "5. Giới từ vs. Liên từ",
+                      "topic":  "by vs. until",
+                      "formula":  "• by + mốc thời gian: hạn chót hoàn thành 1 hành động (xong trước lúc đó)\n• until + mốc thời gian / S+V: hành động kéo dài liên tục đến lúc đó mới dừng",
+                      "trap":  "Mẹo: động từ hoàn thành (submit, reply, confirm) → dùng by; động từ kéo dài (stay, wait, continue, remain open) → dùng until.",
+                      "example":  "Please reply by 5 P.M. on Friday. / All shows will continue at Aldridge Stage until the new space is ready.\n→ Vui lòng phản hồi trước 5 giờ chiều thứ Sáu. / Mọi vở diễn tiếp tục tại Aldridge Stage cho đến khi rạp mới sẵn sàng."
+                  },
+                  {
+                      "stt":  22,
+                      "group":  "5. Giới từ",
+                      "topic":  "between vs. among vs. throughout",
+                      "formula":  "• between A and B (2 mốc / 2 đối tượng) hoặc between + N số nhiều (2 vật / các bên qua lại)\n  Dấu hiệu 2 giây: thấy \"_____ A and B\" → chọn between\n• among + N số nhiều (trong số từ 3 người/vật trở lên)\n• throughout + khu vực / thời gian số ít (trên khắp / xuyên suốt)",
+                      "trap":  "• Phân biệt between vs among: among dùng cho 3 đối tượng trở lên gộp chung thành nhóm và KHÔNG đi với cấu trúc \"... and ...\".\n• Thấy danh từ sau là khu vực số ít (the region, the country) hoặc thời gian (the day, the year) → loại between/among, chọn throughout.",
+                      "example":  "Arrival is expected between 8:00 A.M. and 10:00 A.M. / Larkwing Travel is recognized throughout the region.\n→ Dự kiến đến từ 8h đến 10h sáng. / Larkwing Travel được công nhận trên khắp khu vực."
+                  },
+                  {
+                      "stt":  24,
+                      "group":  "6. Liên từ \u0026 Mệnh đề",
+                      "topic":  "Cấu trúc song song (and / or / but)",
+                      "formula":  "A and B / A or B: A và B phải cùng từ loại (N \u0026 N, Adj \u0026 Adj, V-ing \u0026 V-ing, to V \u0026 to V).",
+                      "trap":  "Kiểm tra từ đứng ngay trước and/or để bắt đúng dạng từ loại cần điền phía sau.",
+                      "example":  "Clear the area around the oven and make sure a staff member is present.\n→ Dọn sạch khu vực quanh lò và đảm bảo có một nhân viên có mặt."
+                  },
+                  {
+                      "stt":  25,
+                      "group":  "6. Liên từ \u0026 Mệnh đề",
+                      "topic":  "rather than (thay vì — nối song song)",
+                      "formula":  "A rather than B (A thay vì B)\n• Nối 2 thành phần CÙNG loại/chức năng đối lập nhau: N vs N, V0 vs V0, Adj vs Adj, hoặc 2 cụm trạng ngữ (seven days a week rather than only on weekdays).",
+                      "trap":  "Khác với as though / each time (bắt buộc theo sau là mệnh đề S + V): thấy phía sau chỉ là cụm từ/trạng ngữ song song với vế trước → chọn rather than.",
+                      "example":  "The cafeteria serves lunch seven days a week rather than only on weekdays.\n→ Căn-tin phục vụ bữa trưa 7 ngày/tuần thay vì chỉ các ngày trong tuần."
+                  },
+                  {
+                      "stt":  26,
+                      "group":  "6. Liên từ \u0026 Mệnh đề",
+                      "topic":  "whether (vs. if)",
+                      "formula":  "1) V (ask, check, decide, confirm, know) + whether + S + V (or not)\n2) whether A or B (dù A hay B)\n3) whether + to V",
+                      "trap":  "Phân biệt với if: khi có \"or not\" ngay cạnh, đứng sau giới từ (depend on whether...), hoặc đứng trước \"to V\" → BẮT BUỘC dùng whether, không dùng if.",
+                      "example":  "Please call to let me know whether that time works for you.\n→ Vui lòng gọi để cho tôi biết liệu khung giờ đó có tiện cho bạn không."
+                  },
+                  {
+                      "stt":  27,
+                      "group":  "6. Liên từ \u0026 Mệnh đề",
+                      "topic":  "unless (= if ... not)",
+                      "formula":  "unless + S + V (khẳng định) = nếu ... không / trừ khi ...",
+                      "trap":  "Trong mệnh đề sau unless KHÔNG dùng phủ định (not) nữa để tránh phủ định kép.",
+                      "example":  "Unless you notify us of changes, your original reservation will stand.\n→ Trừ khi bạn thông báo thay đổi, đặt chỗ ban đầu của bạn sẽ vẫn giữ nguyên."
+                  },
+                  {
+                      "stt":  28,
+                      "group":  "6. Liên từ \u0026 Mệnh đề",
+                      "topic":  "Đảo ngữ Điều kiện loại 1 (Should + S + V)",
+                      "formula":  "Should + S + V (nguyên mẫu), S + will / can / V (mệnh lệnh)...\n(= If + S + should + V...)",
+                      "trap":  "Rất hay gặp đầu câu trong email/thư thoại TOEIC trang trọng: \"Should you need...\" (= Nếu bạn cần...).",
+                      "example":  "Should you need to change any of the details, just call us at 555-0173.\n→ Nếu quý khách cần thay đổi bất kỳ chi tiết nào, chỉ cần gọi cho chúng tôi theo số 555-0173."
+                  },
+                  {
+                      "stt":  29,
+                      "group":  "6. Liên từ \u0026 Mệnh đề",
+                      "topic":  "before / after / since / while / when + V-ing",
+                      "formula":  "1) Có chủ ngữ: before / after / since / while + S + V\n2) Rút gọn cùng chủ ngữ: before / after / since / while + V-ing",
+                      "trap":  "Dấu hiệu 2 giây: nhìn ngay sau before / after / since nếu KHÔNG có chủ ngữ S (mà 4 đáp án là động từ) → chọn ngay V-ing.",
+                      "example":  "The committee will review three proposals before deciding on a vendor.\n→ Ủy ban sẽ xem xét ba đề xuất trước khi quyết định chọn một nhà cung cấp."
+                  },
+                  {
+                      "stt":  30,
+                      "group":  "6. Liên từ \u0026 Mệnh đề",
+                      "topic":  "Trạng từ liên kết (however / nevertheless / therefore / moreover)",
+                      "formula":  "• S + V. However / Nevertheless / Therefore / Moreover, S + V.\n• S + V; however / nevertheless / therefore, S + V.\n(Dấu hiệu: đứng đầu câu sau dấu chấm/chấm phẩy và thường CÓ DẤU PHẨY ngay sau).",
+                      "trap":  "• Bẫy kinh điển: Trạng từ liên kết KHÔNG tự nối 2 mệnh đề chỉ bằng dấu phẩy (S + V, however S + V → SAI; phải dùng liên từ but/although).\n• Phân biệt nghĩa: however/nevertheless (tuy nhiên) | therefore (do đó) | moreover/furthermore (hơn nữa).",
+                      "example":  "The weather was cold; nevertheless, the fair was crowded.\n→ Thời tiết lạnh; tuy nhiên, hội chợ vẫn đông đúc."
+                  },
+                  {
+                      "stt":  31,
+                      "group":  "6. Liên từ \u0026 Mệnh đề",
+                      "topic":  "in order to / so as to vs. so that",
+                      "formula":  "• in order to / so as to + V (nguyên mẫu)\n• so that + Mệnh đề (S + can/will/may + V)",
+                      "trap":  "Nhìn sau chỗ trống: thấy V nguyên mẫu → in order to; thấy S + V (can/will) → so that.",
+                      "example":  "Please reply by Monday so that we can confirm seating.\n→ Vui lòng phản hồi trước thứ Hai để chúng tôi có thể xác nhận chỗ ngồi."
+                  },
+                  {
+                      "stt":  32,
+                      "group":  "7. Cấu trúc cố định",
+                      "topic":  "be subject to (+ N / V-ing)",
+                      "formula":  "S + be + subject to + Cụm danh từ\nNghĩa: phải chịu (phí, phạt), tùy thuộc vào (thay đổi, phê duyệt).",
+                      "trap":  "\"to\" ở đây là GIỚI TỪ nên theo sau là Danh từ hoặc V-ing, không đi với V nguyên mẫu.",
+                      "example":  "Items returned after the due date are subject to an overdue charge.\n→ Đồ trả sau ngày đến hạn sẽ phải chịu phí quá hạn."
+                  },
+                  {
+                      "stt":  33,
+                      "group":  "7. Cấu trúc cố định",
+                      "topic":  "Từ để hỏi + to V (what / which / where / how + to V)",
+                      "formula":  "S + V (decide, know, learn, ask, explain) + Wh-word (+ N) + to V\n(= rút gọn của mệnh đề danh ngữ: Wh-word + S + should + V)",
+                      "trap":  "Không chia thì (bought, buys) hay dùng V-ing sau cụm từ để hỏi rút gọn (which printer to buy, how to use, where to go).",
+                      "example":  "Mr. Kim was able to decide which printer to buy for the office.\n→ Ông Kim đã có thể quyết định nên mua máy in nào cho văn phòng."
+                  },
+                  {
+                      "stt":  34,
+                      "group":  "7. Cấu trúc cố định",
+                      "topic":  "Động từ + V-ing (begin, start, finish, avoid, consider, recommend)",
+                      "formula":  "• begin / start / continue + V-ing hoặc to V\n• finish / avoid / consider / recommend / postpone / suggest + V-ing (BẮT BUỘC V-ing)",
+                      "trap":  "Bẫy: thấy chủ ngữ là vật/nhà máy (The plant is to begin...) dễ nhầm sang bị động V-ed, nhưng sau \u0027begin\u0027 KHÔNG bao giờ đi trực tiếp với V-ed.",
+                      "example":  "The Southport plant is scheduled to begin manufacturing in three days.\n→ Nhà máy Southport dự kiến sẽ bắt đầu sản xuất trong ba ngày nữa."
+                  },
+                  {
+                      "stt":  35,
+                      "group":  "7. Cấu trúc cố định",
+                      "topic":  "be composed of (= consist of = be made up of)",
+                      "formula":  "S + be + composed + of + N (thành phần/số lượng)\nNghĩa: bao gồm, được cấu thành từ...",
+                      "trap":  "Bẫy: chỉ có \u0027be composed of\u0027 (có \u0027be\u0027 ở dạng bị động); KHÔNG dùng \u0027consist of\u0027 ở bị động (is consisted of → SAI).",
+                      "example":  "The Board of Directors is composed of nine members.\n→ Hội đồng quản trị bao gồm chín thành viên."
+                  },
+                  {
+                      "stt":  36,
+                      "group":  "7. Cấu trúc cố định",
+                      "topic":  "with + Danh từ + to V / V-ing / V3-ed",
+                      "formula":  "..., with + (just / only) + N + to go / remaining / left\nNghĩa: với ... còn lại / khi chỉ còn ...",
+                      "trap":  "Không dùng else, against hay namely đứng trước cụm chỉ thời gian/số lượng còn lại (just two more days to go).",
+                      "example":  "The accounting department is in first place, with just two more days to go.\n→ Phòng kế toán đang đứng đầu, khi chỉ còn hai ngày nữa là kết thúc."
+                  },
+                  {
+                      "stt":  37,
+                      "group":  "7. Cấu trúc cố định",
+                      "topic":  "rate / view / regard / describe + O + as + Adj / N",
+                      "formula":  "S + rate / view / regard / describe + O + as + Adj (hoặc N). Nghĩa: đánh giá / xem cái gì là như thế nào.",
+                      "trap":  "• Sau \u0027as\u0027 ở đây có thể là Tính từ (acceptable) hoặc Danh từ (a success). • Không nhầm với Trạng từ (-ly) hay Danh từ trừu tượng không hợp nghĩa (acceptability).",
+                      "example":  "Residents rated its transportation app as acceptable. → Cư dân đánh giá ứng dụng giao thông là đạt yêu cầu."
+                  },
+                  {
+                      "stt":  38,
+                      "group":  "5. Thì \u0026 Thể",
+                      "topic":  "before + QKĐ, QKHT (had + V3/ed)",
+                      "formula":  "before / long before + S + V2/ed, S + had + V3/ed. Diễn tả hành động xảy ra trước một mốc quá khứ khác.",
+                      "trap":  "Cẩn thận bẫy bị động (was revised): nếu sau chỗ trống có tân ngữ (the schedule) thì bắt buộc chia CHỦ ĐỘNG.",
+                      "example":  "Long before the training began, Ms. Morris had revised the schedule. → Rất lâu trước khi khóa học bắt đầu, bà Morris đã sửa lịch."
+                  },
+                  {
+                      "stt":  39,
+                      "group":  "5. Thì \u0026 Thể",
+                      "topic":  "over / in / during + the past + khoảng thời gian",
+                      "formula":  "S + have/has + V3/ed + ... + over the past ten years. (Dấu hiệu thì Hiện tại hoàn thành).",
+                      "trap":  "Không dùng \u0027since\u0027 với khoảng thời gian (the past ten years); \u0027since\u0027 chỉ đi với mốc thời gian cụ thể.",
+                      "example":  "The company has undergone several changes over the past ten years. → Công ty đã trải qua nhiều thay đổi trong 10 năm qua."
+                  },
+                  {
+                      "stt":  40,
+                      "group":  "6. Liên từ \u0026 Giới từ",
+                      "topic":  "once + S + V (một khi / ngay khi)",
+                      "formula":  "once + Mệnh đề (S + V hiện tại đơn/HTHT), S + will + V. (Chỉ thời gian trong tương lai).",
+                      "trap":  "Phân biệt với Giới từ (unlike, regarding + N) và Liên từ đối lập (whereas).",
+                      "example":  "Mr. Swan will return once the interns have arrived. → Ông Swan sẽ quay lại ngay khi các thực tập sinh đến."
+                  }
+              ]
+}
