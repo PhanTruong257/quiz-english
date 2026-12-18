@@ -900,8 +900,7 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
               </div>
             </div>
           ) : (
-            <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 lg:items-start">
-              <div className={selectedIdx !== null ? "lg:col-span-7" : "lg:col-span-12"}>
+            <div>
               <div className="mb-5">
                 <div className="flex flex-wrap items-center gap-3">
                   <h2 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
@@ -924,7 +923,8 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                 </div>
               </div>
 
-              <div className="grid gap-2.5">
+              <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 lg:items-start">
+                <div className={selectedIdx !== null ? "lg:col-span-7 grid gap-2.5" : "lg:col-span-12 grid gap-2.5"}>
                 {options.map((opt, idx) => {
                   const isChosen = selectedIdx === idx;
                   const isCorrectOpt = opt.stt === currentItem.stt;
