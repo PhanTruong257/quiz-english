@@ -993,21 +993,21 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                       return (
                         <>
                           {(syn || ant) && (
-                            <div className="mt-2 flex flex-wrap gap-1.5 text-xs">
+                            <div className="mt-2.5 flex flex-wrap gap-2 text-sm">
                               {syn && (
-                                <span className="inline-flex items-center gap-1 rounded-lg bg-sky-50 px-2.5 py-1 font-medium text-sky-800 ring-1 ring-sky-200">
+                                <span className="inline-flex items-center gap-1.5 rounded-lg bg-sky-50 px-3 py-1.5 font-medium text-sky-900 ring-1 ring-sky-200">
                                   <span className="font-bold">Đồng nghĩa:</span> {syn}
                                 </span>
                               )}
                               {ant && (
-                                <span className="inline-flex items-center gap-1 rounded-lg bg-amber-50 px-2.5 py-1 font-medium text-amber-800 ring-1 ring-amber-200">
+                                <span className="inline-flex items-center gap-1.5 rounded-lg bg-amber-50 px-3 py-1.5 font-medium text-amber-900 ring-1 ring-amber-200">
                                   <span className="font-bold">Trái nghĩa:</span> {ant}
                                 </span>
                               )}
                             </div>
                           )}
                           {cleanNotes && (
-                            <div className="mt-2 whitespace-pre-line border-t border-slate-200 pt-2 text-xs text-slate-600 sm:text-sm">
+                            <div className="mt-2.5 whitespace-pre-line border-t border-slate-200 pt-2.5 text-sm leading-relaxed text-slate-700 sm:text-base">
                               {cleanNotes}
                             </div>
                           )}
