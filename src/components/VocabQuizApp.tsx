@@ -378,7 +378,8 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
         if (e.code === "Space") {
           e.preventDefault();
           setFcFlipped((v) => !v);
-        } else if (e.key.toLowerCase() === "r") {
+        } else if (e.code === "KeyR" || e.key.toLowerCase() === "r") {
+          e.preventDefault();
           speakWord(currentItem.term);
         }
         return;
@@ -389,7 +390,8 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
       } else if (selectedIdx !== null && (e.key === "Enter" || e.code === "Space")) {
         e.preventDefault();
         goNext();
-      } else if (e.key.toLowerCase() === "r") {
+      } else if (e.code === "KeyR" || e.key.toLowerCase() === "r") {
+        e.preventDefault();
         speakWord(currentItem.term);
       }
     };
