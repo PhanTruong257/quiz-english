@@ -263,7 +263,11 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
         return false;
       }
       const p = progress[item.stt];
-      if (masteryFilter === "NEW_OR_WEAK") {
+      if (masteryFilter === "UNLEARNED") {
+        if (p) return false;
+      } else if (masteryFilter === "WEAK") {
+        if (!p || (p.lastResult === "correct" && p.correct >= 2)) return false;
+      } else if (masteryFilter === "NEW_OR_WEAK") {
         if (p && p.lastResult === "correct" && p.correct >= 2) return false;
       } else if (masteryFilter === "WRONG_BEFORE") {
         if (!p || p.wrong === 0) return false;
@@ -702,8 +706,10 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                   onChange={(e) => setMasteryFilter(e.target.value as MasteryFilter)}
                   className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-base text-slate-800 focus:border-indigo-500 focus:outline-none sm:text-sm"
                 >
-                  <option value="ALL">Tất cả (306 từ FALSE)</option>
-                  <option value="NEW_OR_WEAK">Chưa thuộc / Mới</option>
+                  <option value="ALL">Tất cả ({allItems.length} từ)</option>
+                  <option value="UNLEARNED">Chưa học (Mới hoàn toàn)</option>
+                  <option value="WEAK">Chưa kỹ (Sai hoặc mới đúng 1 lần)</option>
+                  <option value="NEW_OR_WEAK">Chưa thuộc / Mới (Gộp cả hai)</option>
                   <option value="WRONG_BEFORE">Chỉ các từ từng sai</option>
                   <option value="MASTERED">Các từ đã trả lời đúng</option>
                 </select>

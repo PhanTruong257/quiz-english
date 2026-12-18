@@ -21,7 +21,7 @@ export interface VocabDataset {
 }
 
 export type QuizMode = "en2vi" | "vi2en" | "flashcard";
-export type MasteryFilter = "ALL" | "NEW_OR_WEAK" | "WRONG_BEFORE" | "MASTERED";
+export type MasteryFilter = "ALL" | "UNLEARNED" | "WEAK" | "NEW_OR_WEAK" | "WRONG_BEFORE" | "MASTERED";
 
 export interface WordProgress {
   correct: number;
