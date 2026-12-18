@@ -1,5 +1,6 @@
 import rawTest1 from "@/data/ets2026-test1.json";
 import rawTest2 from "@/data/ets2026-test2.json";
+import rawTest3 from "@/data/ets2026-test3.json";
 import TestSelectorShell, { type TestDatasetEntry } from "@/components/TestSelectorShell";
 import type { VocabDataset } from "@/types/vocab";
 
@@ -18,6 +19,13 @@ export default function HomePage() {
       subtitle: "369 từ B1–C2",
       storageKey: "toeic_ets2026_test2_progress_v1",
       dataset: rawTest2 as VocabDataset,
+    },
+    {
+      id: "ets2026-test3",
+      label: "ETS 2026 - Test 03",
+      subtitle: "213 từ B1–C2",
+      storageKey: "toeic_ets2026_test3_progress_v1",
+      dataset: rawTest3 as VocabDataset,
     },
   ];
 
