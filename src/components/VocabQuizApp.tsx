@@ -32,6 +32,28 @@ function shuffle<T>(arr: T[]): T[] {
   return copy;
 }
 
+function parseNotesWithSynAnt(notes?: string) {
+  if (!notes) return { syn: "", ant: "", cleanNotes: "" };
+  const lines = notes.split(/\r?\n/);
+  let syn = "";
+  let ant = "";
+  const rest: string[] = [];
+
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (/^(Syn|Ant)\s*:/i.test(trimmed)) {
+      const parts = trimmed.split("|").map((p) => p.trim());
+      for (const p of parts) {
+        if (/^Syn\s*:/i.test(p)) syn = p.replace(/^Syn\s*:\s*/i, "").trim();
+        else if (/^Ant\s*:/i.test(p)) ant = p.replace(/^Ant\s*:\s*/i, "").trim();
+      }
+    } else {
+      rest.push(line);
+    }
+  }
+  return { syn, ant, cleanNotes: rest.join("\n").trim() };
+}
+
 let activeUtterance: SpeechSynthesisUtterance | null = null;
 
 function pickBestEnglishVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice | null {
@@ -966,11 +988,32 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                       <span className="font-medium text-indigo-600">{currentItem.ipa}</span> —{" "}
                       <span className="text-slate-800">{currentItem.meaning_vi}</span>
                     </div>
-                    {currentItem.notes && (
-                      <div className="mt-2 whitespace-pre-line border-t border-slate-200 pt-2 text-xs text-slate-600 sm:text-sm">
-                        {currentItem.notes}
-                      </div>
-                    )}
+                    {(() => {
+                      const { syn, ant, cleanNotes } = parseNotesWithSynAnt(currentItem.notes);
+                      return (
+                        <>
+                          {(syn || ant) && (
+                            <div className="mt-2 flex flex-wrap gap-1.5 text-xs">
+                              {syn && (
+                                <span className="inline-flex items-center gap-1 rounded-lg bg-sky-50 px-2.5 py-1 font-medium text-sky-800 ring-1 ring-sky-200">
+                                  <span className="font-bold">Đồng nghĩa:</span> {syn}
+                                </span>
+                              )}
+                              {ant && (
+                                <span className="inline-flex items-center gap-1 rounded-lg bg-amber-50 px-2.5 py-1 font-medium text-amber-800 ring-1 ring-amber-200">
+                                  <span className="font-bold">Trái nghĩa:</span> {ant}
+                                </span>
+                              )}
+                            </div>
+                          )}
+                          {cleanNotes && (
+                            <div className="mt-2 whitespace-pre-line border-t border-slate-200 pt-2 text-xs text-slate-600 sm:text-sm">
+                              {cleanNotes}
+                            </div>
+                          )}
+                        </>
+                      );
+                    })()}
                   </div>
 
                   {/* Mobile sticky bottom Next button */}
