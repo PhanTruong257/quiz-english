@@ -454,61 +454,83 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
             Hiển thị {browseItems.length} từ
           </div>
 
-          <div className="max-h-[65vh] space-y-2.5 overflow-y-auto pr-1">
-            {browseItems.map((item) => {
-              const p = progress[item.stt];
-              return (
-                <div
-                  key={item.stt}
-                  className="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5"
-                >
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="rounded-md bg-slate-200/80 px-2 py-0.5 text-xs font-semibold text-slate-600">
-                        #{item.stt}
-                      </span>
-                      <span className="text-base font-bold text-slate-900">{item.term}</span>
-                      <span className="text-sm font-medium text-indigo-600">{item.ipa}</span>
-                      <button
-                        onClick={() => speakWord(item.term)}
-                        className="rounded-lg border border-slate-200 bg-white p-1 text-slate-600 hover:border-indigo-400 hover:text-indigo-600"
-                        title="Nghe phát âm"
-                      >
-                        <Volume2 className="h-3.5 w-3.5" />
-                      </button>
-                    </div>
-                    <div className="flex items-center gap-1.5 text-xs">
-                      <span className="rounded-full bg-white px-2.5 py-0.5 text-slate-600 ring-1 ring-slate-200">
-                        {item.part} • {item.question}
-                      </span>
-                      <span className="rounded-full bg-indigo-50 px-2.5 py-0.5 font-semibold text-indigo-700 ring-1 ring-indigo-200">
-                        {item.level}
-                      </span>
-                      {p && (
-                        <span
-                          className={`rounded-full px-2.5 py-0.5 font-semibold ${
-                            p.lastResult === "correct"
-                              ? "bg-emerald-50 text-emerald-700 ring-1 ring-emerald-200"
-                              : "bg-rose-50 text-rose-700 ring-1 ring-rose-200"
-                          }`}
-                        >
-                          {p.lastResult === "correct" ? "Đã đúng" : "Từng sai"}
+          <div className="max-h-[68vh] overflow-auto rounded-xl border border-slate-200">
+            <table className="w-full min-w-[960px] border-collapse text-left text-xs">
+              <thead className="sticky top-0 z-10 bg-slate-100 text-slate-700 shadow-sm">
+                <tr>
+                  <th className="border-b border-r border-slate-200 px-2.5 py-2.5 font-semibold w-12 text-center">STT</th>
+                  <th className="border-b border-r border-slate-200 px-3 py-2.5 font-semibold min-w-[160px]">Từ vựng / Cấu trúc</th>
+                  <th className="border-b border-r border-slate-200 px-3 py-2.5 font-semibold min-w-[120px]">IPA</th>
+                  <th className="border-b border-r border-slate-200 px-2.5 py-2.5 font-semibold w-24">Loại từ</th>
+                  <th className="border-b border-r border-slate-200 px-2 py-2.5 font-semibold w-16 text-center">Level</th>
+                  <th className="border-b border-r border-slate-200 px-3 py-2.5 font-semibold min-w-[180px]">Nghĩa tiếng Việt</th>
+                  <th className="border-b border-r border-slate-200 px-3 py-2.5 font-semibold min-w-[260px]">Ghi chú / Ví dụ</th>
+                  <th className="border-b border-r border-slate-200 px-2.5 py-2.5 font-semibold w-20 text-center">Part</th>
+                  <th className="border-b border-slate-200 px-2 py-2.5 font-semibold w-16 text-center">Câu</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-200 bg-white">
+                {browseItems.map((item) => {
+                  const p = progress[item.stt];
+                  return (
+                    <tr
+                      key={item.stt}
+                      className="hover:bg-indigo-50/40 transition-colors align-top"
+                    >
+                      <td className="border-r border-slate-200 px-2.5 py-2 text-center font-medium text-slate-500">
+                        {item.stt}
+                      </td>
+                      <td className="border-r border-slate-200 px-3 py-2">
+                        <div className="flex items-center justify-between gap-1.5">
+                          <span className="font-bold text-slate-900 text-sm">{item.term}</span>
+                          <button
+                            onClick={() => speakWord(item.term)}
+                            className="rounded border border-slate-200 bg-slate-50 p-1 text-slate-500 hover:border-indigo-400 hover:text-indigo-600 flex-shrink-0"
+                            title="Nghe phát âm"
+                          >
+                            <Volume2 className="h-3.5 w-3.5" />
+                          </button>
+                        </div>
+                        {p && (
+                          <span
+                            className={`mt-1 inline-block rounded-full px-2 py-0.5 text-[10px] font-semibold ${
+                              p.lastResult === "correct"
+                                ? "bg-emerald-50 text-emerald-700"
+                                : "bg-rose-50 text-rose-700"
+                            }`}
+                          >
+                            {p.lastResult === "correct" ? "Đã đúng" : "Từng sai"}
+                          </span>
+                        )}
+                      </td>
+                      <td className="border-r border-slate-200 px-3 py-2 font-medium text-indigo-600">
+                        {item.ipa}
+                      </td>
+                      <td className="border-r border-slate-200 px-2.5 py-2 text-slate-600">
+                        {item.pos}
+                      </td>
+                      <td className="border-r border-slate-200 px-2 py-2 text-center">
+                        <span className="inline-block rounded bg-indigo-50 px-1.5 py-0.5 font-semibold text-indigo-700">
+                          {item.level}
                         </span>
-                      )}
-                    </div>
-                  </div>
-                  <div className="mt-1.5 text-sm font-medium text-emerald-700">
-                    <span className="font-normal text-slate-500">({item.pos})</span>{" "}
-                    {item.meaning_vi}
-                  </div>
-                  {item.notes && (
-                    <div className="mt-2 whitespace-pre-line border-t border-slate-200 pt-2 text-xs text-slate-600">
-                      {item.notes}
-                    </div>
-                  )}
-                </div>
-              );
-            })}
+                      </td>
+                      <td className="border-r border-slate-200 px-3 py-2 font-medium text-emerald-700">
+                        {item.meaning_vi}
+                      </td>
+                      <td className="border-r border-slate-200 px-3 py-2 whitespace-pre-line text-slate-600 leading-relaxed">
+                        {item.notes}
+                      </td>
+                      <td className="border-r border-slate-200 px-2.5 py-2 text-center text-slate-600">
+                        {item.part}
+                      </td>
+                      <td className="px-2 py-2 text-center text-slate-600">
+                        {item.question}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
           </div>
         </section>
       )}
