@@ -958,10 +958,12 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                 })}
               </div>
 
+              </div>
+
               {selectedIdx !== null && (
-                <>
+                <div className="lg:col-span-5">
                   <div
-                    className={`mt-5 rounded-xl border p-4 ${
+                    className={`rounded-xl border p-4 ${
                       options[selectedIdx]?.stt === currentItem.stt
                         ? "border-emerald-200 bg-emerald-50/60"
                         : "border-rose-200 bg-rose-50/60"
@@ -1026,7 +1028,7 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                       {currentIdx + 1 >= sessionItems.length ? "Xem kết quả →" : "Câu tiếp theo →"}
                     </button>
                   </div>
-                </>
+                </div>
               )}
             </div>
           )}
