@@ -32,14 +32,55 @@ function shuffle<T>(arr: T[]): T[] {
   return copy;
 }
 
+let activeUtterance: SpeechSynthesisUtterance | null = null;
+
+function pickBestEnglishVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice | null {
+  if (!voices.length) return null;
+  const preferredNames = [
+    "Microsoft Aria Online (Natural)",
+    "Microsoft Jenny Online (Natural)",
+    "Microsoft Guy Online (Natural)",
+    "Google US English",
+    "Google UK English Female",
+    "Samantha",
+    "Alex",
+  ];
+  for (const name of preferredNames) {
+    const found = voices.find((v) => v.name.includes(name));
+    if (found) return found;
+  }
+  return (
+    voices.find((v) => v.lang === "en-US" && v.localService === false) ||
+    voices.find((v) => v.lang === "en-US") ||
+    voices.find((v) => v.lang.startsWith("en")) ||
+    null
+  );
+}
+
 function speakWord(term?: string) {
   if (!term || typeof window === "undefined" || !("speechSynthesis" in window)) return;
-  const clean = term.replace(/\[.*?\]/g, "").trim();
-  window.speechSynthesis.cancel();
-  const utter = new SpeechSynthesisUtterance(clean);
-  utter.lang = "en-US";
-  utter.rate = 0.95;
-  window.speechSynthesis.speak(utter);
+  const clean = term.replace(/\[.*?\]/g, "").replace(/\s*\([^)]*\)/g, "").trim();
+  if (!clean) return;
+
+  const synth = window.speechSynthesis;
+  synth.cancel();
+
+  setTimeout(() => {
+    const utter = new SpeechSynthesisUtterance(clean);
+    const voice = pickBestEnglishVoice(synth.getVoices());
+    if (voice) {
+      utter.voice = voice;
+      utter.lang = voice.lang;
+    } else {
+      utter.lang = "en-US";
+    }
+    utter.rate = 0.92;
+    utter.onend = () => {
+      activeUtterance = null;
+    };
+    activeUtterance = utter;
+    synth.speak(utter);
+  }, 40);
 }
 
 let sharedAudioCtx: AudioContext | null = null;
