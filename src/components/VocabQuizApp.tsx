@@ -61,9 +61,14 @@ function extractExampleSentence(notes?: string): string {
 }
 
 let activeUtterance: SpeechSynthesisUtterance | null = null;
+let preferredVoiceName = "";
 
 function pickBestEnglishVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice | null {
   if (!voices.length) return null;
+  if (preferredVoiceName) {
+    const manual = voices.find((v) => v.name === preferredVoiceName);
+    if (manual) return manual;
+  }
   const preferredNames = [
     "Microsoft Aria Online (Natural)",
     "Microsoft Jenny Online (Natural)",
@@ -238,6 +243,27 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
   const [wrongItems, setWrongItems] = useState<VocabItem[]>([]);
   const [streak, setStreak] = useState(0);
   const [autoSpeak, setAutoSpeak] = useState(true);
+  const [enVoices, setEnVoices] = useState<SpeechSynthesisVoice[]>([]);
+  const [selectedVoiceName, setSelectedVoiceName] = useState("");
+
+  useEffect(() => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+    const saved = window.localStorage.getItem("toeic_vocab_voice_v1") || "";
+    if (saved) {
+      setSelectedVoiceName(saved);
+      preferredVoiceName = saved;
+    }
+    const synth = window.speechSynthesis;
+    const loadVoices = () => {
+      const list = synth.getVoices().filter((v) => v.lang.startsWith("en"));
+      setEnVoices(list);
+    };
+    loadVoices();
+    synth.onvoiceschanged = loadVoices;
+    return () => {
+      synth.onvoiceschanged = null;
+    };
+  }, []);
   const [startTime, setStartTime] = useState(0);
   const [elapsedSecs, setElapsedSecs] = useState(0);
   const [copyMsg, setCopyMsg] = useState("");
@@ -824,6 +850,28 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
               >
                 🔊 Âm thanh: {autoSpeak ? "BẬT" : "TẮT"}
               </button>
+              {enVoices.length > 0 && (
+                <select
+                  value={selectedVoiceName}
+                  onChange={(e) => {
+                    const val = e.target.value;
+                    setSelectedVoiceName(val);
+                    preferredVoiceName = val;
+                    if (typeof window !== "undefined") {
+                      window.localStorage.setItem("toeic_vocab_voice_v1", val);
+                    }
+                  }}
+                  className="max-w-[165px] rounded-lg border border-slate-200 bg-white px-2 py-1 text-xs font-medium text-slate-700 outline-none focus:border-indigo-400"
+                  title="Chọn giọng đọc tiếng Anh"
+                >
+                  <option value="">Giọng: Tự động</option>
+                  {enVoices.map((v) => (
+                    <option key={v.name} value={v.name}>
+                      {v.name.replace(/Microsoft |Google /g, "")} ({v.lang})
+                    </option>
+                  ))}
+                </select>
+              )}
               <button
                 onClick={() => setView("setup")}
                 className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs font-medium text-slate-600 hover:border-slate-300 hover:text-slate-900"
