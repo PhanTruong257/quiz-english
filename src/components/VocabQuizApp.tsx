@@ -367,8 +367,11 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
         setWrongItems((prev) => [...prev, currentItem]);
         setStreak(0);
       }
+      const ex = extractExampleSentence(currentItem.notes);
       if (mode === "vi2en") {
         setTimeout(() => speakWord(currentItem.term), autoSpeak ? 240 : 0);
+      } else if (autoSpeak && ex) {
+        setTimeout(() => speakWord(ex), 320);
       }
     },
     [selectedIdx, currentItem, options, recordResult, mode, autoSpeak]
