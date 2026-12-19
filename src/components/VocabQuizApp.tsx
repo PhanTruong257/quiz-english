@@ -454,7 +454,7 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
       } else if (e.code === "KeyR" || e.key.toLowerCase() === "r") {
         e.preventDefault();
         speakWord(currentItem.term);
-      } else if (e.code === "KeyT" || e.key.toLowerCase() === "t") {
+      } else if (e.code === "KeyE" || e.key.toLowerCase() === "e") {
         const ex = extractExampleSentence(currentItem.notes);
         if (ex) {
           e.preventDefault();
@@ -1079,9 +1079,9 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                                     type="button"
                                     onClick={() => speakWord(extractExampleSentence(currentItem.notes))}
                                     className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-600"
-                                    title="Nghe câu ví dụ (T)"
+                                    title="Nghe câu ví dụ (E)"
                                   >
-                                    <Volume2 className="h-3.5 w-3.5" /> Nghe ví dụ (T)
+                                    <Volume2 className="h-3.5 w-3.5" /> Nghe ví dụ (E)
                                   </button>
                                 </div>
                               )}
@@ -1108,7 +1108,7 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
           )}
 
           <p className="mt-4 hidden text-center text-xs text-slate-400 sm:block">
-            Phím tắt: 1–4 chọn đáp án · Enter/Space sang câu tiếp · R nghe từ · T nghe ví dụ
+            Phím tắt: 1–4 chọn đáp án · Enter/Space sang câu tiếp · R nghe từ · E nghe ví dụ
           </p>
         </section>
       )}
