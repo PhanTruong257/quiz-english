@@ -54,6 +54,12 @@ function parseNotesWithSynAnt(notes?: string) {
   return { syn, ant, cleanNotes: rest.join("\n").trim() };
 }
 
+function extractExampleSentence(notes?: string): string {
+  if (!notes) return "";
+  const match = notes.match(/^Ex:\s*(.+)$/im);
+  return match ? match[1].trim() : "";
+}
+
 let activeUtterance: SpeechSynthesisUtterance | null = null;
 
 function pickBestEnglishVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice | null {
@@ -419,6 +425,12 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
       } else if (e.code === "KeyR" || e.key.toLowerCase() === "r") {
         e.preventDefault();
         speakWord(currentItem.term);
+      } else if (e.code === "KeyT" || e.key.toLowerCase() === "t") {
+        const ex = extractExampleSentence(currentItem.notes);
+        if (ex) {
+          e.preventDefault();
+          speakWord(ex);
+        }
       }
     };
     window.addEventListener("keydown", onKeyDown);
@@ -1010,6 +1022,18 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                           {cleanNotes && (
                             <div className="mt-2.5 whitespace-pre-line border-t border-slate-200 pt-2.5 text-sm leading-relaxed text-slate-700 sm:text-base">
                               {cleanNotes}
+                              {extractExampleSentence(currentItem.notes) && (
+                                <div className="mt-2">
+                                  <button
+                                    type="button"
+                                    onClick={() => speakWord(extractExampleSentence(currentItem.notes))}
+                                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-600"
+                                    title="Nghe câu ví dụ (T)"
+                                  >
+                                    <Volume2 className="h-3.5 w-3.5" /> Nghe ví dụ (T)
+                                  </button>
+                                </div>
+                              )}
                             </div>
                           )}
                         </>
@@ -1033,7 +1057,7 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
           )}
 
           <p className="mt-4 hidden text-center text-xs text-slate-400 sm:block">
-            Phím tắt: 1–4 chọn đáp án · Enter/Space sang câu tiếp · R nghe phát âm
+            Phím tắt: 1–4 chọn đáp án · Enter/Space sang câu tiếp · R nghe từ · T nghe ví dụ
           </p>
         </section>
       )}
