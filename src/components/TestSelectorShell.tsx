@@ -1,9 +1,10 @@
 "use client";
 
 import React, { useState } from "react";
-import { BookOpen, GraduationCap, Layers } from "lucide-react";
+import { BookOpen, GraduationCap, Languages, Layers } from "lucide-react";
 import VocabQuizApp from "@/components/VocabQuizApp";
 import GrammarTableView, { type GrammarDataset } from "@/components/GrammarTableView";
+import HangulPracticeView from "@/components/HangulPracticeView";
 import type { VocabDataset } from "@/types/vocab";
 
 export interface TestDatasetEntry {
@@ -22,9 +23,10 @@ interface Props {
 export default function TestSelectorShell({ tests, grammar }: Props) {
   const [selectedId, setSelectedId] = useState<string>(tests[0]?.id ?? "");
   const isGrammar = selectedId === "toeic-grammar" && Boolean(grammar);
+  const isHangul = selectedId === "korean-hangul";
   const activeTest = tests.find((t) => t.id === selectedId) ?? tests[0];
 
-  if (!activeTest && !isGrammar) return null;
+  if (!activeTest && !isGrammar && !isHangul) return null;
 
   return (
     <div className="min-h-screen flex flex-col lg:flex-row bg-slate-50">
@@ -42,7 +44,7 @@ export default function TestSelectorShell({ tests, grammar }: Props) {
 
         <nav className="flex lg:flex-col gap-2 overflow-x-auto lg:overflow-visible">
           {tests.map((test) => {
-            const isActive = !isGrammar && test.id === activeTest?.id;
+            const isActive = !isGrammar && !isHangul && test.id === activeTest?.id;
             return (
               <button
                 key={test.id}
@@ -110,12 +112,45 @@ export default function TestSelectorShell({ tests, grammar }: Props) {
               </span>
             </button>
           )}
+
+          <button
+            type="button"
+            onClick={() => setSelectedId("korean-hangul")}
+            className={`flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-left transition-all whitespace-nowrap lg:whitespace-normal ${
+              isHangul
+                ? "bg-indigo-50 text-indigo-700 border border-indigo-200 shadow-sm"
+                : "text-slate-700 hover:bg-slate-100 border border-transparent"
+            }`}
+          >
+            <div className="flex items-center gap-2.5 min-w-0">
+              <Languages
+                className={`w-4 h-4 flex-shrink-0 ${
+                  isHangul ? "text-indigo-600" : "text-slate-400"
+                }`}
+              />
+              <div className="min-w-0">
+                <div className="text-sm font-semibold truncate">Tiếng Hàn (Hangul)</div>
+                <div className="text-xs text-slate-500 truncate">Bảng chữ cái & Quiz</div>
+              </div>
+            </div>
+            <span
+              className={`text-xs font-medium px-2 py-0.5 rounded-full flex-shrink-0 ${
+                isHangul
+                  ? "bg-indigo-100 text-indigo-700"
+                  : "bg-slate-100 text-slate-600"
+              }`}
+            >
+              40
+            </span>
+          </button>
         </nav>
       </aside>
 
       {/* Main Quiz Area */}
       <main className="flex-1 min-w-0">
-        {isGrammar && grammar ? (
+        {isHangul ? (
+          <HangulPracticeView />
+        ) : isGrammar && grammar ? (
           <GrammarTableView dataset={grammar} />
         ) : (
           activeTest && (
