@@ -58,13 +58,29 @@ const HANGUL_DATA: HangulChar[] = [
   { char: "ㅢ", soundChar: "의", roman: "ui", viHint: "ưi", group: "compound_v" },
 ];
 
+function pickBestKoreanVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice | null {
+  const koVoices = voices.filter((v) => v.lang.startsWith("ko"));
+  if (!koVoices.length) return null;
+  const preferred = [
+    "Microsoft SunHi Online (Natural)",
+    "Microsoft InJoon Online (Natural)",
+    "Google 한국의",
+    "Yuna",
+  ];
+  for (const name of preferred) {
+    const found = koVoices.find((v) => v.name.includes(name));
+    if (found) return found;
+  }
+  return koVoices.find((v) => v.localService === false) || koVoices[0];
+}
+
 function speakKorean(text: string) {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
   const synth = window.speechSynthesis;
   synth.cancel();
   setTimeout(() => {
     const utter = new SpeechSynthesisUtterance(text);
-    const koVoice = synth.getVoices().find((v) => v.lang.startsWith("ko"));
+    const koVoice = pickBestKoreanVoice(synth.getVoices());
     if (koVoice) {
       utter.voice = koVoice;
       utter.lang = koVoice.lang;
