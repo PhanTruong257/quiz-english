@@ -74,10 +74,14 @@ function pickBestKoreanVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoi
   return koVoices.find((v) => v.localService === false) || koVoices[0];
 }
 
+let activeKoUtterance: SpeechSynthesisUtterance | null = null;
+
 function speakKorean(text: string) {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
   const synth = window.speechSynthesis;
   synth.cancel();
+  if (synth.paused) synth.resume();
+
   setTimeout(() => {
     const utter = new SpeechSynthesisUtterance(text);
     const koVoice = pickBestKoreanVoice(synth.getVoices());
@@ -88,8 +92,15 @@ function speakKorean(text: string) {
       utter.lang = "ko-KR";
     }
     utter.rate = 0.88;
+    utter.onend = () => {
+      activeKoUtterance = null;
+    };
+    utter.onerror = () => {
+      activeKoUtterance = null;
+    };
+    activeKoUtterance = utter;
     synth.speak(utter);
-  }, 30);
+  }, 60);
 }
 
 function shuffle<T>(arr: T[]): T[] {
