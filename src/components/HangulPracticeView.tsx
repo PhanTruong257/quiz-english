@@ -85,9 +85,11 @@ function shuffle<T>(arr: T[]): T[] {
   return copy;
 }
 
+type QuizScope = "ALL" | HangulChar["group"];
+
 export default function HangulPracticeView() {
   const [subTab, setSubTab] = useState<"chart" | "quiz">("chart");
-  const [quizScope, setQuizScope] = useState<"ALL" | "CONSONANT" | "VOWEL">("ALL");
+  const [quizScope, setQuizScope] = useState<QuizScope>("ALL");
   const [quizIdx, setQuizIdx] = useState(0);
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
   const [score, setScore] = useState(0);
@@ -95,9 +97,8 @@ export default function HangulPracticeView() {
 
   const quizPool = useMemo(() => {
     const filtered = HANGUL_DATA.filter((item) => {
-      if (quizScope === "CONSONANT") return item.group === "basic_c" || item.group === "double_c";
-      if (quizScope === "VOWEL") return item.group === "basic_v" || item.group === "compound_v";
-      return true;
+      if (quizScope === "ALL") return true;
+      return item.group === quizScope;
     });
     return shuffle(filtered);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -107,11 +108,12 @@ export default function HangulPracticeView() {
 
   const options = useMemo(() => {
     if (!current) return [];
-    const others = shuffle(HANGUL_DATA.filter((x) => x.char !== current.char)).slice(0, 3);
+    const sameGroup = HANGUL_DATA.filter((x) => x.char !== current.char && x.group === current.group);
+    const others = shuffle(sameGroup.length >= 3 ? sameGroup : HANGUL_DATA.filter((x) => x.char !== current.char)).slice(0, 3);
     return shuffle([current, ...others]);
   }, [current]);
 
-  const startNewQuiz = useCallback((scope: "ALL" | "CONSONANT" | "VOWEL") => {
+  const startNewQuiz = useCallback((scope: QuizScope) => {
     setQuizScope(scope);
     setQuizIdx(0);
     setSelectedIdx(null);
@@ -210,19 +212,27 @@ export default function HangulPracticeView() {
       ) : (
         <section className="mx-auto max-w-xl rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-            <div className="flex gap-1.5">
-              {(["ALL", "CONSONANT", "VOWEL"] as const).map((sc) => (
+            <div className="flex flex-wrap gap-1.5">
+              {(
+                [
+                  { id: "ALL", label: "Tất cả (40)" },
+                  { id: "basic_c", label: "Phụ âm cơ bản (14)" },
+                  { id: "double_c", label: "Phụ âm căng (5)" },
+                  { id: "basic_v", label: "Nguyên âm cơ bản (10)" },
+                  { id: "compound_v", label: "Nguyên âm ghép (11)" },
+                ] as const
+              ).map((sc) => (
                 <button
-                  key={sc}
+                  key={sc.id}
                   type="button"
-                  onClick={() => startNewQuiz(sc)}
+                  onClick={() => startNewQuiz(sc.id)}
                   className={`rounded-lg px-2.5 py-1 text-xs font-semibold ${
-                    quizScope === sc
+                    quizScope === sc.id
                       ? "bg-indigo-600 text-white"
                       : "bg-slate-100 text-slate-600 hover:bg-slate-200"
                   }`}
                 >
-                  {sc === "ALL" ? "Tất cả (40)" : sc === "CONSONANT" ? "Phụ âm (19)" : "Nguyên âm (21)"}
+                  {sc.label}
                 </button>
               ))}
             </div>
