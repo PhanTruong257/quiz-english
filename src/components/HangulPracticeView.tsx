@@ -297,17 +297,19 @@ export default function HangulPracticeView() {
                   <>
                     <div className="text-6xl font-extrabold text-slate-900">{current.char}</div>
                     {selectedIdx !== null && (
-                      <div className="mt-1 text-sm font-bold text-indigo-600">
-                        {current.roman} ({current.viHint})
-                      </div>
+                      <>
+                        <div className="mt-1 text-sm font-bold text-indigo-600">
+                          {current.roman} ({current.viHint})
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => speakKorean(current.soundChar)}
+                          className="mt-3 inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-600"
+                        >
+                          <Volume2 className="h-4 w-4" /> Nghe phát âm
+                        </button>
+                      </>
                     )}
-                    <button
-                      type="button"
-                      onClick={() => speakKorean(current.soundChar)}
-                      className="mt-3 inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-600"
-                    >
-                      <Volume2 className="h-4 w-4" /> Nghe phát âm
-                    </button>
                   </>
                 )}
               </div>
