@@ -21,134 +21,150 @@ interface Props {
 }
 
 export default function TestSelectorShell({ tests, grammar }: Props) {
+  const [languageMode, setLanguageMode] = useState<"en" | "ko">("en");
   const [selectedId, setSelectedId] = useState<string>(tests[0]?.id ?? "");
-  const isGrammar = selectedId === "toeic-grammar" && Boolean(grammar);
-  const isHangul = selectedId === "korean-hangul";
+  const isGrammar = languageMode === "en" && selectedId === "toeic-grammar" && Boolean(grammar);
   const activeTest = tests.find((t) => t.id === selectedId) ?? tests[0];
 
-  if (!activeTest && !isGrammar && !isHangul) return null;
+  if (languageMode === "en" && !activeTest && !isGrammar) return null;
 
   return (
     <div className="min-h-screen flex flex-col lg:flex-row bg-slate-50">
       {/* Left Sidebar */}
       <aside className="w-full lg:w-64 lg:min-h-screen bg-white border-b lg:border-b-0 lg:border-r border-slate-200 p-4 flex-shrink-0">
-        <div className="flex items-center gap-2.5 px-2 pb-4 mb-3 border-b border-slate-100">
+        <div className="flex items-center gap-2.5 px-2 pb-3 mb-3 border-b border-slate-100">
           <div className="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center">
             <Layers className="w-4 h-4" />
           </div>
           <div>
-            <div className="text-sm font-bold text-slate-900">ETS 2026 Vocab</div>
-            <div className="text-xs text-slate-500">Chọn đề để ôn tập</div>
+            <div className="text-sm font-bold text-slate-900">
+              {languageMode === "en" ? "ETS 2026 Vocab" : "Học Tiếng Hàn"}
+            </div>
+            <div className="text-xs text-slate-500">
+              {languageMode === "en" ? "Chọn đề để ôn tập" : "Chế độ riêng biệt"}
+            </div>
           </div>
         </div>
 
-        <nav className="flex lg:flex-col gap-2 overflow-x-auto lg:overflow-visible">
-          {tests.map((test) => {
-            const isActive = !isGrammar && !isHangul && test.id === activeTest?.id;
-            return (
-              <button
-                key={test.id}
-                type="button"
-                onClick={() => setSelectedId(test.id)}
-                className={`flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-left transition-all whitespace-nowrap lg:whitespace-normal ${
-                  isActive
-                    ? "bg-indigo-50 text-indigo-700 border border-indigo-200 shadow-sm"
-                    : "text-slate-700 hover:bg-slate-100 border border-transparent"
-                }`}
-              >
-                <div className="flex items-center gap-2.5 min-w-0">
-                  <BookOpen
-                    className={`w-4 h-4 flex-shrink-0 ${
-                      isActive ? "text-indigo-600" : "text-slate-400"
-                    }`}
-                  />
-                  <div className="min-w-0">
-                    <div className="text-sm font-semibold truncate">{test.label}</div>
-                    <div className="text-xs text-slate-500 truncate">{test.subtitle}</div>
-                  </div>
-                </div>
-                <span
-                  className={`text-xs font-medium px-2 py-0.5 rounded-full flex-shrink-0 ${
-                    isActive
-                      ? "bg-indigo-100 text-indigo-700"
-                      : "bg-slate-100 text-slate-600"
-                  }`}
-                >
-                  {test.dataset.items.length}
-                </span>
-              </button>
-            );
-          })}
-
-          {grammar && (
-            <button
-              type="button"
-              onClick={() => setSelectedId("toeic-grammar")}
-              className={`flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-left transition-all whitespace-nowrap lg:whitespace-normal ${
-                isGrammar
-                  ? "bg-indigo-50 text-indigo-700 border border-indigo-200 shadow-sm"
-                  : "text-slate-700 hover:bg-slate-100 border border-transparent"
-              }`}
-            >
-              <div className="flex items-center gap-2.5 min-w-0">
-                <GraduationCap
-                  className={`w-4 h-4 flex-shrink-0 ${
-                    isGrammar ? "text-indigo-600" : "text-slate-400"
-                  }`}
-                />
-                <div className="min-w-0">
-                  <div className="text-sm font-semibold truncate">TOEIC - GRAMMAR</div>
-                  <div className="text-xs text-slate-500 truncate">Ngữ pháp cốt lõi</div>
-                </div>
-              </div>
-              <span
-                className={`text-xs font-medium px-2 py-0.5 rounded-full flex-shrink-0 ${
-                  isGrammar
-                    ? "bg-indigo-100 text-indigo-700"
-                    : "bg-slate-100 text-slate-600"
-                }`}
-              >
-                {grammar.items.length}
-              </span>
-            </button>
-          )}
-
+        {/* Language Mode Switcher */}
+        <div className="grid grid-cols-2 gap-1.5 rounded-xl bg-slate-100 p-1 mb-4">
           <button
             type="button"
-            onClick={() => setSelectedId("korean-hangul")}
-            className={`flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-left transition-all whitespace-nowrap lg:whitespace-normal ${
-              isHangul
-                ? "bg-indigo-50 text-indigo-700 border border-indigo-200 shadow-sm"
-                : "text-slate-700 hover:bg-slate-100 border border-transparent"
+            onClick={() => setLanguageMode("en")}
+            className={`rounded-lg py-1.5 text-xs font-bold transition ${
+              languageMode === "en"
+                ? "bg-white text-indigo-700 shadow-sm"
+                : "text-slate-600 hover:text-slate-900"
             }`}
           >
-            <div className="flex items-center gap-2.5 min-w-0">
-              <Languages
-                className={`w-4 h-4 flex-shrink-0 ${
-                  isHangul ? "text-indigo-600" : "text-slate-400"
-                }`}
-              />
-              <div className="min-w-0">
-                <div className="text-sm font-semibold truncate">Tiếng Hàn (Hangul)</div>
-                <div className="text-xs text-slate-500 truncate">Bảng chữ cái & Quiz</div>
-              </div>
-            </div>
-            <span
-              className={`text-xs font-medium px-2 py-0.5 rounded-full flex-shrink-0 ${
-                isHangul
-                  ? "bg-indigo-100 text-indigo-700"
-                  : "bg-slate-100 text-slate-600"
-              }`}
-            >
-              40
-            </span>
+            🇬🇧 Tiếng Anh
           </button>
+          <button
+            type="button"
+            onClick={() => setLanguageMode("ko")}
+            className={`rounded-lg py-1.5 text-xs font-bold transition ${
+              languageMode === "ko"
+                ? "bg-white text-indigo-700 shadow-sm"
+                : "text-slate-600 hover:text-slate-900"
+            }`}
+          >
+            🇰🇷 Tiếng Hàn
+          </button>
+        </div>
+
+        <nav className="flex lg:flex-col gap-2 overflow-x-auto lg:overflow-visible">
+          {languageMode === "en" ? (
+            <>
+              {tests.map((test) => {
+                const isActive = !isGrammar && test.id === activeTest?.id;
+                return (
+                  <button
+                    key={test.id}
+                    type="button"
+                    onClick={() => setSelectedId(test.id)}
+                    className={`flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-left transition-all whitespace-nowrap lg:whitespace-normal ${
+                      isActive
+                        ? "bg-indigo-50 text-indigo-700 border border-indigo-200 shadow-sm"
+                        : "text-slate-700 hover:bg-slate-100 border border-transparent"
+                    }`}
+                  >
+                    <div className="flex items-center gap-2.5 min-w-0">
+                      <BookOpen
+                        className={`w-4 h-4 flex-shrink-0 ${
+                          isActive ? "text-indigo-600" : "text-slate-400"
+                        }`}
+                      />
+                      <div className="min-w-0">
+                        <div className="text-sm font-semibold truncate">{test.label}</div>
+                        <div className="text-xs text-slate-500 truncate">{test.subtitle}</div>
+                      </div>
+                    </div>
+                    <span
+                      className={`text-xs font-medium px-2 py-0.5 rounded-full flex-shrink-0 ${
+                        isActive
+                          ? "bg-indigo-100 text-indigo-700"
+                          : "bg-slate-100 text-slate-600"
+                      }`}
+                    >
+                      {test.dataset.items.length}
+                    </span>
+                  </button>
+                );
+              })}
+
+              {grammar && (
+                <button
+                  type="button"
+                  onClick={() => setSelectedId("toeic-grammar")}
+                  className={`flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-left transition-all whitespace-nowrap lg:whitespace-normal ${
+                    isGrammar
+                      ? "bg-indigo-50 text-indigo-700 border border-indigo-200 shadow-sm"
+                      : "text-slate-700 hover:bg-slate-100 border border-transparent"
+                  }`}
+                >
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    <GraduationCap
+                      className={`w-4 h-4 flex-shrink-0 ${
+                        isGrammar ? "text-indigo-600" : "text-slate-400"
+                      }`}
+                    />
+                    <div className="min-w-0">
+                      <div className="text-sm font-semibold truncate">TOEIC - GRAMMAR</div>
+                      <div className="text-xs text-slate-500 truncate">Ngữ pháp cốt lõi</div>
+                    </div>
+                  </div>
+                  <span
+                    className={`text-xs font-medium px-2 py-0.5 rounded-full flex-shrink-0 ${
+                      isGrammar
+                        ? "bg-indigo-100 text-indigo-700"
+                        : "bg-slate-100 text-slate-600"
+                    }`}
+                  >
+                    {grammar.items.length}
+                  </span>
+                </button>
+              )}
+            </>
+          ) : (
+            <div className="flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl bg-indigo-50 text-indigo-700 border border-indigo-200 shadow-sm">
+              <div className="flex items-center gap-2.5 min-w-0">
+                <Languages className="w-4 h-4 flex-shrink-0 text-indigo-600" />
+                <div className="min-w-0">
+                  <div className="text-sm font-semibold truncate">Bảng chữ cái Hangul</div>
+                  <div className="text-xs text-slate-500 truncate">40 chữ cái & Quiz</div>
+                </div>
+              </div>
+              <span className="text-xs font-medium px-2 py-0.5 rounded-full flex-shrink-0 bg-indigo-100 text-indigo-700">
+                40
+              </span>
+            </div>
+          )}
         </nav>
       </aside>
 
       {/* Main Quiz Area */}
       <main className="flex-1 min-w-0">
-        {isHangul ? (
+        {languageMode === "ko" ? (
           <HangulPracticeView />
         ) : isGrammar && grammar ? (
           <GrammarTableView dataset={grammar} />
