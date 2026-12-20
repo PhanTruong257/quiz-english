@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useCallback, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { BookOpen, Sparkles, Volume2 } from "lucide-react";
 
 interface HangulChar {
@@ -89,6 +89,7 @@ type QuizScope = "ALL" | HangulChar["group"];
 
 export default function HangulPracticeView() {
   const [subTab, setSubTab] = useState<"chart" | "quiz">("chart");
+  const [quizMode, setQuizMode] = useState<"listen_then_pick" | "see_then_hear">("see_then_hear");
   const [quizScope, setQuizScope] = useState<QuizScope>("ALL");
   const [quizIdx, setQuizIdx] = useState(0);
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
@@ -105,6 +106,13 @@ export default function HangulPracticeView() {
   }, [quizScope, sessionSeed]);
 
   const current = quizPool[quizIdx];
+
+  useEffect(() => {
+    if (subTab === "quiz" && quizMode === "listen_then_pick" && current && selectedIdx === null) {
+      const t = setTimeout(() => speakKorean(current.soundChar), 120);
+      return () => clearTimeout(t);
+    }
+  }, [subTab, quizMode, current, selectedIdx]);
 
   const options = useMemo(() => {
     if (!current) return [];
@@ -211,6 +219,42 @@ export default function HangulPracticeView() {
         </div>
       ) : (
         <section className="mx-auto max-w-xl rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+            <div className="inline-flex rounded-lg bg-slate-100 p-0.5">
+              <button
+                type="button"
+                onClick={() => {
+                  setQuizMode("see_then_hear");
+                  startNewQuiz(quizScope);
+                }}
+                className={`rounded-md px-2.5 py-1 text-xs font-semibold transition ${
+                  quizMode === "see_then_hear"
+                    ? "bg-white text-indigo-700 shadow-sm"
+                    : "text-slate-600 hover:text-slate-900"
+                }`}
+              >
+                Nhìn chữ → Chọn xong nghe
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setQuizMode("listen_then_pick");
+                  startNewQuiz(quizScope);
+                }}
+                className={`rounded-md px-2.5 py-1 text-xs font-semibold transition ${
+                  quizMode === "listen_then_pick"
+                    ? "bg-white text-indigo-700 shadow-sm"
+                    : "text-slate-600 hover:text-slate-900"
+                }`}
+              >
+                Nghe → Chọn chữ
+              </button>
+            </div>
+            <div className="text-xs font-semibold text-slate-600">
+              Câu {quizIdx + 1}/{quizPool.length} • Đúng: <span className="text-emerald-600">{score}</span>
+            </div>
+          </div>
+
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
             <div className="flex flex-wrap gap-1.5">
               {(
@@ -236,22 +280,36 @@ export default function HangulPracticeView() {
                 </button>
               ))}
             </div>
-            <div className="text-xs font-semibold text-slate-600">
-              Câu {quizIdx + 1}/{quizPool.length} • Đúng: <span className="text-emerald-600">{score}</span>
-            </div>
           </div>
 
           {current && (
             <div>
               <div className="mb-5 flex flex-col items-center rounded-2xl bg-slate-50 py-6">
-                <div className="text-6xl font-extrabold text-slate-900">{current.char}</div>
-                <button
-                  type="button"
-                  onClick={() => speakKorean(current.soundChar)}
-                  className="mt-3 inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-600"
-                >
-                  <Volume2 className="h-4 w-4" /> Nghe phát âm
-                </button>
+                {quizMode === "listen_then_pick" && selectedIdx === null ? (
+                  <button
+                    type="button"
+                    onClick={() => speakKorean(current.soundChar)}
+                    className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-6 py-4 text-base font-bold text-white shadow-md hover:bg-indigo-700 active:scale-[0.98]"
+                  >
+                    <Volume2 className="h-6 w-6" /> Bấm để nghe lại
+                  </button>
+                ) : (
+                  <>
+                    <div className="text-6xl font-extrabold text-slate-900">{current.char}</div>
+                    {selectedIdx !== null && (
+                      <div className="mt-1 text-sm font-bold text-indigo-600">
+                        {current.roman} ({current.viHint})
+                      </div>
+                    )}
+                    <button
+                      type="button"
+                      onClick={() => speakKorean(current.soundChar)}
+                      className="mt-3 inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-600"
+                    >
+                      <Volume2 className="h-4 w-4" /> Nghe phát âm
+                    </button>
+                  </>
+                )}
               </div>
 
               <div className="grid grid-cols-2 gap-2.5">
@@ -272,8 +330,21 @@ export default function HangulPracticeView() {
                       onClick={() => handleChoose(idx)}
                       className={`rounded-xl border-2 p-3 text-center transition ${cls}`}
                     >
-                      <div className="text-base font-bold">{opt.roman}</div>
-                      <div className="text-xs opacity-80">{opt.viHint}</div>
+                      {quizMode === "listen_then_pick" ? (
+                        <>
+                          <div className="text-3xl font-extrabold">{opt.char}</div>
+                          {selectedIdx !== null && (
+                            <div className="mt-1 text-xs opacity-80">
+                              {opt.roman} ({opt.viHint})
+                            </div>
+                          )}
+                        </>
+                      ) : (
+                        <>
+                          <div className="text-base font-bold">{opt.roman}</div>
+                          <div className="text-xs opacity-80">{opt.viHint}</div>
+                        </>
+                      )}
                     </button>
                   );
                 })}
