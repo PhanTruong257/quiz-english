@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "TOEIC Vocab Quiz — ETS 2026 Test 01",
-  description: "Trắc nghiệm & Flashcard ôn từ vựng TOEIC ETS 2026 Test 01",
+  title: "TOEIC Vocab Quiz — ETS 2026",
+  description: "Trắc nghiệm & Flashcard ôn từ vựng TOEIC ETS 2026 (Test 01–04)",
 };
 
 export default function RootLayout({
