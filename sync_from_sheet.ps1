@@ -75,3 +75,9 @@ foreach ($sh in $testTabs) {
     [System.IO.File]::WriteAllText($outPath, ($payload | ConvertTo-Json -Depth 6), [System.Text.UTF8Encoding]::new($false))
     Write-Host "Updated src/data/ets2026-test$num.json -> $($items.Count) FALSE items (IPA=$iIpa, POS=$iPos, Level=$iLevel, Meaning=$iMeaning)"
 }
+
+$masterKnown = Join-Path (Split-Path $PSScriptRoot -Parent) "known-words.json"
+if (Test-Path $masterKnown) {
+    Copy-Item -Force $masterKnown (Join-Path $PSScriptRoot "src\data\known-words.json")
+    Write-Host "Synced src/data/known-words.json"
+}

@@ -1,0 +1,2637 @@
+{
+    "description":  "Danh sách các từ vựng đã thuộc (đánh TRUE và xóa khỏi Sheet). Mọi AI Agent KHÔNG thêm lại các từ trong file này khi chữa các đề tiếp theo.",
+    "updated_at":  "2026-12-22T16:25:28+07:00",
+    "total":  438,
+    "terms_lower":  [
+                        "abruptly",
+                        "absence",
+                        "absorb",
+                        "acceptance",
+                        "accessible",
+                        "accommodate",
+                        "accommodation",
+                        "accomplishment",
+                        "accumulate",
+                        "additionally",
+                        "address (v)",
+                        "adjacent to",
+                        "administrator",
+                        "admire",
+                        "advertisement",
+                        "agency",
+                        "agreement",
+                        "aim to [do sth]",
+                        "aisle",
+                        "alternative",
+                        "alternatively",
+                        "ambitious",
+                        "amusement park",
+                        "analyst",
+                        "anniversary",
+                        "antique",
+                        "applicant",
+                        "appreciate",
+                        "appreciation",
+                        "approach (n)",
+                        "approval",
+                        "apron",
+                        "archive",
+                        "arrangement",
+                        "assemble",
+                        "assess",
+                        "assign",
+                        "assistance",
+                        "assurance",
+                        "at last",
+                        "at no extra charge",
+                        "attendee",
+                        "automatically",
+                        "award",
+                        "award-winning",
+                        "bachelor\u0027s degree",
+                        "back in stock",
+                        "balcony",
+                        "batch",
+                        "be intended to [do sth]",
+                        "be responsible for [sth]",
+                        "be supposed to [do sth]",
+                        "beverage",
+                        "board (v)",
+                        "board of directors",
+                        "bonus",
+                        "border",
+                        "branch",
+                        "brief",
+                        "budget",
+                        "buffet",
+                        "bulk",
+                        "calculate",
+                        "candidate",
+                        "carpeting",
+                        "cautiously",
+                        "certainty",
+                        "chain",
+                        "championship",
+                        "charge (v)",
+                        "charity",
+                        "check out",
+                        "clarification",
+                        "clarify",
+                        "close down",
+                        "closely",
+                        "collaborative",
+                        "colleague",
+                        "collective",
+                        "combined",
+                        "commercial",
+                        "communicator",
+                        "compensate for [sth]",
+                        "complaint",
+                        "concept",
+                        "conduct",
+                        "congratulate",
+                        "consequently",
+                        "consider",
+                        "consistently",
+                        "constantly",
+                        "construct",
+                        "construction",
+                        "consultation",
+                        "consumer",
+                        "continuously",
+                        "contribution",
+                        "controller",
+                        "convenience",
+                        "convenient",
+                        "convention",
+                        "convert",
+                        "counter",
+                        "credentials",
+                        "crew",
+                        "crucial",
+                        "curtain",
+                        "decade",
+                        "decidedly",
+                        "declaration",
+                        "decline",
+                        "dedication",
+                        "demand",
+                        "demonstration",
+                        "denial",
+                        "dental clinic",
+                        "departure",
+                        "desire",
+                        "despite",
+                        "destination",
+                        "determine",
+                        "diagnosable",
+                        "diagnosis",
+                        "diagnostic",
+                        "directions",
+                        "disappointing",
+                        "discontinue",
+                        "disruptive",
+                        "distinguish",
+                        "distribute",
+                        "distribution",
+                        "distribution center",
+                        "donate",
+                        "double-check",
+                        "downtown",
+                        "draft",
+                        "drone",
+                        "due",
+                        "duplication",
+                        "eager",
+                        "efficiency",
+                        "electronics",
+                        "eligible",
+                        "emphasize",
+                        "enhance",
+                        "enroll",
+                        "entire",
+                        "equipment",
+                        "estimate",
+                        "excellence",
+                        "exception",
+                        "exclude",
+                        "exhibit (n)",
+                        "exhibition",
+                        "expand",
+                        "expertise",
+                        "expired",
+                        "extensive training",
+                        "exterior",
+                        "extract",
+                        "extraordinary",
+                        "facility",
+                        "familiar",
+                        "fast-paced",
+                        "feedback",
+                        "figure out",
+                        "finalize",
+                        "financially",
+                        "fixed price",
+                        "flexibility",
+                        "follow up",
+                        "following (prep)",
+                        "former",
+                        "formerly",
+                        "found (v)",
+                        "founder",
+                        "frozen",
+                        "funding",
+                        "fund-raising",
+                        "furthermore",
+                        "grand reopening",
+                        "grateful",
+                        "guarantee",
+                        "handbook",
+                        "hardware",
+                        "harvest",
+                        "headquarters",
+                        "highlight (v)",
+                        "highly qualified",
+                        "hiking trail",
+                        "hiring manager",
+                        "identify",
+                        "implement",
+                        "in the middle of [sth]",
+                        "inbox",
+                        "inconvenient",
+                        "incredible",
+                        "incredibly",
+                        "initially",
+                        "initiative",
+                        "inquiry",
+                        "inspect",
+                        "inspection",
+                        "inspector",
+                        "instructor",
+                        "instrument",
+                        "insurance",
+                        "interior",
+                        "intern",
+                        "internally",
+                        "interrupt",
+                        "inventory",
+                        "investigative",
+                        "investor",
+                        "invitation",
+                        "invoice",
+                        "job seeker",
+                        "journalism",
+                        "judging from",
+                        "lack of",
+                        "landscaping",
+                        "launch",
+                        "laundry",
+                        "layer",
+                        "layout",
+                        "lead",
+                        "leak",
+                        "leave for [somewhere]",
+                        "lecture",
+                        "light fixture",
+                        "line (v)",
+                        "line up",
+                        "lobby",
+                        "locate",
+                        "look forward to [v-ing/n]",
+                        "lounge",
+                        "loyally",
+                        "loyalty",
+                        "luggage",
+                        "maintain",
+                        "maintenance",
+                        "manual (n)",
+                        "manufacturer",
+                        "marketing campaign",
+                        "master",
+                        "match (v)",
+                        "mechanic",
+                        "medication",
+                        "meet a deadline",
+                        "meeting minutes",
+                        "mentor",
+                        "merchandise",
+                        "merger",
+                        "milestone",
+                        "motivated",
+                        "move forward",
+                        "multiple",
+                        "navigate",
+                        "navigation",
+                        "neither",
+                        "newsletter",
+                        "nominee",
+                        "nonprofit",
+                        "nutritious",
+                        "observe",
+                        "obtain",
+                        "occasionally",
+                        "occupy",
+                        "on back order",
+                        "on display",
+                        "on holiday",
+                        "onboarding",
+                        "ongoing",
+                        "opening",
+                        "operation",
+                        "opposition",
+                        "organization",
+                        "orientation",
+                        "originally",
+                        "overall",
+                        "overflow",
+                        "overnight",
+                        "oversee",
+                        "overwhelm",
+                        "packaging",
+                        "pallet",
+                        "participant",
+                        "party",
+                        "paycheck",
+                        "performer",
+                        "permit",
+                        "personalized",
+                        "pharmacy",
+                        "platform",
+                        "pleased with",
+                        "plumbing",
+                        "policy",
+                        "portal",
+                        "postpone",
+                        "potential",
+                        "potted plant",
+                        "precision",
+                        "press conference",
+                        "prevent",
+                        "priority",
+                        "product line",
+                        "profit",
+                        "projection system",
+                        "promotion",
+                        "proof",
+                        "property manager",
+                        "protective",
+                        "prototype",
+                        "purchase",
+                        "purpose",
+                        "qualify",
+                        "quantity",
+                        "quarter",
+                        "quarterly",
+                        "queue",
+                        "quote (n)",
+                        "rate",
+                        "rather than",
+                        "reach for",
+                        "reach out",
+                        "real estate",
+                        "receptionist",
+                        "recommend",
+                        "recyclable",
+                        "recycling",
+                        "reduce",
+                        "reflect",
+                        "refund",
+                        "regional",
+                        "register (v)",
+                        "reimbursement",
+                        "release",
+                        "relocate",
+                        "remaining",
+                        "remind",
+                        "remote",
+                        "remotely",
+                        "remove",
+                        "renovation",
+                        "replacement",
+                        "represent",
+                        "representative",
+                        "reputation",
+                        "require",
+                        "reschedule",
+                        "resemble",
+                        "reservation",
+                        "resident",
+                        "respond",
+                        "restoration",
+                        "restriction",
+                        "résumé",
+                        "resurface",
+                        "retirement",
+                        "review",
+                        "revise",
+                        "right away",
+                        "run smoothly",
+                        "sacrifice",
+                        "sales associate",
+                        "satisfactory",
+                        "screen",
+                        "scroll",
+                        "seaside",
+                        "seek",
+                        "seminar",
+                        "set up",
+                        "shareholder",
+                        "shift",
+                        "shipment",
+                        "shopper",
+                        "sign up",
+                        "signature",
+                        "significant",
+                        "significantly",
+                        "slow down",
+                        "smooth",
+                        "sold out",
+                        "sort by",
+                        "specification",
+                        "spread",
+                        "stack",
+                        "stand out",
+                        "status update",
+                        "strategy",
+                        "strictly",
+                        "struggle",
+                        "submit",
+                        "subscribe to [sth]",
+                        "subscription",
+                        "substitute",
+                        "subtotal",
+                        "summary",
+                        "supervisor",
+                        "supplier",
+                        "surface",
+                        "take care of [sth]",
+                        "take on",
+                        "take place",
+                        "technician",
+                        "temporarily",
+                        "temporary",
+                        "thickly",
+                        "timeline",
+                        "timetable",
+                        "toothbrush",
+                        "toothpaste",
+                        "tournament",
+                        "trade show",
+                        "transfer",
+                        "transparent",
+                        "tray",
+                        "trial run",
+                        "unavailable",
+                        "underground",
+                        "unlimited",
+                        "upcoming",
+                        "valid",
+                        "variety",
+                        "vary",
+                        "vehicle",
+                        "vendor",
+                        "verify",
+                        "volunteer",
+                        "waiting list",
+                        "walkway",
+                        "warehouse",
+                        "warranty",
+                        "weekday",
+                        "widen",
+                        "wish to [do sth]",
+                        "workplace",
+                        "workshop"
+                    ],
+    "items":  [
+                  {
+                      "term":  "Lecture",
+                      "meaning_vi":  "Bài giảng, buổi diễn thuyết",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Attendee",
+                      "meaning_vi":  "Người tham dự",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Resident",
+                      "meaning_vi":  "Cư dân, người dân địa phương",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Status update",
+                      "meaning_vi":  "Bản cập nhật tình hình, tiến độ",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Ongoing",
+                      "meaning_vi":  "Đang diễn ra, đang tiến hành",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Construction",
+                      "meaning_vi":  "Việc xây dựng, công trình",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Lead",
+                      "meaning_vi":  "Dẫn dắt, lãnh đạo",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Organization",
+                      "meaning_vi":  "Tổ chức, cơ quan",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Journalism",
+                      "meaning_vi":  "Ngành báo chí, nghề báo",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Spread",
+                      "meaning_vi":  "Sự lây lan, sự lan truyền; lan rộng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Hiring manager",
+                      "meaning_vi":  "Người quản lý tuyển dụng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Consider",
+                      "meaning_vi":  "Cân nhắc, xem xét",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Applicant",
+                      "meaning_vi":  "Ứng viên, người nộp đơn",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Oversee",
+                      "meaning_vi":  "Giám sát, quản lý, trông nom",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Opening",
+                      "meaning_vi":  "Lễ khai trương, sự mở cửa; vị trí trống",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Branch",
+                      "meaning_vi":  "Chi nhánh (công ty, ngân hàng)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Vary",
+                      "meaning_vi":  "Thay đổi, đa dạng hóa, khác nhau",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Product line",
+                      "meaning_vi":  "Dòng sản phẩm",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Medication",
+                      "meaning_vi":  "Thuốc, dược phẩm (điều trị bệnh)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Continuously",
+                      "meaning_vi":  "Liên tục, không ngừng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Seek",
+                      "meaning_vi":  "Tìm kiếm, cố gắng đạt được",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Reduce",
+                      "meaning_vi":  "Cắt giảm, giảm bớt",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Calculate",
+                      "meaning_vi":  "Tính toán, ước tính",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Remaining",
+                      "meaning_vi":  "Còn lại, sót lại",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Inventory",
+                      "meaning_vi":  "Hàng tồn kho, bảng kiểm kê hàng hóa",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Underground",
+                      "meaning_vi":  "Dưới lòng đất, ngầm",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Financially",
+                      "meaning_vi":  "Về mặt tài chính",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Be responsible for [sth]",
+                      "meaning_vi":  "Chịu trách nhiệm; là người/nguyên nhân tạo ra (kết quả)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Expand",
+                      "meaning_vi":  "Mở rộng, phát triển thêm",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Warehouse",
+                      "meaning_vi":  "Nhà kho, kho chứa hàng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Analyst",
+                      "meaning_vi":  "Nhà phân tích",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Certainty",
+                      "meaning_vi":  "Sự chắc chắn, điều chắc chắn",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Regional",
+                      "meaning_vi":  "Thuộc khu vực, vùng miền",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Demand",
+                      "meaning_vi":  "Nhu cầu; đòi hỏi, yêu cầu",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Denial",
+                      "meaning_vi":  "Sự phủ nhận, sự từ chối",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Marketing campaign",
+                      "meaning_vi":  "Chiến dịch tiếp thị",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Feedback",
+                      "meaning_vi":  "Ý kiến phản hồi, góp ý",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Loyally",
+                      "meaning_vi":  "Một cách trung thành",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Be intended to [do sth]",
+                      "meaning_vi":  "Được thiết kế / dự định để làm gì",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Absorb",
+                      "meaning_vi":  "Hấp thụ, thấm hút; tiếp thu",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Prevent",
+                      "meaning_vi":  "Ngăn chặn, phòng ngừa",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Overwhelm",
+                      "meaning_vi":  "Áp đảo, làm choáng ngợp, quá tải",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Aim to [do sth]",
+                      "meaning_vi":  "Nhằm mục đích, đặt mục tiêu làm gì",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Board of directors",
+                      "meaning_vi":  "Hội đồng quản trị, ban giám đốc",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Award",
+                      "meaning_vi":  "Trao tặng, thưởng; giải thưởng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Bonus",
+                      "meaning_vi":  "Tiền thưởng, phần thưởng thêm",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Obtain",
+                      "meaning_vi":  "Đạt được, giành được, lấy được",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Approval",
+                      "meaning_vi":  "Sự phê duyệt, sự chấp thuận",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Cautiously",
+                      "meaning_vi":  "Một cách thận trọng, cẩn trọng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Job seeker",
+                      "meaning_vi":  "Người tìm việc",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Compensate for [sth]",
+                      "meaning_vi":  "Bù đắp cho, đền bù cho",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Workplace",
+                      "meaning_vi":  "Nơi làm việc, môi trường công sở",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Accumulate",
+                      "meaning_vi":  "Tích lũy, gom góp dần",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Highly qualified",
+                      "meaning_vi":  "Có trình độ chuyên môn cao, rất đủ năng lực",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Neither",
+                      "meaning_vi":  "Không (ai / cái nào) trong cả hai",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Purchase",
+                      "meaning_vi":  "Mua, thu mua; món hàng đã mua",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Equipment",
+                      "meaning_vi":  "Thiết bị, trang thiết bị",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Despite",
+                      "meaning_vi":  "Mặc dù, bất chấp",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Wish to [do sth]",
+                      "meaning_vi":  "Mong muốn, có nguyện vọng làm gì",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Award-winning",
+                      "meaning_vi":  "Từng đoạt giải thưởng, xuất sắc",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Agreement",
+                      "meaning_vi":  "Thỏa thuận, hợp đồng, sự đồng ý",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Restriction",
+                      "meaning_vi":  "Sự hạn chế, quy định giới hạn",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Decidedly",
+                      "meaning_vi":  "Một cách rõ rệt, dứt khoát, chắc chắn",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Fixed price",
+                      "meaning_vi":  "Giá cố định, giá niêm yết không đổi",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Assurance",
+                      "meaning_vi":  "Sự đảm bảo, lời cam đoan",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Guarantee",
+                      "meaning_vi":  "Đảm bảo, cam kết; sự bảo hành",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Duplication",
+                      "meaning_vi":  "Sự sao chép, sự trùng lặp",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Declaration",
+                      "meaning_vi":  "Sự tuyên bố; tờ khai (hải quan, thuế)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Rather than",
+                      "meaning_vi":  "Thay vì, hơn là",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Weekday",
+                      "meaning_vi":  "Ngày thường trong tuần (thứ Hai – thứ Sáu)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Entire",
+                      "meaning_vi":  "Toàn bộ, cả, nguyên vẹn",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Supplier",
+                      "meaning_vi":  "Nhà cung cấp, đơn vị cung ứng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Desire",
+                      "meaning_vi":  "Mong muốn, nguyện vọng; khao khát",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Construct",
+                      "meaning_vi":  "Xây dựng, thi công, lắp dựng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Enhance",
+                      "meaning_vi":  "Nâng cao, cải thiện, làm nổi bật thêm",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Loyalty",
+                      "meaning_vi":  "Lòng trung thành, sự gắn bó lâu dài",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Excellence",
+                      "meaning_vi":  "Sự xuất sắc, chất lượng vượt trội",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Initiative",
+                      "meaning_vi":  "Tinh thần chủ động; sáng kiến, kế hoạch mới",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Finalize",
+                      "meaning_vi":  "Chốt lại, hoàn tất khâu cuối",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Border",
+                      "meaning_vi":  "Đường viền, mép tường; biên giới",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Summary",
+                      "meaning_vi":  "Bản tóm tắt, bản tổng kết",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Vehicle",
+                      "meaning_vi":  "Phương tiện giao thông, xe cộ",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Inconvenient",
+                      "meaning_vi":  "Bất tiện, gây phiền phức",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Widen",
+                      "meaning_vi":  "Mở rộng (chiều ngang)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Upcoming",
+                      "meaning_vi":  "Sắp tới, sắp diễn ra",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Assign",
+                      "meaning_vi":  "Phân công, chỉ định, cấp cho",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Participant",
+                      "meaning_vi":  "Người tham gia, người tham dự",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Enroll",
+                      "meaning_vi":  "Đăng ký tham gia (khóa học, chương trình)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Smooth",
+                      "meaning_vi":  "Làm nhẵn, mài mịn; trơn tru, mượt mà",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Instructor",
+                      "meaning_vi":  "Người hướng dẫn, giảng viên (lớp kỹ năng)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Administrator",
+                      "meaning_vi":  "Quản trị viên, người điều hành hành chính",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Consistently",
+                      "meaning_vi":  "Một cách nhất quán, ổn định, đều đặn",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Accomplishment",
+                      "meaning_vi":  "Thành tựu, thành tích",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Congratulate",
+                      "meaning_vi":  "Chúc mừng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Renovation",
+                      "meaning_vi":  "Sự cải tạo, tu sửa, nâng cấp",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Interior",
+                      "meaning_vi":  "Phần bên trong, nội thất",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Seaside",
+                      "meaning_vi":  "Ven biển, vùng bờ biển",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Representative",
+                      "meaning_vi":  "Nhân viên đại diện (bán hàng, CSKH)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Refund",
+                      "meaning_vi":  "Hoàn tiền; khoản tiền hoàn lại",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Overnight",
+                      "meaning_vi":  "Qua đêm, giao hỏa tốc qua đêm",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "At no extra charge",
+                      "meaning_vi":  "Không tính thêm phí, miễn phí phụ thu",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Specification",
+                      "meaning_vi":  "Thông số kỹ thuật, chi tiết kỹ thuật",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "On holiday",
+                      "meaning_vi":  "Đang đi nghỉ phép (Anh-Anh)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Respond",
+                      "meaning_vi":  "Phản hồi, trả lời",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Require",
+                      "meaning_vi":  "Yêu cầu, đòi hỏi, cần đến",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Assistance",
+                      "meaning_vi":  "Sự hỗ trợ, sự giúp đỡ",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Absence",
+                      "meaning_vi":  "Sự vắng mặt, kỳ nghỉ vắng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Additionally",
+                      "meaning_vi":  "Thêm vào đó, ngoài ra",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Release",
+                      "meaning_vi":  "Phát hành, tung ra (sản phẩm/phần mềm/báo cáo)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Sign up",
+                      "meaning_vi":  "Đăng ký (tham gia, nhận bản tin)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Subscribe to [sth]",
+                      "meaning_vi":  "Đăng ký theo dõi, đặt mua định kỳ (bản tin, tạp chí)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Launch",
+                      "meaning_vi":  "Ra mắt, tung ra thị trường; triển khai",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Sacrifice",
+                      "meaning_vi":  "Hy sinh, đánh đổi",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Harvest",
+                      "meaning_vi":  "Thu hoạch, gặt hái; mùa thu hoạch",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Merger",
+                      "meaning_vi":  "Sự sáp nhập (giữa hai công ty)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Founder",
+                      "meaning_vi":  "Người sáng lập",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Collaborative",
+                      "meaning_vi":  "Mang tính hợp tác, cùng phối hợp làm việc",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Colleague",
+                      "meaning_vi":  "Đồng nghiệp",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Meet a deadline",
+                      "meaning_vi":  "Hoàn thành đúng thời hạn, kịp hạn chót",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Strictly",
+                      "meaning_vi":  "Nghiêm ngặt, khắt khe; hoàn toàn",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Initially",
+                      "meaning_vi":  "Ban đầu, lúc đầu",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Relocate",
+                      "meaning_vi":  "Chuyển địa điểm, dời trụ sở/chỗ ở",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Leak",
+                      "meaning_vi":  "Sự rò rỉ, chỗ rò rỉ (nước, khí); bị rò rỉ",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Significant",
+                      "meaning_vi":  "Đáng kể, lớn lao, quan trọng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Party",
+                      "meaning_vi":  "Nhóm khách, đoàn khách; bên (ký hợp đồng)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Temporarily",
+                      "meaning_vi":  "Tạm thời, nhất thời",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Grand reopening",
+                      "meaning_vi":  "Lễ khai trương trở lại hoành tráng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Reservation",
+                      "meaning_vi":  "Sự đặt chỗ trước (bàn ăn, phòng, vé)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Occasionally",
+                      "meaning_vi":  "Thỉnh thoảng, đôi khi",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Retirement",
+                      "meaning_vi":  "Sự nghỉ hưu, việc về hưu",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Sort by",
+                      "meaning_vi":  "Sắp xếp, phân loại theo (tiêu chí gì)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Submit",
+                      "meaning_vi":  "Nộp, gửi đi (hồ sơ, đơn từ, báo cáo)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Queue",
+                      "meaning_vi":  "Hàng đợi, thứ tự xếp hàng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Right away",
+                      "meaning_vi":  "Ngay lập tức, ngay tức thì",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Clarification",
+                      "meaning_vi":  "Sự làm rõ, lời giải thích rõ ràng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Crucial",
+                      "meaning_vi":  "Quan trọng thiết yếu, mang tính quyết định",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Prototype",
+                      "meaning_vi":  "Bản mẫu thử nghiệm, nguyên mẫu",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Conduct",
+                      "meaning_vi":  "Tiến hành, thực hiện (khảo sát, kiểm tra, khoan thử)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Adjacent to",
+                      "meaning_vi":  "Liền kề, ngay sát cạnh",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Shift",
+                      "meaning_vi":  "Chuyển dịch, dời (lịch/ngày); ca làm việc",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Vendor",
+                      "meaning_vi":  "Người bán hàng, gian hàng, nhà cung cấp",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Supervisor",
+                      "meaning_vi":  "Người giám sát, quản lý trực tiếp",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Diagnosis",
+                      "meaning_vi":  "Sự chẩn đoán, kiểm tra tìm nguyên nhân lỗi",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Warranty",
+                      "meaning_vi":  "Giấy bảo hành, chế độ bảo hành",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Estimate",
+                      "meaning_vi":  "Bản báo giá ước tính; ước lượng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Inspect",
+                      "meaning_vi":  "Kiểm tra kỹ, thanh tra, giám định",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Mentor",
+                      "meaning_vi":  "Người cố vấn, người hướng dẫn kinh nghiệm",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Combined",
+                      "meaning_vi":  "Gộp lại, cộng lại, kết hợp lại",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Intern",
+                      "meaning_vi":  "Thực tập sinh",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Aisle",
+                      "meaning_vi":  "Lối đi giữa các dãy (siêu thị, máy bay, rạp)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Championship",
+                      "meaning_vi":  "Giải vô địch, chức vô địch",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Tournament",
+                      "meaning_vi":  "Giải đấu (thể thao, cờ, trò chơi)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Incredible",
+                      "meaning_vi":  "Đáng kinh ngạc, phi thường, xuất sắc",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Merchandise",
+                      "meaning_vi":  "Hàng hóa, sản phẩm thương mại",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Fund-raising",
+                      "meaning_vi":  "Gây quỹ, hoạt động quyên góp tiền",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Take care of [sth]",
+                      "meaning_vi":  "Lo liệu, xử lý, đảm nhận (công việc)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Recycling",
+                      "meaning_vi":  "Việc tái chế",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Double-check",
+                      "meaning_vi":  "Kiểm tra lại lần hai cho chắc chắn",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Controller",
+                      "meaning_vi":  "Tay cầm điều khiển; bộ điều khiển",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Maintenance",
+                      "meaning_vi":  "Sự bảo trì, bảo dưỡng, sửa chữa định kỳ",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Accessible",
+                      "meaning_vi":  "Dễ tiếp cận, có thể đi tới / sử dụng được",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Implement",
+                      "meaning_vi":  "Triển khai, thực thi (kế hoạch, chính sách, chương trình)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Verify",
+                      "meaning_vi":  "Xác minh, kiểm chứng tính chính xác",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Potential",
+                      "meaning_vi":  "Tiềm năng, có khả năng; tiềm năng (danh từ)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Contribution",
+                      "meaning_vi":  "Sự đóng góp, sự cống hiến",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Scroll",
+                      "meaning_vi":  "Cuộn trang (lên/xuống màn hình máy tính, điện thoại)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Exhibition",
+                      "meaning_vi":  "Cuộc triển lãm, trưng bày",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Destination",
+                      "meaning_vi":  "Điểm đến, nơi đến",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Alternative",
+                      "meaning_vi":  "Thay thế, khác; phương án thay thế",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Reflect",
+                      "meaning_vi":  "Phản ánh, thể hiện; phản chiếu",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Invoice",
+                      "meaning_vi":  "Hóa đơn (thanh toán giữa doanh nghiệp/khách hàng); xuất hóa đơn",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Unavailable",
+                      "meaning_vi":  "Không có mặt, bận; không sẵn có, hết hàng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Draft",
+                      "meaning_vi":  "Bản nháp, bản dự thảo; soạn thảo",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Complaint",
+                      "meaning_vi":  "Lời phàn nàn, sự khiếu nại",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Extraordinary",
+                      "meaning_vi":  "Phi thường, đặc biệt ấn tượng, khác thường",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Lobby",
+                      "meaning_vi":  "Tiền sảnh, sảnh lớn (của tòa nhà, khách sạn, rạp hát)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Layout",
+                      "meaning_vi":  "Sơ đồ bố trí, bố cục (tầng, văn phòng, trang web)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Take place",
+                      "meaning_vi":  "Diễn ra, được tổ chức",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Antique",
+                      "meaning_vi":  "Cổ xưa; đồ cổ",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Close down",
+                      "meaning_vi":  "Đóng cửa hẳn, ngừng kinh doanh",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Locate",
+                      "meaning_vi":  "Định vị, xác định vị trí; đặt tại",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Move forward",
+                      "meaning_vi":  "Tiến triển, xúc tiến, đi tiếp",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Furthermore",
+                      "meaning_vi":  "Hơn nữa, vả lại, ngoài ra",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Real estate",
+                      "meaning_vi":  "Bất động sản, nhà đất",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Disruptive",
+                      "meaning_vi":  "Gây gián đoạn, gây rối, mang tính đột phá",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Opposition",
+                      "meaning_vi":  "Sự phản đối, sự chống đối",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Downtown",
+                      "meaning_vi":  "Khu trung tâm thành phố",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Plumbing",
+                      "meaning_vi":  "Hệ thống ống nước; nghề thợ ống nước",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Extensive training",
+                      "meaning_vi":  "Đào tạo chuyên sâu, đào tạo toàn diện",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Dedication",
+                      "meaning_vi":  "Sự tận tụy, sự cống hiến",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Commercial",
+                      "meaning_vi":  "Thuộc về thương mại, buôn bán",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Diagnostic",
+                      "meaning_vi":  "Thuộc về chẩn đoán, kiểm tra lỗi",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Diagnosable",
+                      "meaning_vi":  "Có thể chẩn đoán được",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Mechanic",
+                      "meaning_vi":  "Thợ máy, thợ sửa chữa (xe, máy móc)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Determine",
+                      "meaning_vi":  "Xác định, tìm ra; quyết định",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Landscaping",
+                      "meaning_vi":  "Thiết kế cảnh quan, làm vườn",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Variety",
+                      "meaning_vi":  "Sự đa dạng, nhiều chủng loại",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Ambitious",
+                      "meaning_vi":  "Đầy tham vọng, quy mô lớn, đòi hỏi cao",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Take on",
+                      "meaning_vi":  "Đảm nhận (công việc, dự án); tuyển thêm (nhân viên)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Expertise",
+                      "meaning_vi":  "Chuyên môn, sự thành thạo, kiến thức chuyên sâu",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Anniversary",
+                      "meaning_vi":  "Ngày kỷ niệm, lễ kỷ niệm",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Milestone",
+                      "meaning_vi":  "Cột mốc quan trọng, dấu mốc",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Satisfactory",
+                      "meaning_vi":  "Đạt yêu cầu, làm hài lòng, thỏa đáng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Consultation",
+                      "meaning_vi":  "Buổi tư vấn, buổi khám/hội chẩn",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Portal",
+                      "meaning_vi":  "Cổng thông tin trực tuyến",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Consequently",
+                      "meaning_vi":  "Kết quả là, do đó, vì vậy",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Resurface",
+                      "meaning_vi":  "Trải lại bề mặt (đường, sân, bãi đỗ xe)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Property manager",
+                      "meaning_vi":  "Người quản lý tòa nhà / bất động sản",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Facility",
+                      "meaning_vi":  "Cơ sở vật chất, tiện nghi; cơ sở/nhà máy",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Newsletter",
+                      "meaning_vi":  "Bản tin (nội bộ hoặc gửi khách hàng)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Transfer",
+                      "meaning_vi":  "Chuyển công tác, luân chuyển; chuyển khoản",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Headquarters",
+                      "meaning_vi":  "Trụ sở chính, tổng hành dinh",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Projection system",
+                      "meaning_vi":  "Hệ thống máy chiếu (hình ảnh/phim)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "On back order",
+                      "meaning_vi":  "Tạm hết hàng (đang chờ nhà cung cấp nhập về)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Manufacturer",
+                      "meaning_vi":  "Nhà sản xuất, hãng chế tạo",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Revise",
+                      "meaning_vi":  "Chỉnh sửa, sửa đổi lại (đơn hàng, lịch, văn bản)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Back in stock",
+                      "meaning_vi":  "Có hàng trở lại (sau khi hết hàng)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Substitute",
+                      "meaning_vi":  "Vật/người thay thế; thay thế cho",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Inquiry",
+                      "meaning_vi":  "Câu hỏi, yêu cầu tìm hiểu thông tin",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Convenience",
+                      "meaning_vi":  "Sự tiện lợi, thuận tiện",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Press conference",
+                      "meaning_vi":  "Cuộc họp báo",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Nutritious",
+                      "meaning_vi":  "Giàu dinh dưỡng, bổ dưỡng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Fast-paced",
+                      "meaning_vi":  "Nhịp độ nhanh, hối hả, năng động",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Precision",
+                      "meaning_vi":  "Độ chính xác, sự tỉ mỉ, chuẩn xác",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Accommodate",
+                      "meaning_vi":  "Chứa được (số lượng khách); đáp ứng (nhu cầu)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Restoration",
+                      "meaning_vi":  "Sự khôi phục, tu bổ, sửa chữa lại như cũ",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Transparent",
+                      "meaning_vi":  "Minh bạch, rõ ràng; trong suốt",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Resemble",
+                      "meaning_vi":  "Giống với, trông tựa như",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Internally",
+                      "meaning_vi":  "Trong nội bộ (công ty, tổ chức)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Nominee",
+                      "meaning_vi":  "Người được đề cử (giải thưởng, chức vụ)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Light fixture",
+                      "meaning_vi":  "Đèn gắn cố định (trên trần hoặc tường)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Beverage",
+                      "meaning_vi":  "Đồ uống, thức uống (trừ nước lọc)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Meeting minutes",
+                      "meaning_vi":  "Biên bản cuộc họp",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Departure",
+                      "meaning_vi":  "Sự khởi hành, giờ khởi hành",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Electronics",
+                      "meaning_vi":  "Đồ điện tử, thiết bị điện tử",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Investigative",
+                      "meaning_vi":  "Mang tính điều tra, nghiên cứu chuyên sâu",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Observe",
+                      "meaning_vi":  "Quan sát, theo dõi; tuân thủ (quy định)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Investor",
+                      "meaning_vi":  "Nhà đầu tư",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Shareholder",
+                      "meaning_vi":  "Cổ đông (người nắm giữ cổ phần công ty)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Promotion",
+                      "meaning_vi":  "Sự thăng chức; chương trình khuyến mãi/quảng bá",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Directions",
+                      "meaning_vi":  "Chỉ dẫn đường đi; hướng dẫn sử dụng",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "In the middle of [sth]",
+                      "meaning_vi":  "Đang làm dở giữa chừng, đang trong lúc",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Overflow",
+                      "meaning_vi":  "Dự phòng (khi quá tải); sự tràn ra, vượt sức chứa",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Permit",
+                      "meaning_vi":  "Giấy phép (đỗ xe, xây dựng, làm việc...)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Quarterly",
+                      "meaning_vi":  "Hàng quý (3 tháng một lần)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Orientation",
+                      "meaning_vi":  "Buổi định hướng, hướng dẫn hòa nhập (cho nhân viên/sinh viên mới)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Temporary",
+                      "meaning_vi":  "Tạm thời, nhất thời",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Credentials",
+                      "meaning_vi":  "Thông tin đăng nhập; giấy tờ chứng nhận, bằng cấp",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Archive",
+                      "meaning_vi":  "Lưu trữ (hồ sơ cũ); kho lưu trữ",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Amusement park",
+                      "meaning_vi":  "Công viên giải trí",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Incredibly",
+                      "meaning_vi":  "Cực kỳ, đáng kinh ngạc, không thể tin được",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Assemble",
+                      "meaning_vi":  "Lắp ráp; tập hợp lại",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Laundry",
+                      "meaning_vi":  "Quần áo cần giặt/đã giặt; dịch vụ/tiệm giặt ủi",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Replacement",
+                      "meaning_vi":  "Sự thay thế; đồ/linh kiện thay thế, người thay thế",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Distribution",
+                      "meaning_vi":  "Sự phân phối, lưu thông hàng hóa",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Arrangement",
+                      "meaning_vi":  "Sự sắp xếp, thu xếp, phương án tổ chức",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Sales associate",
+                      "meaning_vi":  "Nhân viên bán hàng (tại cửa hàng bán lẻ)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Trial run",
+                      "meaning_vi":  "Đợt chạy thử nghiệm, vận hành thử",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Occupy",
+                      "meaning_vi":  "Chiếm giữ, sử dụng (mặt bằng, tầng, chỗ ngồi); làm bận rộn",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Extract",
+                      "meaning_vi":  "Khai thác, chiết xuất, trích xuất (khoáng sản, dữ liệu)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Grateful",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Distribute",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Closely",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Reimbursement",
+                      "meaning_vi":  "C1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Paycheck",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Drone",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Review",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Lounge",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Remove",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Candidate",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Onboarding",
+                      "meaning_vi":  "C1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Master",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Significantly",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Priority",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Surface",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Seminar",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Abruptly",
+                      "meaning_vi":  "C1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Formerly",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Strategy",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Thickly",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Qualify",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Hardware",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Identify",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Unlimited",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Convention",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Following (prep)",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Brief",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Exception",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Distinguish",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Struggle",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Eager",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Batch",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Potted plant",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Line (v)",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Walkway",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Balcony",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Platform",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Line up",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Luggage",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Stack",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Pallet",
+                      "meaning_vi":  "C1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Apron",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Reach for",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Counter",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Set up",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Buffet",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Charge (v)",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Postpone",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Dental clinic",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Convenient",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Toothbrush",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Toothpaste",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Insurance",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Rate",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Appreciate",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Pharmacy",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Discontinue",
+                      "meaning_vi":  "C1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Sold out",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Inbox",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Expired",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Performer",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Volunteer",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Budget",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Address (v)",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Decline",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Technician",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Trade show",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Represent",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Concept",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Communicator",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Interrupt",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Receptionist",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Former",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Résumé",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Accommodation",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Admire",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Stand out",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Funding",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Carpeting",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Protective",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Bulk",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Inspection",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Originally",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Timeline",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Reschedule",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Inspector",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Proof",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Screen",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Crew",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Shipment",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Profit",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Charity",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Reputation",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Donate",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Constantly",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Approach (n)",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Exclude",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Eligible",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Flexibility",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Remotely",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Efficiency",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Policy",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Assess",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Disappointing",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Consumer",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Demonstration",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Manual (n)",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Maintain",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Hiking trail",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Motivated",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Register (v)",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Operation",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Timetable",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Due",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Run smoothly",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Waiting list",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Lack of",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Remote",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Follow up",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Alternatively",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Subscription",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Valid",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Remind",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Handbook",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Acceptance",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Signature",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Reach out",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Convert",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Highlight (v)",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Automatically",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Check out",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Personalized",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Navigation",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Exterior",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Collective",
+                      "meaning_vi":  "C1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Instrument",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Bachelor\u0027s degree",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Match (v)",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Curtain",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Appreciation",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Subtotal",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Quote (n)",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Nonprofit",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "On display",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Exhibit (n)",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Decade",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Layer",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Recyclable",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Chain",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Emphasize",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Quantity",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Figure out",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Navigate",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Clarify",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Judging from",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Board (v)",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Packaging",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Overall",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Multiple",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Found (v)",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Shopper",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Distribution center",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Familiar",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Advertisement",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Workshop",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Recommend",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Agency",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Quarter",
+                      "meaning_vi":  "B2",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Purpose",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Invitation",
+                      "meaning_vi":  "B1",
+                      "source":  "ETS 2026 - Test 02"
+                  },
+                  {
+                      "term":  "Pleased with",
+                      "meaning_vi":  "Hài lòng với (cái gì / ai đó)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Leave for [somewhere]",
+                      "meaning_vi":  "Khởi hành đi đến (nơi nào)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Look forward to [V-ing/N]",
+                      "meaning_vi":  "Mong đợi, trông mong điều gì",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Frozen",
+                      "meaning_vi":  "Đông lạnh, bị đóng băng (V3 của freeze)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Tray",
+                      "meaning_vi":  "Khay đựng (thức ăn, giấy tờ)",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Be supposed to [do sth]",
+                      "meaning_vi":  "Dự kiến sẽ; được cho là / phải làm gì",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "Slow down",
+                      "meaning_vi":  "Làm chậm lại, giảm tốc độ",
+                      "source":  "ETS 2026 - Test 01"
+                  },
+                  {
+                      "term":  "At last",
+                      "meaning_vi":  "Cuối cùng thì (sau thời gian chờ đợi)",
+                      "source":  "ETS 2026 - Test 01"
+                  }
+              ]
+}

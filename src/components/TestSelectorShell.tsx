@@ -1,10 +1,11 @@
 "use client";
 
 import React, { useState } from "react";
-import { BookOpen, GraduationCap, Languages, Layers } from "lucide-react";
+import { BookOpen, CheckCircle2, GraduationCap, Languages, Layers } from "lucide-react";
 import VocabQuizApp from "@/components/VocabQuizApp";
 import GrammarTableView, { type GrammarDataset } from "@/components/GrammarTableView";
 import HangulPracticeView from "@/components/HangulPracticeView";
+import KnownWordsView, { type KnownWordsDataset } from "@/components/KnownWordsView";
 import type { VocabDataset } from "@/types/vocab";
 
 export interface TestDatasetEntry {
@@ -18,15 +19,17 @@ export interface TestDatasetEntry {
 interface Props {
   tests: TestDatasetEntry[];
   grammar?: GrammarDataset;
+  knownWords?: KnownWordsDataset;
 }
 
-export default function TestSelectorShell({ tests, grammar }: Props) {
+export default function TestSelectorShell({ tests, grammar, knownWords }: Props) {
   const [languageMode, setLanguageMode] = useState<"en" | "ko">("en");
   const [selectedId, setSelectedId] = useState<string>(tests[0]?.id ?? "");
   const isGrammar = languageMode === "en" && selectedId === "toeic-grammar" && Boolean(grammar);
+  const isKnown = languageMode === "en" && selectedId === "known-words" && Boolean(knownWords);
   const activeTest = tests.find((t) => t.id === selectedId) ?? tests[0];
 
-  if (languageMode === "en" && !activeTest && !isGrammar) return null;
+  if (languageMode === "en" && !activeTest && !isGrammar && !isKnown) return null;
 
   return (
     <div className="min-h-screen flex flex-col lg:flex-row bg-slate-50">
@@ -76,7 +79,7 @@ export default function TestSelectorShell({ tests, grammar }: Props) {
           {languageMode === "en" ? (
             <>
               {tests.map((test) => {
-                const isActive = !isGrammar && test.id === activeTest?.id;
+                const isActive = !isGrammar && !isKnown && test.id === activeTest?.id;
                 return (
                   <button
                     key={test.id}
@@ -144,6 +147,39 @@ export default function TestSelectorShell({ tests, grammar }: Props) {
                   </span>
                 </button>
               )}
+
+              {knownWords && (
+                <button
+                  type="button"
+                  onClick={() => setSelectedId("known-words")}
+                  className={`flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-left transition-all whitespace-nowrap lg:whitespace-normal ${
+                    isKnown
+                      ? "bg-emerald-50 text-emerald-700 border border-emerald-200 shadow-sm"
+                      : "text-slate-700 hover:bg-slate-100 border border-transparent"
+                  }`}
+                >
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    <CheckCircle2
+                      className={`w-4 h-4 flex-shrink-0 ${
+                        isKnown ? "text-emerald-600" : "text-slate-400"
+                      }`}
+                    />
+                    <div className="min-w-0">
+                      <div className="text-sm font-semibold truncate">Từ đã thuộc</div>
+                      <div className="text-xs text-slate-500 truncate">Đã đánh dấu TRUE</div>
+                    </div>
+                  </div>
+                  <span
+                    className={`text-xs font-medium px-2 py-0.5 rounded-full flex-shrink-0 ${
+                      isKnown
+                        ? "bg-emerald-100 text-emerald-700"
+                        : "bg-slate-100 text-slate-600"
+                    }`}
+                  >
+                    {knownWords.items.length}
+                  </span>
+                </button>
+              )}
             </>
           ) : (
             <div className="flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl bg-indigo-50 text-indigo-700 border border-indigo-200 shadow-sm">
@@ -168,6 +204,8 @@ export default function TestSelectorShell({ tests, grammar }: Props) {
           <HangulPracticeView />
         ) : isGrammar && grammar ? (
           <GrammarTableView dataset={grammar} />
+        ) : isKnown && knownWords ? (
+          <KnownWordsView dataset={knownWords} />
         ) : (
           activeTest && (
             <VocabQuizApp

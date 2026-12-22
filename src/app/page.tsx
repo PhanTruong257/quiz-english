@@ -3,8 +3,10 @@ import rawTest2 from "@/data/ets2026-test2.json";
 import rawTest3 from "@/data/ets2026-test3.json";
 import rawTest4 from "@/data/ets2026-test4.json";
 import rawGrammar from "@/data/toeic-grammar.json";
+import rawKnownWords from "@/data/known-words.json";
 import TestSelectorShell, { type TestDatasetEntry } from "@/components/TestSelectorShell";
 import type { GrammarDataset } from "@/components/GrammarTableView";
+import type { KnownWordsDataset } from "@/components/KnownWordsView";
 import type { VocabDataset } from "@/types/vocab";
 
 export default function HomePage() {
@@ -39,5 +41,11 @@ export default function HomePage() {
     },
   ];
 
-  return <TestSelectorShell tests={tests} grammar={rawGrammar as GrammarDataset} />;
+  return (
+    <TestSelectorShell
+      tests={tests}
+      grammar={rawGrammar as GrammarDataset}
+      knownWords={rawKnownWords as KnownWordsDataset}
+    />
+  );
 }
