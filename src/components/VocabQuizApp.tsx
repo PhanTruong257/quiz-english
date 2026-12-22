@@ -60,6 +60,39 @@ function extractExampleSentence(notes?: string): string {
   return match ? match[1].trim() : "";
 }
 
+function stripExampleLine(notes?: string): string {
+  if (!notes) return "";
+  return notes
+    .split(/\r?\n/)
+    .filter((line) => !/^Ex:\s*/i.test(line.trim()))
+    .join("\n")
+    .trim();
+}
+
+function normalizeDictationTokens(text: string): string[] {
+  return text
+    .toLowerCase()
+    .replace(/[’‘]/g, "'")
+    .replace(/[^a-z0-9'\s-]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .split(" ")
+    .filter(Boolean);
+}
+
+function gradeDictation(expected: string, userInput: string) {
+  const rawWords = expected.trim().split(/\s+/).filter(Boolean);
+  const expNorm = normalizeDictationTokens(expected);
+  const usrNorm = normalizeDictationTokens(userInput);
+  const results = rawWords.map((word, idx) => {
+    const cleanExp = normalizeDictationTokens(word)[0] || word.toLowerCase();
+    const ok = Boolean(usrNorm[idx] && usrNorm[idx] === cleanExp);
+    return { word, ok };
+  });
+  const allCorrect = expNorm.length > 0 && results.every((r) => r.ok) && usrNorm.length === expNorm.length;
+  return { results, allCorrect };
+}
+
 let activeUtterance: SpeechSynthesisUtterance | null = null;
 let preferredVoiceName = "";
 
@@ -90,7 +123,7 @@ function pickBestEnglishVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVo
   );
 }
 
-function speakWord(term?: string) {
+function speakWord(term?: string, rate = 0.92) {
   if (!term || typeof window === "undefined" || !("speechSynthesis" in window)) return;
   const clean = term.replace(/\[.*?\]/g, "").replace(/\s*\([^)]*\)/g, "").trim();
   if (!clean) return;
@@ -107,7 +140,7 @@ function speakWord(term?: string) {
     } else {
       utter.lang = "en-US";
     }
-    utter.rate = 0.92;
+    utter.rate = rate;
     utter.onend = () => {
       activeUtterance = null;
     };
@@ -243,6 +276,9 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
   const [wrongItems, setWrongItems] = useState<VocabItem[]>([]);
   const [streak, setStreak] = useState(0);
   const [autoSpeak, setAutoSpeak] = useState(true);
+  const [dictationEnabled, setDictationEnabled] = useState(true);
+  const [dictationInput, setDictationInput] = useState("");
+  const [dictationChecked, setDictationChecked] = useState(false);
   const [enVoices, setEnVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [selectedVoiceName, setSelectedVoiceName] = useState("");
 
@@ -354,6 +390,8 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
       setOptions(buildOptions(picked[0]));
       setSelectedIdx(null);
       setFcFlipped(false);
+      setDictationInput("");
+      setDictationChecked(false);
       setCorrectItems([]);
       setWrongItems([]);
       setStreak(0);
@@ -414,6 +452,8 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
     setOptions(buildOptions(sessionItems[next]));
     setSelectedIdx(null);
     setFcFlipped(false);
+    setDictationInput("");
+    setDictationChecked(false);
   }, [currentIdx, sessionItems, startTime, buildOptions]);
 
   const handleFlashcardJudge = useCallback(
@@ -435,6 +475,8 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (tab !== "quiz" || view !== "running" || !currentItem) return;
+      const activeTag = document.activeElement?.tagName;
+      if (activeTag === "INPUT" || activeTag === "TEXTAREA") return;
       if (mode === "flashcard") {
         if (e.code === "Space") {
           e.preventDefault();
@@ -795,6 +837,28 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
               </div>
             </div>
 
+            <div className="mb-5 flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3">
+              <div>
+                <div className="text-sm font-semibold text-slate-800">
+                  ✍️ Chép chính tả câu ví dụ sau mỗi câu
+                </div>
+                <div className="text-xs text-slate-500">
+                  Nghe và gõ lại câu ví dụ tiếng Anh (giống DailyDictation) ngay sau khi chọn đáp án
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => setDictationEnabled((v) => !v)}
+                className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-bold transition ${
+                  dictationEnabled
+                    ? "bg-indigo-600 text-white shadow-sm"
+                    : "border border-slate-300 bg-white text-slate-600"
+                }`}
+              >
+                {dictationEnabled ? "ĐANG BẬT" : "ĐANG TẮT"}
+              </button>
+            </div>
+
             <button
               onClick={() => startSession(filteredPool)}
               disabled={filteredPool.length === 0}
@@ -839,6 +903,17 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
               <span>
                 Đúng: <strong className="text-emerald-600">{correctItems.length}</strong>
               </span>
+              <button
+                onClick={() => setDictationEnabled((v) => !v)}
+                className={`rounded-lg border px-2.5 py-1.5 text-xs font-medium transition ${
+                  dictationEnabled
+                    ? "border-emerald-200 bg-emerald-50 text-emerald-700"
+                    : "border-slate-200 bg-slate-50 text-slate-500"
+                }`}
+                title="Bật/tắt chép chính tả câu ví dụ sau mỗi câu"
+              >
+                ✍️ Chính tả: {dictationEnabled ? "BẬT" : "TẮT"}
+              </button>
               <button
                 onClick={() => setAutoSpeak((v) => !v)}
                 className={`rounded-lg border px-2.5 py-1.5 text-xs font-medium transition ${
@@ -1053,9 +1128,116 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                       <span className="text-slate-800">{currentItem.meaning_vi}</span>
                     </div>
                     {(() => {
-                      const { syn, ant, cleanNotes } = parseNotesWithSynAnt(currentItem.notes);
+                      const exSentence = extractExampleSentence(currentItem.notes);
+                      const showDictationBox = dictationEnabled && Boolean(exSentence);
+                      const notesToShow =
+                        showDictationBox && !dictationChecked
+                          ? stripExampleLine(currentItem.notes)
+                          : currentItem.notes;
+                      const { syn, ant, cleanNotes } = parseNotesWithSynAnt(notesToShow);
+                      const graded = dictationChecked ? gradeDictation(exSentence, dictationInput) : null;
+
                       return (
                         <>
+                          {showDictationBox && (
+                            <div className="mt-3 rounded-xl border border-indigo-200 bg-white p-3.5 shadow-sm">
+                              <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+                                <span className="text-xs font-bold uppercase tracking-wide text-indigo-700">
+                                  ✍️ Chép chính tả câu ví dụ
+                                </span>
+                                <div className="flex items-center gap-1.5">
+                                  <button
+                                    type="button"
+                                    onClick={() => speakWord(exSentence, 0.92)}
+                                    className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-600"
+                                  >
+                                    <Volume2 className="h-3.5 w-3.5" /> Nghe lại
+                                  </button>
+                                  <button
+                                    type="button"
+                                    onClick={() => speakWord(exSentence, 0.72)}
+                                    className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-600"
+                                  >
+                                    🐢 Chậm
+                                  </button>
+                                </div>
+                              </div>
+
+                              {!dictationChecked ? (
+                                <>
+                                  <textarea
+                                    rows={2}
+                                    value={dictationInput}
+                                    onChange={(e) => setDictationInput(e.target.value)}
+                                    onKeyDown={(e) => {
+                                      if (e.key === "Enter" && !e.shiftKey) {
+                                        e.preventDefault();
+                                        if (dictationInput.trim()) {
+                                          setDictationChecked(true);
+                                          if (autoSpeak) {
+                                            playFeedbackSound(gradeDictation(exSentence, dictationInput).allCorrect);
+                                          }
+                                        }
+                                      }
+                                    }}
+                                    placeholder="Gõ lại câu tiếng Anh bạn vừa nghe..."
+                                    className="w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-base text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:outline-none sm:text-sm"
+                                  />
+                                  <div className="mt-2 flex items-center gap-2">
+                                    <button
+                                      type="button"
+                                      disabled={!dictationInput.trim()}
+                                      onClick={() => {
+                                        setDictationChecked(true);
+                                        if (autoSpeak) {
+                                          playFeedbackSound(gradeDictation(exSentence, dictationInput).allCorrect);
+                                        }
+                                      }}
+                                      className="rounded-lg bg-indigo-600 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-indigo-700 disabled:opacity-40"
+                                    >
+                                      Kiểm tra (Enter)
+                                    </button>
+                                    <button
+                                      type="button"
+                                      onClick={() => setDictationChecked(true)}
+                                      className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-50"
+                                    >
+                                      Bỏ qua / Hiện đáp án
+                                    </button>
+                                  </div>
+                                </>
+                              ) : (
+                                graded && (
+                                  <div className="space-y-2">
+                                    <div className="flex flex-wrap gap-1.5 rounded-lg bg-slate-50 p-2.5 text-sm leading-relaxed">
+                                      {graded.results.map((r, i) => (
+                                        <span
+                                          key={i}
+                                          className={`rounded px-1.5 py-0.5 font-medium ${
+                                            r.ok
+                                              ? "bg-emerald-100 text-emerald-800"
+                                              : "bg-rose-100 text-rose-700 underline decoration-rose-400"
+                                          }`}
+                                        >
+                                          {r.word}
+                                        </span>
+                                      ))}
+                                    </div>
+                                    <div className="text-xs font-semibold">
+                                      {graded.allCorrect ? (
+                                        <span className="text-emerald-700">✓ Chính xác 100%!</span>
+                                      ) : (
+                                        <span className="text-slate-500">
+                                          Từ màu đỏ là từ bạn gõ thiếu hoặc chưa khớp.
+                                        </span>
+                                      )}
+                                    </div>
+                                  </div>
+                                )
+                              )}
+                            </div>
+                          )}
+
                           {(syn || ant) && (
                             <div className="mt-2.5 flex flex-wrap gap-2 text-sm">
                               {syn && (
@@ -1073,11 +1255,11 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                           {cleanNotes && (
                             <div className="mt-2.5 whitespace-pre-line border-t border-slate-200 pt-2.5 text-sm leading-relaxed text-slate-700 sm:text-base">
                               {cleanNotes}
-                              {extractExampleSentence(currentItem.notes) && (
+                              {!showDictationBox && exSentence && (
                                 <div className="mt-2">
                                   <button
                                     type="button"
-                                    onClick={() => speakWord(extractExampleSentence(currentItem.notes))}
+                                    onClick={() => speakWord(exSentence)}
                                     className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-600"
                                     title="Nghe câu ví dụ (E)"
                                   >
