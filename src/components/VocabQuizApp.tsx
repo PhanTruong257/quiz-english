@@ -80,17 +80,25 @@ function normalizeDictationTokens(text: string): string[] {
     .filter(Boolean);
 }
 
-function gradeDictation(expected: string, userInput: string) {
+function evaluateDailyDictation(expected: string, userInput: string) {
   const rawWords = expected.trim().split(/\s+/).filter(Boolean);
-  const expNorm = normalizeDictationTokens(expected);
+  const expNorm = rawWords.map((w) => normalizeDictationTokens(w).join(" "));
   const usrNorm = normalizeDictationTokens(userInput);
-  const results = rawWords.map((word, idx) => {
-    const cleanExp = normalizeDictationTokens(word)[0] || word.toLowerCase();
-    const ok = Boolean(usrNorm[idx] && usrNorm[idx] === cleanExp);
-    return { word, ok };
-  });
-  const allCorrect = expNorm.length > 0 && results.every((r) => r.ok) && usrNorm.length === expNorm.length;
-  return { results, allCorrect };
+
+  let matchedPrefix = 0;
+  while (
+    matchedPrefix < expNorm.length &&
+    matchedPrefix < usrNorm.length &&
+    usrNorm[matchedPrefix] === expNorm[matchedPrefix]
+  ) {
+    matchedPrefix++;
+  }
+  const allCorrect =
+    expNorm.length > 0 &&
+    matchedPrefix === expNorm.length &&
+    usrNorm.length === expNorm.length;
+
+  return { rawWords, matchedPrefix, allCorrect };
 }
 
 let activeUtterance: SpeechSynthesisUtterance | null = null;
@@ -279,6 +287,8 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
   const [dictationEnabled, setDictationEnabled] = useState(true);
   const [dictationInput, setDictationInput] = useState("");
   const [dictationChecked, setDictationChecked] = useState(false);
+  const [dictationRevealedCount, setDictationRevealedCount] = useState(0);
+  const [dictationAttempted, setDictationAttempted] = useState(false);
   const dictationRef = useRef<HTMLTextAreaElement | null>(null);
   const ctrlComboRef = useRef(false);
   const [enVoices, setEnVoices] = useState<SpeechSynthesisVoice[]>([]);
@@ -394,6 +404,8 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
       setFcFlipped(false);
       setDictationInput("");
       setDictationChecked(false);
+      setDictationRevealedCount(0);
+      setDictationAttempted(false);
       setCorrectItems([]);
       setWrongItems([]);
       setStreak(0);
@@ -456,6 +468,8 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
     setFcFlipped(false);
     setDictationInput("");
     setDictationChecked(false);
+    setDictationRevealedCount(0);
+    setDictationAttempted(false);
   }, [currentIdx, sessionItems, startTime, buildOptions]);
 
   const handleFlashcardJudge = useCallback(
@@ -1178,7 +1192,27 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                           ? stripExampleLine(currentItem.notes)
                           : currentItem.notes;
                       const { syn, ant, cleanNotes } = parseNotesWithSynAnt(notesToShow);
-                      const graded = dictationChecked ? gradeDictation(exSentence, dictationInput) : null;
+                      const evalRes = showDictationBox
+                        ? evaluateDailyDictation(exSentence, dictationInput)
+                        : null;
+
+                      const handleCheckDictation = () => {
+                        if (!evalRes) return;
+                        if (evalRes.allCorrect) {
+                          setDictationChecked(true);
+                          if (autoSpeak) playFeedbackSound(true);
+                        } else {
+                          setDictationAttempted(true);
+                          setDictationRevealedCount((prev) =>
+                            Math.min(
+                              evalRes.rawWords.length,
+                              Math.max(prev, evalRes.matchedPrefix + 1)
+                            )
+                          );
+                          if (autoSpeak) playFeedbackSound(false);
+                          setTimeout(() => dictationRef.current?.focus(), 20);
+                        }
+                      };
 
                       return (
                         <>
@@ -1209,6 +1243,42 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
 
                               {!dictationChecked ? (
                                 <>
+                                  {dictationAttempted && evalRes && (
+                                    <div className="mb-2.5 flex flex-wrap gap-1.5 rounded-lg bg-slate-50 p-2.5 text-sm leading-relaxed">
+                                      {evalRes.rawWords.map((w, i) => {
+                                        if (i < evalRes.matchedPrefix) {
+                                          return (
+                                            <span
+                                              key={i}
+                                              className="rounded bg-emerald-100 px-1.5 py-0.5 font-medium text-emerald-800"
+                                            >
+                                              {w}
+                                            </span>
+                                          );
+                                        }
+                                        if (i < dictationRevealedCount) {
+                                          return (
+                                            <span
+                                              key={i}
+                                              className="rounded bg-amber-100 px-1.5 py-0.5 font-semibold text-amber-900 ring-1 ring-amber-300"
+                                              title="Gợi ý từ tiếp theo"
+                                            >
+                                              {w}
+                                            </span>
+                                          );
+                                        }
+                                        return (
+                                          <span
+                                            key={i}
+                                            className="rounded bg-slate-200/70 px-1.5 py-0.5 text-xs font-medium text-slate-400"
+                                          >
+                                            {"•".repeat(Math.min(6, Math.max(2, w.length)))}
+                                          </span>
+                                        );
+                                      })}
+                                    </div>
+                                  )}
+
                                   <textarea
                                     ref={dictationRef}
                                     rows={2}
@@ -1218,28 +1288,17 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                                       if (e.key === "Enter" && !e.shiftKey) {
                                         e.preventDefault();
                                         e.stopPropagation();
-                                        if (dictationInput.trim()) {
-                                          setDictationChecked(true);
-                                          if (autoSpeak) {
-                                            playFeedbackSound(gradeDictation(exSentence, dictationInput).allCorrect);
-                                          }
-                                        }
+                                        handleCheckDictation();
                                       }
                                     }}
-                                    placeholder="Gõ lại câu tiếng Anh bạn vừa nghe..."
+                                    placeholder="Gõ lại câu tiếng Anh bạn vừa nghe (Enter để kiểm tra / gợi ý từ tiếp theo)..."
                                     className="w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-base text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:outline-none sm:text-sm"
                                   />
-                                  <div className="mt-2 flex items-center gap-2">
+                                  <div className="mt-2 flex flex-wrap items-center gap-2">
                                     <button
                                       type="button"
-                                      disabled={!dictationInput.trim()}
-                                      onClick={() => {
-                                        setDictationChecked(true);
-                                        if (autoSpeak) {
-                                          playFeedbackSound(gradeDictation(exSentence, dictationInput).allCorrect);
-                                        }
-                                      }}
-                                      className="rounded-lg bg-indigo-600 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-indigo-700 disabled:opacity-40"
+                                      onClick={handleCheckDictation}
+                                      className="rounded-lg bg-indigo-600 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-indigo-700"
                                     >
                                       Kiểm tra (Enter)
                                     </button>
@@ -1248,35 +1307,27 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                                       onClick={() => setDictationChecked(true)}
                                       className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-50"
                                     >
-                                      Bỏ qua / Hiện đáp án
+                                      Bỏ qua / Hiện cả câu
                                     </button>
                                   </div>
                                 </>
                               ) : (
-                                graded && (
+                                evalRes && (
                                   <div className="space-y-2">
-                                    <div className="flex flex-wrap gap-1.5 rounded-lg bg-slate-50 p-2.5 text-sm leading-relaxed">
-                                      {graded.results.map((r, i) => (
+                                    <div className="flex flex-wrap gap-1.5 rounded-lg bg-emerald-50/70 p-2.5 text-sm leading-relaxed">
+                                      {evalRes.rawWords.map((w, i) => (
                                         <span
                                           key={i}
-                                          className={`rounded px-1.5 py-0.5 font-medium ${
-                                            r.ok
-                                              ? "bg-emerald-100 text-emerald-800"
-                                              : "bg-rose-100 text-rose-700 underline decoration-rose-400"
-                                          }`}
+                                          className="rounded bg-emerald-100 px-1.5 py-0.5 font-medium text-emerald-800"
                                         >
-                                          {r.word}
+                                          {w}
                                         </span>
                                       ))}
                                     </div>
-                                    <div className="text-xs font-semibold">
-                                      {graded.allCorrect ? (
-                                        <span className="text-emerald-700">✓ Chính xác 100%!</span>
-                                      ) : (
-                                        <span className="text-slate-500">
-                                          Từ màu đỏ là từ bạn gõ thiếu hoặc chưa khớp.
-                                        </span>
-                                      )}
+                                    <div className="text-xs font-semibold text-emerald-700">
+                                      {evalRes.allCorrect
+                                        ? "✓ Chính xác 100%! Bấm Enter để sang câu tiếp theo."
+                                        : "Đã hiện đáp án đầy đủ. Bấm Enter để sang câu tiếp theo."}
                                     </div>
                                   </div>
                                 )
