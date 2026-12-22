@@ -84,6 +84,7 @@ function evaluateDailyDictation(expected: string, userInput: string) {
   const rawWords = expected.trim().split(/\s+/).filter(Boolean);
   const expNorm = rawWords.map((w) => normalizeDictationTokens(w).join(" "));
   const usrNorm = normalizeDictationTokens(userInput);
+  const endsWithSpace = /\s$/.test(userInput);
 
   let matchedPrefix = 0;
   while (
@@ -98,7 +99,7 @@ function evaluateDailyDictation(expected: string, userInput: string) {
     matchedPrefix === expNorm.length &&
     usrNorm.length === expNorm.length;
 
-  return { rawWords, matchedPrefix, allCorrect };
+  return { rawWords, expNorm, usrNorm, endsWithSpace, matchedPrefix, allCorrect };
 }
 
 let activeUtterance: SpeechSynthesisUtterance | null = null;
@@ -1243,16 +1244,45 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
 
                               {!dictationChecked ? (
                                 <>
-                                  {dictationAttempted && evalRes && (
+                                  {evalRes && (
                                     <div className="mb-2.5 flex flex-wrap gap-1.5 rounded-lg bg-slate-50 p-2.5 text-sm leading-relaxed">
                                       {evalRes.rawWords.map((w, i) => {
-                                        if (i < evalRes.matchedPrefix) {
+                                        const typed = evalRes.usrNorm[i];
+                                        const exp = evalRes.expNorm[i];
+                                        const isLastActiveWord =
+                                          i === evalRes.usrNorm.length - 1 && !evalRes.endsWithSpace;
+
+                                        if (typed && typed === exp) {
                                           return (
                                             <span
                                               key={i}
                                               className="rounded bg-emerald-100 px-1.5 py-0.5 font-medium text-emerald-800"
                                             >
                                               {w}
+                                            </span>
+                                          );
+                                        }
+                                        if (
+                                          typed &&
+                                          (!isLastActiveWord || !exp.startsWith(typed))
+                                        ) {
+                                          return (
+                                            <span
+                                              key={i}
+                                              className="rounded bg-rose-100 px-1.5 py-0.5 font-medium text-rose-700 ring-1 ring-rose-300"
+                                              title="Từ này chưa đúng"
+                                            >
+                                              {i < dictationRevealedCount ? w : typed}
+                                            </span>
+                                          );
+                                        }
+                                        if (typed && isLastActiveWord && exp.startsWith(typed)) {
+                                          return (
+                                            <span
+                                              key={i}
+                                              className="rounded bg-indigo-50 px-1.5 py-0.5 font-medium text-indigo-700 ring-1 ring-indigo-300"
+                                            >
+                                              {typed}
                                             </span>
                                           );
                                         }
