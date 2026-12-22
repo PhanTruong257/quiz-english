@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useCallback, useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   BookOpen,
   CheckCircle2,
@@ -279,6 +279,8 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
   const [dictationEnabled, setDictationEnabled] = useState(true);
   const [dictationInput, setDictationInput] = useState("");
   const [dictationChecked, setDictationChecked] = useState(false);
+  const dictationRef = useRef<HTMLTextAreaElement | null>(null);
+  const ctrlComboRef = useRef(false);
   const [enVoices, setEnVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [selectedVoiceName, setSelectedVoiceName] = useState("");
 
@@ -473,7 +475,29 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
   );
 
   useEffect(() => {
+    if (
+      tab === "quiz" &&
+      view === "running" &&
+      selectedIdx !== null &&
+      dictationEnabled &&
+      !dictationChecked &&
+      currentItem &&
+      extractExampleSentence(currentItem.notes)
+    ) {
+      const t = setTimeout(() => dictationRef.current?.focus(), 30);
+      return () => clearTimeout(t);
+    }
+  }, [tab, view, selectedIdx, dictationEnabled, dictationChecked, currentItem]);
+
+  useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Control") {
+        if (!e.repeat) ctrlComboRef.current = false;
+        return;
+      }
+      if (e.ctrlKey) {
+        ctrlComboRef.current = true;
+      }
       if (tab !== "quiz" || view !== "running" || !currentItem) return;
       const activeTag = document.activeElement?.tagName;
       if (activeTag === "INPUT" || activeTag === "TEXTAREA") return;
@@ -504,9 +528,24 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
         }
       }
     };
+    const onKeyUp = (e: KeyboardEvent) => {
+      if (e.key !== "Control" || ctrlComboRef.current) return;
+      if (tab !== "quiz" || view !== "running" || !currentItem) return;
+      if (selectedIdx !== null && dictationEnabled) {
+        const ex = extractExampleSentence(currentItem.notes);
+        if (ex) {
+          e.preventDefault();
+          speakWord(ex, 0.92);
+        }
+      }
+    };
     window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [tab, view, currentItem, mode, selectedIdx, handleSelectOption, goNext]);
+    window.addEventListener("keyup", onKeyUp);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      window.removeEventListener("keyup", onKeyUp);
+    };
+  }, [tab, view, currentItem, mode, selectedIdx, dictationEnabled, handleSelectOption, goNext]);
 
   const browseItems = useMemo(() => {
     const q = searchText.trim().toLowerCase();
@@ -1150,8 +1189,9 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                                     type="button"
                                     onClick={() => speakWord(exSentence, 0.92)}
                                     className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-700 hover:border-indigo-400 hover:text-indigo-600"
+                                    title="Nghe lại câu ví dụ (Ctrl)"
                                   >
-                                    <Volume2 className="h-3.5 w-3.5" /> Nghe lại
+                                    <Volume2 className="h-3.5 w-3.5" /> Nghe lại (Ctrl)
                                   </button>
                                   <button
                                     type="button"
@@ -1166,6 +1206,7 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                               {!dictationChecked ? (
                                 <>
                                   <textarea
+                                    ref={dictationRef}
                                     rows={2}
                                     value={dictationInput}
                                     onChange={(e) => setDictationInput(e.target.value)}
