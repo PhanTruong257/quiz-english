@@ -1,9 +1,9 @@
 {
     "meta":  {
                  "sheet":  "ETS-2026 - Test 01",
-                 "totalInSheet":  222,
-                 "quizCount":  222,
-                 "updatedAt":  "2026-12-22 15:51"
+                 "totalInSheet":  215,
+                 "quizCount":  215,
+                 "updatedAt":  "2026-12-22 16:25"
              },
     "items":  [
                   {
@@ -52,17 +52,6 @@
                   },
                   {
                       "stt":  5,
-                      "term":  "Leave for [somewhere]",
-                      "ipa":  "/liːv fɔː(r)/",
-                      "pos":  "Cụm động từ",
-                      "level":  "B1",
-                      "meaning_vi":  "Khởi hành đi đến (nơi nào)",
-                      "notes":  "Lưu ý giới từ: \u0027leave [nơi A]\u0027 = rời khỏi A; còn \u0027leave FOR [nơi B]\u0027 = khởi hành ĐẾN B.\nEx: The CEO will leave for Tokyo tomorrow morning for the summit.\n→ Dịch: Giám đốc điều hành sẽ khởi hành đi Tokyo vào sáng mai để dự hội nghị thượng đỉnh.\nSyn: depart for, head to",
-                      "part":  "Part 5",
-                      "question":  "107"
-                  },
-                  {
-                      "stt":  6,
                       "term":  "Over-the-counter",
                       "ipa":  "/ˌəʊvə ðə ˈkaʊntə(r)/",
                       "pos":  "Tính từ",
@@ -73,7 +62,7 @@
                       "question":  "108"
                   },
                   {
-                      "stt":  7,
+                      "stt":  6,
                       "term":  "Cash register",
                       "ipa":  "/ˈkæʃ redʒɪstə(r)/",
                       "pos":  "Cụm danh từ",
@@ -84,7 +73,7 @@
                       "question":  "110"
                   },
                   {
-                      "stt":  8,
+                      "stt":  7,
                       "term":  "Mineral",
                       "ipa":  "/ˈmɪnərəl/",
                       "pos":  "Danh từ",
@@ -95,7 +84,7 @@
                       "question":  "111"
                   },
                   {
-                      "stt":  9,
+                      "stt":  8,
                       "term":  "Precisely",
                       "ipa":  "/prɪˈsaɪsli/",
                       "pos":  "Trạng từ",
@@ -106,7 +95,7 @@
                       "question":  "111"
                   },
                   {
-                      "stt":  10,
+                      "stt":  9,
                       "term":  "Sincerely",
                       "ipa":  "/sɪnˈsɪəli/",
                       "pos":  "Trạng từ",
@@ -117,7 +106,7 @@
                       "question":  "111"
                   },
                   {
-                      "stt":  11,
+                      "stt":  10,
                       "term":  "Actively",
                       "ipa":  "/ˈæktɪvli/",
                       "pos":  "Trạng từ",
@@ -128,7 +117,7 @@
                       "question":  "114"
                   },
                   {
-                      "stt":  12,
+                      "stt":  11,
                       "term":  "Solicit",
                       "ipa":  "/səˈlɪsɪt/",
                       "pos":  "Động từ",
@@ -139,7 +128,7 @@
                       "question":  "114"
                   },
                   {
-                      "stt":  13,
+                      "stt":  12,
                       "term":  "Undergo",
                       "ipa":  "/ˌʌndəˈɡəʊ/",
                       "pos":  "Động từ",
@@ -150,7 +139,7 @@
                       "question":  "115"
                   },
                   {
-                      "stt":  14,
+                      "stt":  13,
                       "term":  "Productivity",
                       "ipa":  "/ˌprɒdʌkˈtɪvəti/",
                       "pos":  "Danh từ",
@@ -161,7 +150,7 @@
                       "question":  "116"
                   },
                   {
-                      "stt":  15,
+                      "stt":  14,
                       "term":  "Manufacturing",
                       "ipa":  "/ˌmænjuˈfæktʃərɪŋ/",
                       "pos":  "Danh từ / Tính từ",
@@ -172,7 +161,7 @@
                       "question":  "116"
                   },
                   {
-                      "stt":  16,
+                      "stt":  15,
                       "term":  "Role in [sth/doing sth]",
                       "ipa":  "/rəʊl ɪn/",
                       "pos":  "Collocation",
@@ -183,7 +172,7 @@
                       "question":  "117"
                   },
                   {
-                      "stt":  17,
+                      "stt":  16,
                       "term":  "Cooperative",
                       "ipa":  "/kəʊˈɒpərətɪv/",
                       "pos":  "Tính từ",
@@ -194,7 +183,7 @@
                       "question":  "123"
                   },
                   {
-                      "stt":  18,
+                      "stt":  17,
                       "term":  "Produce",
                       "ipa":  "/ˈprɒdjuːs/",
                       "pos":  "Danh từ",
@@ -205,7 +194,7 @@
                       "question":  "123"
                   },
                   {
-                      "stt":  19,
+                      "stt":  18,
                       "term":  "Diligently",
                       "ipa":  "/ˈdɪlɪdʒəntli/",
                       "pos":  "Trạng từ",
@@ -216,7 +205,7 @@
                       "question":  "125"
                   },
                   {
-                      "stt":  20,
+                      "stt":  19,
                       "term":  "Objectively",
                       "ipa":  "/əbˈdʒektɪvli/",
                       "pos":  "Trạng từ",
@@ -227,7 +216,7 @@
                       "question":  "125"
                   },
                   {
-                      "stt":  21,
+                      "stt":  20,
                       "term":  "Assuredly",
                       "ipa":  "/əˈʃʊərɪdli/",
                       "pos":  "Trạng từ",
@@ -238,7 +227,7 @@
                       "question":  "126"
                   },
                   {
-                      "stt":  22,
+                      "stt":  21,
                       "term":  "Deduction",
                       "ipa":  "/dɪˈdʌkʃn/",
                       "pos":  "Danh từ",
@@ -249,7 +238,7 @@
                       "question":  "127"
                   },
                   {
-                      "stt":  23,
+                      "stt":  22,
                       "term":  "As though",
                       "ipa":  "/æz ðəʊ/",
                       "pos":  "Liên từ",
@@ -260,7 +249,7 @@
                       "question":  "128"
                   },
                   {
-                      "stt":  24,
+                      "stt":  23,
                       "term":  "Lumber",
                       "ipa":  "/ˈlʌmbə(r)/",
                       "pos":  "Danh từ",
@@ -271,7 +260,7 @@
                       "question":  "129"
                   },
                   {
-                      "stt":  25,
+                      "stt":  24,
                       "term":  "Promotional",
                       "ipa":  "/prəˈməʊʃənl/",
                       "pos":  "Tính từ",
@@ -282,7 +271,7 @@
                       "question":  "129"
                   },
                   {
-                      "stt":  26,
+                      "stt":  25,
                       "term":  "Nursery",
                       "ipa":  "/ˈnɜːsəri/",
                       "pos":  "Danh từ",
@@ -293,7 +282,7 @@
                       "question":  "131-134"
                   },
                   {
-                      "stt":  27,
+                      "stt":  26,
                       "term":  "Burst",
                       "ipa":  "/bɜːst/",
                       "pos":  "Động từ",
@@ -304,7 +293,7 @@
                       "question":  "131-134"
                   },
                   {
-                      "stt":  28,
+                      "stt":  27,
                       "term":  "Eye-catching",
                       "ipa":  "/ˈaɪ kætʃɪŋ/",
                       "pos":  "Tính từ",
@@ -315,7 +304,7 @@
                       "question":  "131-134"
                   },
                   {
-                      "stt":  29,
+                      "stt":  28,
                       "term":  "Year-round",
                       "ipa":  "/ˌjɪə ˈraʊnd/",
                       "pos":  "Tính từ / Trạng từ",
@@ -326,7 +315,7 @@
                       "question":  "131-134"
                   },
                   {
-                      "stt":  30,
+                      "stt":  29,
                       "term":  "Be equipped to [do sth]",
                       "ipa":  "/biː ɪˈkwɪpt tuː/",
                       "pos":  "Cụm động từ",
@@ -337,7 +326,7 @@
                       "question":  "131-134"
                   },
                   {
-                      "stt":  31,
+                      "stt":  30,
                       "term":  "Unmatched",
                       "ipa":  "/ʌnˈmætʃt/",
                       "pos":  "Tính từ",
@@ -348,7 +337,7 @@
                       "question":  "131-134"
                   },
                   {
-                      "stt":  32,
+                      "stt":  31,
                       "term":  "Moisture",
                       "ipa":  "/ˈmɔɪstʃə(r)/",
                       "pos":  "Danh từ",
@@ -359,7 +348,7 @@
                       "question":  "131-134"
                   },
                   {
-                      "stt":  33,
+                      "stt":  32,
                       "term":  "Nevertheless",
                       "ipa":  "/ˌnevəðəˈles/",
                       "pos":  "Trạng từ liên kết",
@@ -370,7 +359,7 @@
                       "question":  "131-134"
                   },
                   {
-                      "stt":  34,
+                      "stt":  33,
                       "term":  "Delighted",
                       "ipa":  "/dɪˈlaɪtɪd/",
                       "pos":  "Tính từ",
@@ -381,7 +370,7 @@
                       "question":  "135-138"
                   },
                   {
-                      "stt":  35,
+                      "stt":  34,
                       "term":  "Contribute to [sth]",
                       "ipa":  "/kənˈtrɪbjuːt tuː/",
                       "pos":  "Cụm động từ",
@@ -392,7 +381,7 @@
                       "question":  "135-138"
                   },
                   {
-                      "stt":  36,
+                      "stt":  35,
                       "term":  "Commitment",
                       "ipa":  "/kəˈmɪtmənt/",
                       "pos":  "Danh từ",
@@ -403,7 +392,7 @@
                       "question":  "135-138"
                   },
                   {
-                      "stt":  37,
+                      "stt":  36,
                       "term":  "Creativity",
                       "ipa":  "/ˌkriːeɪˈtɪvəti/",
                       "pos":  "Danh từ",
@@ -414,7 +403,7 @@
                       "question":  "135-138"
                   },
                   {
-                      "stt":  38,
+                      "stt":  37,
                       "term":  "Leadership",
                       "ipa":  "/ˈliːdəʃɪp/",
                       "pos":  "Danh từ",
@@ -425,7 +414,7 @@
                       "question":  "135-138"
                   },
                   {
-                      "stt":  39,
+                      "stt":  38,
                       "term":  "Commemorative",
                       "ipa":  "/kəˈmemərətɪv/",
                       "pos":  "Tính từ",
@@ -436,7 +425,7 @@
                       "question":  "135-138"
                   },
                   {
-                      "stt":  40,
+                      "stt":  39,
                       "term":  "Plaque",
                       "ipa":  "/plɑːk/",
                       "pos":  "Danh từ",
@@ -447,7 +436,7 @@
                       "question":  "135-138"
                   },
                   {
-                      "stt":  41,
+                      "stt":  40,
                       "term":  "Token",
                       "ipa":  "/ˈtəʊkən/",
                       "pos":  "Danh từ",
@@ -458,7 +447,7 @@
                       "question":  "135-138"
                   },
                   {
-                      "stt":  42,
+                      "stt":  41,
                       "term":  "Gratitude",
                       "ipa":  "/ˈɡrætɪtjuːd/",
                       "pos":  "Danh từ",
@@ -469,7 +458,7 @@
                       "question":  "135-138"
                   },
                   {
-                      "stt":  43,
+                      "stt":  42,
                       "term":  "Consensus",
                       "ipa":  "/kənˈsensəs/",
                       "pos":  "Danh từ",
@@ -480,7 +469,7 @@
                       "question":  "135-138"
                   },
                   {
-                      "stt":  44,
+                      "stt":  43,
                       "term":  "In the process of [doing sth]",
                       "ipa":  "/ɪn ðə ˈprəʊses əv/",
                       "pos":  "Cụm giới từ",
@@ -491,7 +480,7 @@
                       "question":  "139-142"
                   },
                   {
-                      "stt":  45,
+                      "stt":  44,
                       "term":  "Refine",
                       "ipa":  "/rɪˈfaɪn/",
                       "pos":  "Động từ",
@@ -502,18 +491,7 @@
                       "question":  "139-142"
                   },
                   {
-                      "stt":  46,
-                      "term":  "Look forward to [V-ing/N]",
-                      "ipa":  "/lʊk ˈfɔːwəd tuː/",
-                      "pos":  "Cụm động từ",
-                      "level":  "B1",
-                      "meaning_vi":  "Mong đợi, trông mong điều gì",
-                      "notes":  "BẪY NGỮ PHÁP KINH ĐIỂN: \u0027to\u0027 ở đây là giới từ nên theo sau BẮT BUỘC là V-ing hoặc Danh từ (I look forward to hearing from you).\nEx: We look forward to welcoming you to our annual conference next month.\n→ Dịch: Chúng tôi rất mong được chào đón bạn đến với hội nghị thường niên vào tháng tới.\nSyn: anticipate, await",
-                      "part":  "Part 6",
-                      "question":  "139-142"
-                  },
-                  {
-                      "stt":  47,
+                      "stt":  45,
                       "term":  "Spacious",
                       "ipa":  "/ˈspeɪʃəs/",
                       "pos":  "Tính từ",
@@ -524,7 +502,7 @@
                       "question":  "139-142"
                   },
                   {
-                      "stt":  48,
+                      "stt":  46,
                       "term":  "Airy",
                       "ipa":  "/ˈeəri/",
                       "pos":  "Tính từ",
@@ -535,7 +513,7 @@
                       "question":  "139-142"
                   },
                   {
-                      "stt":  49,
+                      "stt":  47,
                       "term":  "Go through",
                       "ipa":  "/ɡəʊ θruː/",
                       "pos":  "Cụm động từ",
@@ -546,7 +524,7 @@
                       "question":  "143-146"
                   },
                   {
-                      "stt":  50,
+                      "stt":  48,
                       "term":  "For instance",
                       "ipa":  "/fɔː(r) ˈɪnstəns/",
                       "pos":  "Cụm trạng từ",
@@ -557,7 +535,7 @@
                       "question":  "143-146"
                   },
                   {
-                      "stt":  51,
+                      "stt":  49,
                       "term":  "Refill",
                       "ipa":  "/ˌriːˈfɪl/",
                       "pos":  "Danh từ / Động từ",
@@ -568,7 +546,7 @@
                       "question":  "143-146"
                   },
                   {
-                      "stt":  52,
+                      "stt":  50,
                       "term":  "Rest assured",
                       "ipa":  "/rest əˈʃʊəd/",
                       "pos":  "Thành ngữ",
@@ -579,7 +557,7 @@
                       "question":  "143-146"
                   },
                   {
-                      "stt":  53,
+                      "stt":  51,
                       "term":  "Otherwise",
                       "ipa":  "/ˈʌðəwaɪz/",
                       "pos":  "Trạng từ liên kết",
@@ -590,7 +568,7 @@
                       "question":  "143-146"
                   },
                   {
-                      "stt":  54,
+                      "stt":  52,
                       "term":  "Commence",
                       "ipa":  "/kəˈmens/",
                       "pos":  "Động từ",
@@ -601,7 +579,7 @@
                       "question":  "147-148"
                   },
                   {
-                      "stt":  55,
+                      "stt":  53,
                       "term":  "Cooperation",
                       "ipa":  "/kəʊˌɒpəˈreɪʃn/",
                       "pos":  "Danh từ",
@@ -612,7 +590,7 @@
                       "question":  "147-148"
                   },
                   {
-                      "stt":  56,
+                      "stt":  54,
                       "term":  "Repave",
                       "ipa":  "/ˌriːˈpeɪv/",
                       "pos":  "Động từ",
@@ -623,7 +601,7 @@
                       "question":  "147-148"
                   },
                   {
-                      "stt":  57,
+                      "stt":  55,
                       "term":  "Tenant",
                       "ipa":  "/ˈtenənt/",
                       "pos":  "Danh từ",
@@ -634,7 +612,7 @@
                       "question":  "147-148"
                   },
                   {
-                      "stt":  58,
+                      "stt":  56,
                       "term":  "Mosaic",
                       "ipa":  "/məʊˈzeɪɪk/",
                       "pos":  "Danh từ / Tính từ",
@@ -645,7 +623,7 @@
                       "question":  "149-150"
                   },
                   {
-                      "stt":  59,
+                      "stt":  57,
                       "term":  "On hand",
                       "ipa":  "/ɒn hænd/",
                       "pos":  "Cụm tính từ / Trạng từ",
@@ -656,7 +634,7 @@
                       "question":  "149-150"
                   },
                   {
-                      "stt":  60,
+                      "stt":  58,
                       "term":  "Go around",
                       "ipa":  "/ɡəʊ əˈraʊnd/",
                       "pos":  "Cụm động từ",
@@ -667,7 +645,7 @@
                       "question":  "149-150"
                   },
                   {
-                      "stt":  61,
+                      "stt":  59,
                       "term":  "Wash up",
                       "ipa":  "/wɒʃ ʌp/",
                       "pos":  "Cụm động từ",
@@ -678,7 +656,7 @@
                       "question":  "149-150"
                   },
                   {
-                      "stt":  62,
+                      "stt":  60,
                       "term":  "Sharp edge",
                       "ipa":  "/ʃɑːp edʒ/",
                       "pos":  "Collocation",
@@ -689,7 +667,7 @@
                       "question":  "149-150"
                   },
                   {
-                      "stt":  63,
+                      "stt":  61,
                       "term":  "Dream up",
                       "ipa":  "/driːm ʌp/",
                       "pos":  "Cụm động từ",
@@ -700,7 +678,7 @@
                       "question":  "151-152"
                   },
                   {
-                      "stt":  64,
+                      "stt":  62,
                       "term":  "Acknowledge",
                       "ipa":  "/əkˈnɒlɪdʒ/",
                       "pos":  "Động từ",
@@ -711,7 +689,7 @@
                       "question":  "151-152"
                   },
                   {
-                      "stt":  65,
+                      "stt":  63,
                       "term":  "Farewell",
                       "ipa":  "/ˌfeəˈwel/",
                       "pos":  "Tính từ / Danh từ",
@@ -722,7 +700,7 @@
                       "question":  "151-152"
                   },
                   {
-                      "stt":  66,
+                      "stt":  64,
                       "term":  "Luncheon",
                       "ipa":  "/ˈlʌntʃən/",
                       "pos":  "Danh từ",
@@ -733,7 +711,7 @@
                       "question":  "151-152"
                   },
                   {
-                      "stt":  67,
+                      "stt":  65,
                       "term":  "Refurbished",
                       "ipa":  "/ˌriːˈfɜːbɪʃt/",
                       "pos":  "Tính từ",
@@ -744,7 +722,7 @@
                       "question":  "153-154"
                   },
                   {
-                      "stt":  68,
+                      "stt":  66,
                       "term":  "Boost",
                       "ipa":  "/buːst/",
                       "pos":  "Danh từ / Động từ",
@@ -755,7 +733,7 @@
                       "question":  "153-154"
                   },
                   {
-                      "stt":  69,
+                      "stt":  67,
                       "term":  "Venue",
                       "ipa":  "/ˈvenjuː/",
                       "pos":  "Danh từ",
@@ -766,7 +744,7 @@
                       "question":  "153-154"
                   },
                   {
-                      "stt":  70,
+                      "stt":  68,
                       "term":  "Cite",
                       "ipa":  "/saɪt/",
                       "pos":  "Động từ",
@@ -777,7 +755,7 @@
                       "question":  "153-154"
                   },
                   {
-                      "stt":  71,
+                      "stt":  69,
                       "term":  "Thriving",
                       "ipa":  "/ˈθraɪvɪŋ/",
                       "pos":  "Tính từ",
@@ -788,7 +766,7 @@
                       "question":  "153-154"
                   },
                   {
-                      "stt":  72,
+                      "stt":  70,
                       "term":  "Premiere",
                       "ipa":  "/ˈpremieə(r)/",
                       "pos":  "Danh từ / Động từ",
@@ -799,7 +777,7 @@
                       "question":  "153-154"
                   },
                   {
-                      "stt":  73,
+                      "stt":  71,
                       "term":  "Telescope",
                       "ipa":  "/ˈtelɪskəʊp/",
                       "pos":  "Danh từ",
@@ -810,7 +788,7 @@
                       "question":  "155-157"
                   },
                   {
-                      "stt":  74,
+                      "stt":  72,
                       "term":  "Aperture",
                       "ipa":  "/ˈæpətʃə(r)/",
                       "pos":  "Danh từ",
@@ -821,7 +799,7 @@
                       "question":  "155-157"
                   },
                   {
-                      "stt":  75,
+                      "stt":  73,
                       "term":  "Retractable",
                       "ipa":  "/rɪˈtræktəbl/",
                       "pos":  "Tính từ",
@@ -832,7 +810,7 @@
                       "question":  "155-157"
                   },
                   {
-                      "stt":  76,
+                      "stt":  74,
                       "term":  "Padded",
                       "ipa":  "/ˈpædɪd/",
                       "pos":  "Tính từ",
@@ -843,7 +821,7 @@
                       "question":  "155-157"
                   },
                   {
-                      "stt":  77,
+                      "stt":  75,
                       "term":  "Era",
                       "ipa":  "/ˈɪərə/",
                       "pos":  "Danh từ",
@@ -854,7 +832,7 @@
                       "question":  "161-163"
                   },
                   {
-                      "stt":  78,
+                      "stt":  76,
                       "term":  "Consumer goods",
                       "ipa":  "/kənˈsjuːmə ɡʊdz/",
                       "pos":  "Cụm danh từ",
@@ -865,7 +843,7 @@
                       "question":  "161-163"
                   },
                   {
-                      "stt":  79,
+                      "stt":  77,
                       "term":  "Nutritional",
                       "ipa":  "/njuːˈtrɪʃənl/",
                       "pos":  "Tính từ",
@@ -876,7 +854,7 @@
                       "question":  "161-163"
                   },
                   {
-                      "stt":  80,
+                      "stt":  78,
                       "term":  "Flash-freeze",
                       "ipa":  "/ˌflæʃ ˈfriːz/",
                       "pos":  "Động từ",
@@ -887,7 +865,7 @@
                       "question":  "161-163"
                   },
                   {
-                      "stt":  81,
+                      "stt":  79,
                       "term":  "Retain",
                       "ipa":  "/rɪˈteɪn/",
                       "pos":  "Động từ",
@@ -898,7 +876,7 @@
                       "question":  "161-163"
                   },
                   {
-                      "stt":  82,
+                      "stt":  80,
                       "term":  "Texture",
                       "ipa":  "/ˈtekstʃə(r)/",
                       "pos":  "Danh từ",
@@ -909,7 +887,7 @@
                       "question":  "161-163"
                   },
                   {
-                      "stt":  83,
+                      "stt":  81,
                       "term":  "Ripeness",
                       "ipa":  "/ˈraɪpnəs/",
                       "pos":  "Danh từ",
@@ -920,18 +898,7 @@
                       "question":  "161-163"
                   },
                   {
-                      "stt":  84,
-                      "term":  "Frozen",
-                      "ipa":  "/ˈfrəʊzn/",
-                      "pos":  "Tính từ / Phân từ (V3)",
-                      "level":  "B1",
-                      "meaning_vi":  "Đông lạnh, bị đóng băng (V3 của freeze)",
-                      "notes":  "Động từ bất quy tắc: freeze - froze - frozen. V3 \u0027frozen\u0027 thường đứng trước danh từ làm tính từ bị động (\u0027frozen food / seafood / account\u0027).\nEx: The supermarket added a new section for organic frozen meals.\n→ Dịch: Siêu thị đã mở thêm một quầy mới dành cho các bữa ăn đông lạnh hữu cơ.\nSyn: chilled, iced | Ant: fresh, thawed",
-                      "part":  "Part 7",
-                      "question":  "161-163"
-                  },
-                  {
-                      "stt":  85,
+                      "stt":  82,
                       "term":  "Like-minded",
                       "ipa":  "/ˌlaɪk ˈmaɪndɪd/",
                       "pos":  "Tính từ",
@@ -942,7 +909,7 @@
                       "question":  "164-167"
                   },
                   {
-                      "stt":  86,
+                      "stt":  83,
                       "term":  "Put [sth] to great use",
                       "ipa":  "/pʊt tuː ɡreɪt juːs/",
                       "pos":  "Thành ngữ",
@@ -953,7 +920,7 @@
                       "question":  "164-167"
                   },
                   {
-                      "stt":  87,
+                      "stt":  84,
                       "term":  "Loft",
                       "ipa":  "/lɒft/",
                       "pos":  "Danh từ",
@@ -964,7 +931,7 @@
                       "question":  "164-167"
                   },
                   {
-                      "stt":  88,
+                      "stt":  85,
                       "term":  "Flourish",
                       "ipa":  "/ˈflʌrɪʃ/",
                       "pos":  "Động từ",
@@ -975,7 +942,7 @@
                       "question":  "164-167"
                   },
                   {
-                      "stt":  89,
+                      "stt":  86,
                       "term":  "Account holder",
                       "ipa":  "/əˈkaʊnt ˈhəʊldə(r)/",
                       "pos":  "Cụm danh từ",
@@ -986,7 +953,7 @@
                       "question":  "172-175"
                   },
                   {
-                      "stt":  90,
+                      "stt":  87,
                       "term":  "Get to [sth]",
                       "ipa":  "/ɡet tuː/",
                       "pos":  "Cụm động từ",
@@ -997,7 +964,7 @@
                       "question":  "172-175"
                   },
                   {
-                      "stt":  91,
+                      "stt":  88,
                       "term":  "Refer [sb] to [sb/sth]",
                       "ipa":  "/rɪˈfɜː(r) tuː/",
                       "pos":  "Cụm động từ",
@@ -1008,7 +975,7 @@
                       "question":  "172-175"
                   },
                   {
-                      "stt":  92,
+                      "stt":  89,
                       "term":  "Carry out",
                       "ipa":  "/ˈkæri aʊt/",
                       "pos":  "Cụm động từ",
@@ -1019,7 +986,7 @@
                       "question":  "176-180"
                   },
                   {
-                      "stt":  93,
+                      "stt":  90,
                       "term":  "Rely on",
                       "ipa":  "/rɪˈlaɪ ɒn/",
                       "pos":  "Cụm động từ",
@@ -1030,7 +997,7 @@
                       "question":  "176-180"
                   },
                   {
-                      "stt":  94,
+                      "stt":  91,
                       "term":  "Word of mouth",
                       "ipa":  "/ˌwɜːd əv ˈmaʊθ/",
                       "pos":  "Cụm danh từ",
@@ -1041,7 +1008,7 @@
                       "question":  "176-180"
                   },
                   {
-                      "stt":  95,
+                      "stt":  92,
                       "term":  "Prominently",
                       "ipa":  "/ˈprɒmɪnəntli/",
                       "pos":  "Trạng từ",
@@ -1052,7 +1019,7 @@
                       "question":  "176-180"
                   },
                   {
-                      "stt":  96,
+                      "stt":  93,
                       "term":  "Incorporate",
                       "ipa":  "/ɪnˈkɔːpəreɪt/",
                       "pos":  "Động từ",
@@ -1063,7 +1030,7 @@
                       "question":  "176-180"
                   },
                   {
-                      "stt":  97,
+                      "stt":  94,
                       "term":  "Vivid",
                       "ipa":  "/ˈvɪvɪd/",
                       "pos":  "Tính từ",
@@ -1074,7 +1041,7 @@
                       "question":  "176-180"
                   },
                   {
-                      "stt":  98,
+                      "stt":  95,
                       "term":  "Appealing",
                       "ipa":  "/əˈpiːlɪŋ/",
                       "pos":  "Tính từ",
@@ -1085,7 +1052,7 @@
                       "question":  "176-180"
                   },
                   {
-                      "stt":  99,
+                      "stt":  96,
                       "term":  "Biographical",
                       "ipa":  "/ˌbaɪəˈɡræfɪkl/",
                       "pos":  "Tính từ",
@@ -1096,7 +1063,7 @@
                       "question":  "176-180"
                   },
                   {
-                      "stt":  100,
+                      "stt":  97,
                       "term":  "Reiterate",
                       "ipa":  "/riˈɪtəreɪt/",
                       "pos":  "Động từ",
@@ -1107,7 +1074,7 @@
                       "question":  "176-180"
                   },
                   {
-                      "stt":  101,
+                      "stt":  98,
                       "term":  "Courtesy",
                       "ipa":  "/ˈkɜːtəsi/",
                       "pos":  "Danh từ",
@@ -1118,7 +1085,7 @@
                       "question":  "181-185"
                   },
                   {
-                      "stt":  102,
+                      "stt":  99,
                       "term":  "Geothermal",
                       "ipa":  "/ˌdʒiːəʊˈθɜːml/",
                       "pos":  "Tính từ",
@@ -1129,7 +1096,7 @@
                       "question":  "181-185"
                   },
                   {
-                      "stt":  103,
+                      "stt":  100,
                       "term":  "Operational",
                       "ipa":  "/ˌɒpəˈreɪʃənl/",
                       "pos":  "Tính từ",
@@ -1140,7 +1107,7 @@
                       "question":  "181-185"
                   },
                   {
-                      "stt":  104,
+                      "stt":  101,
                       "term":  "Institution",
                       "ipa":  "/ˌɪnstɪˈtjuːʃn/",
                       "pos":  "Danh từ",
@@ -1151,7 +1118,7 @@
                       "question":  "181-185"
                   },
                   {
-                      "stt":  105,
+                      "stt":  102,
                       "term":  "Reliance",
                       "ipa":  "/rɪˈlaɪəns/",
                       "pos":  "Danh từ",
@@ -1162,7 +1129,7 @@
                       "question":  "181-185"
                   },
                   {
-                      "stt":  106,
+                      "stt":  103,
                       "term":  "Fossil fuel",
                       "ipa":  "/ˈfɒsl fjuːəl/",
                       "pos":  "Cụm danh từ",
@@ -1173,7 +1140,7 @@
                       "question":  "181-185"
                   },
                   {
-                      "stt":  107,
+                      "stt":  104,
                       "term":  "Liaison",
                       "ipa":  "/liˈeɪzn/",
                       "pos":  "Danh từ",
@@ -1184,7 +1151,7 @@
                       "question":  "181-185"
                   },
                   {
-                      "stt":  108,
+                      "stt":  105,
                       "term":  "Much-anticipated",
                       "ipa":  "/ˌmʌtʃ ænˈtɪsɪpeɪtɪd/",
                       "pos":  "Tính từ",
@@ -1195,7 +1162,7 @@
                       "question":  "181-185"
                   },
                   {
-                      "stt":  109,
+                      "stt":  106,
                       "term":  "Successive",
                       "ipa":  "/səkˈsesɪv/",
                       "pos":  "Tính từ",
@@ -1206,7 +1173,7 @@
                       "question":  "181-185"
                   },
                   {
-                      "stt":  110,
+                      "stt":  107,
                       "term":  "Lawn",
                       "ipa":  "/lɔːn/",
                       "pos":  "Danh từ",
@@ -1217,7 +1184,7 @@
                       "question":  "181-185"
                   },
                   {
-                      "stt":  111,
+                      "stt":  108,
                       "term":  "Attic",
                       "ipa":  "/ˈætɪk/",
                       "pos":  "Danh từ",
@@ -1228,7 +1195,7 @@
                       "question":  "186-190"
                   },
                   {
-                      "stt":  112,
+                      "stt":  109,
                       "term":  "Insulation",
                       "ipa":  "/ˌɪnsjuˈleɪʃn/",
                       "pos":  "Danh từ",
@@ -1239,7 +1206,7 @@
                       "question":  "186-190"
                   },
                   {
-                      "stt":  113,
+                      "stt":  110,
                       "term":  "Gutter",
                       "ipa":  "/ˈɡʌtə(r)/",
                       "pos":  "Danh từ",
@@ -1250,7 +1217,7 @@
                       "question":  "186-190"
                   },
                   {
-                      "stt":  114,
+                      "stt":  111,
                       "term":  "Promptly",
                       "ipa":  "/ˈprɒmptli/",
                       "pos":  "Trạng từ",
@@ -1261,7 +1228,7 @@
                       "question":  "186-190"
                   },
                   {
-                      "stt":  115,
+                      "stt":  112,
                       "term":  "Shingle",
                       "ipa":  "/ˈʃɪŋɡl/",
                       "pos":  "Danh từ",
@@ -1272,7 +1239,7 @@
                       "question":  "186-190"
                   },
                   {
-                      "stt":  116,
+                      "stt":  113,
                       "term":  "Drip",
                       "ipa":  "/drɪp/",
                       "pos":  "Động từ / Danh từ",
@@ -1283,7 +1250,7 @@
                       "question":  "186-190"
                   },
                   {
-                      "stt":  117,
+                      "stt":  114,
                       "term":  "Thoroughness",
                       "ipa":  "/ˈθʌrənəs/",
                       "pos":  "Danh từ",
@@ -1294,7 +1261,7 @@
                       "question":  "186-190"
                   },
                   {
-                      "stt":  118,
+                      "stt":  115,
                       "term":  "Magnetic",
                       "ipa":  "/mæɡˈnetɪk/",
                       "pos":  "Tính từ",
@@ -1305,7 +1272,7 @@
                       "question":  "186-190"
                   },
                   {
-                      "stt":  119,
+                      "stt":  116,
                       "term":  "Spiral",
                       "ipa":  "/ˈspaɪrəl/",
                       "pos":  "Tính từ / Danh từ",
@@ -1316,7 +1283,7 @@
                       "question":  "191-195"
                   },
                   {
-                      "stt":  120,
+                      "stt":  117,
                       "term":  "Hardbound",
                       "ipa":  "/ˈhɑːdbaʊnd/",
                       "pos":  "Tính từ",
@@ -1327,7 +1294,7 @@
                       "question":  "191-195"
                   },
                   {
-                      "stt":  121,
+                      "stt":  118,
                       "term":  "Display rack",
                       "ipa":  "/dɪˈspleɪ ræk/",
                       "pos":  "Cụm danh từ",
@@ -1338,7 +1305,7 @@
                       "question":  "191-195"
                   },
                   {
-                      "stt":  122,
+                      "stt":  119,
                       "term":  "Show promise",
                       "ipa":  "/ʃəʊ ˈprɒmɪs/",
                       "pos":  "Collocation",
@@ -1349,7 +1316,7 @@
                       "question":  "196-200"
                   },
                   {
-                      "stt":  123,
+                      "stt":  120,
                       "term":  "Proactive",
                       "ipa":  "/ˌprəʊˈæktɪv/",
                       "pos":  "Tính từ",
@@ -1360,7 +1327,7 @@
                       "question":  "196-200"
                   },
                   {
-                      "stt":  124,
+                      "stt":  121,
                       "term":  "Point out",
                       "ipa":  "/pɔɪnt aʊt/",
                       "pos":  "Cụm động từ",
@@ -1371,7 +1338,7 @@
                       "question":  "196-200"
                   },
                   {
-                      "stt":  125,
+                      "stt":  122,
                       "term":  "Glitch",
                       "ipa":  "/ɡlɪtʃ/",
                       "pos":  "Danh từ",
@@ -1382,7 +1349,7 @@
                       "question":  "196-200"
                   },
                   {
-                      "stt":  126,
+                      "stt":  123,
                       "term":  "Knowledgeable",
                       "ipa":  "/ˈnɒlɪdʒəbl/",
                       "pos":  "Tính từ",
@@ -1393,7 +1360,7 @@
                       "question":  "196-200"
                   },
                   {
-                      "stt":  127,
+                      "stt":  124,
                       "term":  "Dealership",
                       "ipa":  "/ˈdiːləʃɪp/",
                       "pos":  "Danh từ",
@@ -1404,7 +1371,7 @@
                       "question":  "196-200"
                   },
                   {
-                      "stt":  128,
+                      "stt":  125,
                       "term":  "Instrumental",
                       "ipa":  "/ˌɪnstrəˈmentl/",
                       "pos":  "Tính từ",
@@ -1415,18 +1382,7 @@
                       "question":  "196-200"
                   },
                   {
-                      "stt":  129,
-                      "term":  "Tray",
-                      "ipa":  "/treɪ/",
-                      "pos":  "Danh từ",
-                      "level":  "B1",
-                      "meaning_vi":  "Khay đựng (thức ăn, giấy tờ)",
-                      "notes":  "Từ tủ Part 1 TOEIC khi mô tả người phục vụ hoặc bàn ăn (\u0027a tray of food\u0027).\nEx: The server is carrying a tray of drinks to the patio.\n→ Dịch: Người phục vụ đang bưng một khay đồ uống ra sân hiên.\nSyn: platter",
-                      "part":  "Part 1",
-                      "question":  "1"
-                  },
-                  {
-                      "stt":  130,
+                      "stt":  126,
                       "term":  "Filing cabinet",
                       "ipa":  "/ˈfaɪlɪŋ ˈkæbɪnət/",
                       "pos":  "Cụm danh từ",
@@ -1437,7 +1393,7 @@
                       "question":  "2"
                   },
                   {
-                      "stt":  131,
+                      "stt":  127,
                       "term":  "Crate",
                       "ipa":  "/kreɪt/",
                       "pos":  "Danh từ",
@@ -1448,7 +1404,7 @@
                       "question":  "4"
                   },
                   {
-                      "stt":  132,
+                      "stt":  128,
                       "term":  "Lay out",
                       "ipa":  "/leɪ aʊt/",
                       "pos":  "Cụm động từ",
@@ -1459,7 +1415,7 @@
                       "question":  "5"
                   },
                   {
-                      "stt":  133,
+                      "stt":  129,
                       "term":  "Windowsill",
                       "ipa":  "/ˈwɪndəʊsɪl/",
                       "pos":  "Danh từ",
@@ -1470,7 +1426,7 @@
                       "question":  "5"
                   },
                   {
-                      "stt":  134,
+                      "stt":  130,
                       "term":  "Step stool",
                       "ipa":  "/step stuːl/",
                       "pos":  "Cụm danh từ",
@@ -1481,7 +1437,7 @@
                       "question":  "5"
                   },
                   {
-                      "stt":  135,
+                      "stt":  131,
                       "term":  "Pool",
                       "ipa":  "/puːl/",
                       "pos":  "Động từ",
@@ -1492,7 +1448,7 @@
                       "question":  "6"
                   },
                   {
-                      "stt":  136,
+                      "stt":  132,
                       "term":  "Competent",
                       "ipa":  "/ˈkɒmpɪtənt/",
                       "pos":  "Tính từ",
@@ -1503,7 +1459,7 @@
                       "question":  "11"
                   },
                   {
-                      "stt":  137,
+                      "stt":  133,
                       "term":  "Company retreat",
                       "ipa":  "/ˈkʌmpəni rɪˈtriːt/",
                       "pos":  "Cụm danh từ",
@@ -1514,7 +1470,7 @@
                       "question":  "12"
                   },
                   {
-                      "stt":  138,
+                      "stt":  134,
                       "term":  "Hardware store",
                       "ipa":  "/ˈhɑːdweə stɔː(r)/",
                       "pos":  "Cụm danh từ",
@@ -1525,7 +1481,7 @@
                       "question":  "15"
                   },
                   {
-                      "stt":  139,
+                      "stt":  135,
                       "term":  "Thoughtful",
                       "ipa":  "/ˈθɔːtfl/",
                       "pos":  "Tính từ",
@@ -1536,7 +1492,7 @@
                       "question":  "17"
                   },
                   {
-                      "stt":  140,
+                      "stt":  136,
                       "term":  "Expense report",
                       "ipa":  "/ɪkˈspens rɪˈpɔːt/",
                       "pos":  "Cụm danh từ",
@@ -1547,7 +1503,7 @@
                       "question":  "21"
                   },
                   {
-                      "stt":  141,
+                      "stt":  137,
                       "term":  "Wireless",
                       "ipa":  "/ˈwaɪələs/",
                       "pos":  "Tính từ",
@@ -1558,7 +1514,7 @@
                       "question":  "23"
                   },
                   {
-                      "stt":  142,
+                      "stt":  138,
                       "term":  "In charge of [sth]",
                       "ipa":  "/ɪn tʃɑːdʒ əv/",
                       "pos":  "Cụm giới từ",
@@ -1569,7 +1525,7 @@
                       "question":  "26"
                   },
                   {
-                      "stt":  143,
+                      "stt":  139,
                       "term":  "Blinds",
                       "ipa":  "/blaɪndz/",
                       "pos":  "Danh từ số nhiều",
@@ -1580,7 +1536,7 @@
                       "question":  "27"
                   },
                   {
-                      "stt":  144,
+                      "stt":  140,
                       "term":  "Daily special",
                       "ipa":  "/ˈdeɪli ˈspeʃl/",
                       "pos":  "Cụm danh từ",
@@ -1591,7 +1547,7 @@
                       "question":  "28"
                   },
                   {
-                      "stt":  145,
+                      "stt":  141,
                       "term":  "Look over",
                       "ipa":  "/lʊk ˈəʊvə(r)/",
                       "pos":  "Cụm động từ",
@@ -1602,7 +1558,7 @@
                       "question":  "30"
                   },
                   {
-                      "stt":  146,
+                      "stt":  142,
                       "term":  "Focus group",
                       "ipa":  "/ˈfəʊkəs ɡruːp/",
                       "pos":  "Cụm danh từ",
@@ -1613,7 +1569,7 @@
                       "question":  "32-34"
                   },
                   {
-                      "stt":  147,
+                      "stt":  143,
                       "term":  "Shredded",
                       "ipa":  "/ˈʃredɪd/",
                       "pos":  "Tính từ",
@@ -1624,7 +1580,7 @@
                       "question":  "32-34"
                   },
                   {
-                      "stt":  148,
+                      "stt":  144,
                       "term":  "Melt",
                       "ipa":  "/melt/",
                       "pos":  "Động từ",
@@ -1635,7 +1591,7 @@
                       "question":  "32-34"
                   },
                   {
-                      "stt":  149,
+                      "stt":  145,
                       "term":  "Get in touch with [sb]",
                       "ipa":  "/ɡet ɪn tʌtʃ wɪð/",
                       "pos":  "Thành ngữ",
@@ -1646,7 +1602,7 @@
                       "question":  "32-34"
                   },
                   {
-                      "stt":  150,
+                      "stt":  146,
                       "term":  "Advance payment",
                       "ipa":  "/ədˈvɑːns ˈpeɪmənt/",
                       "pos":  "Collocation",
@@ -1657,7 +1613,7 @@
                       "question":  "35-37"
                   },
                   {
-                      "stt":  151,
+                      "stt":  147,
                       "term":  "Bring in",
                       "ipa":  "/brɪŋ ɪn/",
                       "pos":  "Cụm động từ",
@@ -1668,7 +1624,7 @@
                       "question":  "38-40"
                   },
                   {
-                      "stt":  152,
+                      "stt":  148,
                       "term":  "Could use [sth]",
                       "ipa":  "/kʊd juːz/",
                       "pos":  "Thành ngữ",
@@ -1679,7 +1635,7 @@
                       "question":  "38-40"
                   },
                   {
-                      "stt":  153,
+                      "stt":  149,
                       "term":  "Catering",
                       "ipa":  "/ˈkeɪtərɪŋ/",
                       "pos":  "Danh từ",
@@ -1690,7 +1646,7 @@
                       "question":  "38-40"
                   },
                   {
-                      "stt":  154,
+                      "stt":  150,
                       "term":  "Give away",
                       "ipa":  "/ɡɪv əˈweɪ/",
                       "pos":  "Cụm động từ",
@@ -1701,7 +1657,7 @@
                       "question":  "41-43"
                   },
                   {
-                      "stt":  155,
+                      "stt":  151,
                       "term":  "Biodegradable",
                       "ipa":  "/ˌbaɪəʊdɪˈɡreɪdəbl/",
                       "pos":  "Tính từ",
@@ -1712,7 +1668,7 @@
                       "question":  "41-43"
                   },
                   {
-                      "stt":  156,
+                      "stt":  152,
                       "term":  "Hand out",
                       "ipa":  "/hænd aʊt/",
                       "pos":  "Cụm động từ",
@@ -1723,7 +1679,7 @@
                       "question":  "41-43"
                   },
                   {
-                      "stt":  157,
+                      "stt":  153,
                       "term":  "Organic",
                       "ipa":  "/ɔːˈɡænɪk/",
                       "pos":  "Tính từ",
@@ -1734,7 +1690,7 @@
                       "question":  "41-43"
                   },
                   {
-                      "stt":  158,
+                      "stt":  154,
                       "term":  "Booth",
                       "ipa":  "/buːð/",
                       "pos":  "Danh từ",
@@ -1745,7 +1701,7 @@
                       "question":  "41-43"
                   },
                   {
-                      "stt":  159,
+                      "stt":  155,
                       "term":  "Get rid of [sth]",
                       "ipa":  "/ɡet rɪd əv/",
                       "pos":  "Thành ngữ",
@@ -1756,7 +1712,7 @@
                       "question":  "44-46"
                   },
                   {
-                      "stt":  160,
+                      "stt":  156,
                       "term":  "Put [sth] on the market",
                       "ipa":  "/pʊt ɒn ðə ˈmɑːkɪt/",
                       "pos":  "Thành ngữ",
@@ -1767,7 +1723,7 @@
                       "question":  "44-46"
                   },
                   {
-                      "stt":  161,
+                      "stt":  157,
                       "term":  "Dispose of [sth]",
                       "ipa":  "/dɪˈspəʊz əv/",
                       "pos":  "Cụm động từ",
@@ -1778,7 +1734,7 @@
                       "question":  "44-46"
                   },
                   {
-                      "stt":  162,
+                      "stt":  158,
                       "term":  "Stop in",
                       "ipa":  "/stɒp ɪn/",
                       "pos":  "Cụm động từ",
@@ -1789,7 +1745,7 @@
                       "question":  "47-49"
                   },
                   {
-                      "stt":  163,
+                      "stt":  159,
                       "term":  "Baked goods",
                       "ipa":  "/beɪkt ɡʊdz/",
                       "pos":  "Cụm danh từ",
@@ -1800,7 +1756,7 @@
                       "question":  "47-49"
                   },
                   {
-                      "stt":  164,
+                      "stt":  160,
                       "term":  "Go out of business",
                       "ipa":  "/ɡəʊ aʊt əv ˈbɪznəs/",
                       "pos":  "Thành ngữ",
@@ -1811,7 +1767,7 @@
                       "question":  "47-49"
                   },
                   {
-                      "stt":  165,
+                      "stt":  161,
                       "term":  "Up for lease",
                       "ipa":  "/ʌp fɔː(r) liːs/",
                       "pos":  "Cụm tính từ",
@@ -1822,7 +1778,7 @@
                       "question":  "47-49"
                   },
                   {
-                      "stt":  166,
+                      "stt":  162,
                       "term":  "Walk-in customer",
                       "ipa":  "/ˈwɔːk ɪn ˈkʌstəmə(r)/",
                       "pos":  "Cụm danh từ",
@@ -1833,7 +1789,7 @@
                       "question":  "47-49"
                   },
                   {
-                      "stt":  167,
+                      "stt":  163,
                       "term":  "Culinary",
                       "ipa":  "/ˈkʌlɪnəri/",
                       "pos":  "Tính từ",
@@ -1844,7 +1800,7 @@
                       "question":  "47-49"
                   },
                   {
-                      "stt":  168,
+                      "stt":  164,
                       "term":  "Be aware of [sth]",
                       "ipa":  "/biː əˈweə(r) əv/",
                       "pos":  "Cụm tính từ",
@@ -1855,7 +1811,7 @@
                       "question":  "50-52"
                   },
                   {
-                      "stt":  169,
+                      "stt":  165,
                       "term":  "Come up",
                       "ipa":  "/kʌm ʌp/",
                       "pos":  "Cụm động từ",
@@ -1866,7 +1822,7 @@
                       "question":  "50-52"
                   },
                   {
-                      "stt":  170,
+                      "stt":  166,
                       "term":  "Consult",
                       "ipa":  "/kənˈsʌlt/",
                       "pos":  "Động từ",
@@ -1877,7 +1833,7 @@
                       "question":  "50-52"
                   },
                   {
-                      "stt":  171,
+                      "stt":  167,
                       "term":  "Thermostat",
                       "ipa":  "/ˈθɜːməstæt/",
                       "pos":  "Danh từ",
@@ -1888,7 +1844,7 @@
                       "question":  "53-55"
                   },
                   {
-                      "stt":  172,
+                      "stt":  168,
                       "term":  "Shut off",
                       "ipa":  "/ʃʌt ɒf/",
                       "pos":  "Cụm động từ",
@@ -1899,7 +1855,7 @@
                       "question":  "53-55"
                   },
                   {
-                      "stt":  173,
+                      "stt":  169,
                       "term":  "Randomly",
                       "ipa":  "/ˈrændəmli/",
                       "pos":  "Trạng từ",
@@ -1910,18 +1866,7 @@
                       "question":  "53-55"
                   },
                   {
-                      "stt":  174,
-                      "term":  "Be supposed to [do sth]",
-                      "ipa":  "/biː səˈpəʊzd tuː/",
-                      "pos":  "Cụm động từ",
-                      "level":  "B1",
-                      "meaning_vi":  "Dự kiến sẽ; được cho là / phải làm gì",
-                      "notes":  "Trong dự báo thời tiết/lịch trình mang nghĩa \u0027dự kiến sẽ\u0027 (\u0027supposed to be below freezing\u0027); trong quy định mang nghĩa \u0027phải\u0027.\nEx: The delivery is supposed to arrive before five o\u0027clock today.\n→ Dịch: Đơn hàng dự kiến sẽ đến trước năm giờ chiều nay.\nSyn: be expected to, be scheduled to",
-                      "part":  "Part 3",
-                      "question":  "53-55"
-                  },
-                  {
-                      "stt":  175,
+                      "stt":  170,
                       "term":  "Below freezing",
                       "ipa":  "/bɪˈləʊ ˈfriːzɪŋ/",
                       "pos":  "Cụm tính từ",
@@ -1932,7 +1877,7 @@
                       "question":  "53-55"
                   },
                   {
-                      "stt":  176,
+                      "stt":  171,
                       "term":  "Malfunction",
                       "ipa":  "/ˌmælˈfʌŋkʃn/",
                       "pos":  "Động từ / Danh từ",
@@ -1943,7 +1888,7 @@
                       "question":  "53-55"
                   },
                   {
-                      "stt":  177,
+                      "stt":  172,
                       "term":  "Loan",
                       "ipa":  "/ləʊn/",
                       "pos":  "Danh từ / Động từ",
@@ -1954,7 +1899,7 @@
                       "question":  "56-58"
                   },
                   {
-                      "stt":  178,
+                      "stt":  173,
                       "term":  "Rent out",
                       "ipa":  "/rent aʊt/",
                       "pos":  "Cụm động từ",
@@ -1965,7 +1910,7 @@
                       "question":  "56-58"
                   },
                   {
-                      "stt":  179,
+                      "stt":  174,
                       "term":  "Carry inventory",
                       "ipa":  "/ˈkæri ˈɪnvəntri/",
                       "pos":  "Collocation",
@@ -1976,7 +1921,7 @@
                       "question":  "56-58"
                   },
                   {
-                      "stt":  180,
+                      "stt":  175,
                       "term":  "Apparel",
                       "ipa":  "/əˈpærəl/",
                       "pos":  "Danh từ",
@@ -1987,7 +1932,7 @@
                       "question":  "56-58"
                   },
                   {
-                      "stt":  181,
+                      "stt":  176,
                       "term":  "Peer",
                       "ipa":  "/pɪə(r)/",
                       "pos":  "Danh từ",
@@ -1998,7 +1943,7 @@
                       "question":  "59-61"
                   },
                   {
-                      "stt":  182,
+                      "stt":  177,
                       "term":  "Shadow",
                       "ipa":  "/ˈʃædəʊ/",
                       "pos":  "Động từ",
@@ -2009,7 +1954,7 @@
                       "question":  "59-61"
                   },
                   {
-                      "stt":  183,
+                      "stt":  178,
                       "term":  "Burden",
                       "ipa":  "/ˈbɜːdn/",
                       "pos":  "Danh từ",
@@ -2020,18 +1965,7 @@
                       "question":  "59-61"
                   },
                   {
-                      "stt":  184,
-                      "term":  "Slow down",
-                      "ipa":  "/sləʊ daʊn/",
-                      "pos":  "Cụm động từ",
-                      "level":  "B1",
-                      "meaning_vi":  "Làm chậm lại, giảm tốc độ",
-                      "notes":  "Paraphrase quen thuộc cho \u0027reduce productivity/output\u0027 trong môi trường sản xuất.\nEx: Manual inspections would slow down the entire assembly line.\n→ Dịch: Kiểm tra thủ công sẽ làm chậm toàn bộ dây chuyền lắp ráp.\nSyn: delay, decelerate | Ant: speed up, accelerate",
-                      "part":  "Part 3",
-                      "question":  "59-61"
-                  },
-                  {
-                      "stt":  185,
+                      "stt":  179,
                       "term":  "Videotape",
                       "ipa":  "/ˈvɪdiəʊteɪp/",
                       "pos":  "Động từ",
@@ -2042,7 +1976,7 @@
                       "question":  "59-61"
                   },
                   {
-                      "stt":  186,
+                      "stt":  180,
                       "term":  "Capture",
                       "ipa":  "/ˈkæptʃə(r)/",
                       "pos":  "Động từ",
@@ -2053,7 +1987,7 @@
                       "question":  "59-61"
                   },
                   {
-                      "stt":  187,
+                      "stt":  181,
                       "term":  "Botanical garden",
                       "ipa":  "/bəˈtænɪkl ˈɡɑːdn/",
                       "pos":  "Cụm danh từ",
@@ -2064,7 +1998,7 @@
                       "question":  "65-67"
                   },
                   {
-                      "stt":  188,
+                      "stt":  182,
                       "term":  "Admission",
                       "ipa":  "/ədˈmɪʃn/",
                       "pos":  "Danh từ",
@@ -2075,7 +2009,7 @@
                       "question":  "65-67"
                   },
                   {
-                      "stt":  189,
+                      "stt":  183,
                       "term":  "Go-ahead",
                       "ipa":  "/ˈɡəʊ əhed/",
                       "pos":  "Danh từ",
@@ -2086,7 +2020,7 @@
                       "question":  "68-70"
                   },
                   {
-                      "stt":  190,
+                      "stt":  184,
                       "term":  "Rack",
                       "ipa":  "/ræk/",
                       "pos":  "Danh từ",
@@ -2097,18 +2031,7 @@
                       "question":  "68-70"
                   },
                   {
-                      "stt":  191,
-                      "term":  "At last",
-                      "ipa":  "/ət lɑːst/",
-                      "pos":  "Cụm trạng từ",
-                      "level":  "B1",
-                      "meaning_vi":  "Cuối cùng thì (sau thời gian chờ đợi)",
-                      "notes":  "Thể hiện cảm xúc nhẹ nhõm hoặc vui mừng vì điều gì đó mong chờ lâu nay đã xảy ra.\nEx: At last, the renovation of our downtown branch is complete.\n→ Dịch: Cuối cùng thì việc cải tạo chi nhánh trung tâm của chúng ta cũng đã hoàn tất.\nSyn: finally, eventually",
-                      "part":  "Part 3",
-                      "question":  "68-70"
-                  },
-                  {
-                      "stt":  192,
+                      "stt":  185,
                       "term":  "Specialize in",
                       "ipa":  "/ˈspeʃəlaɪz ɪn/",
                       "pos":  "Cụm động từ",
@@ -2119,7 +2042,7 @@
                       "question":  "71-73"
                   },
                   {
-                      "stt":  193,
+                      "stt":  186,
                       "term":  "Automobile",
                       "ipa":  "/ˈɔːtəməbiːl/",
                       "pos":  "Danh từ",
@@ -2130,7 +2053,7 @@
                       "question":  "71-73"
                   },
                   {
-                      "stt":  194,
+                      "stt":  187,
                       "term":  "Worry-free",
                       "ipa":  "/ˈwɜːri friː/",
                       "pos":  "Tính từ",
@@ -2141,7 +2064,7 @@
                       "question":  "71-73"
                   },
                   {
-                      "stt":  195,
+                      "stt":  188,
                       "term":  "Appliance",
                       "ipa":  "/əˈplaɪəns/",
                       "pos":  "Danh từ",
@@ -2152,7 +2075,7 @@
                       "question":  "71-73"
                   },
                   {
-                      "stt":  196,
+                      "stt":  189,
                       "term":  "Facilitate",
                       "ipa":  "/fəˈsɪlɪteɪt/",
                       "pos":  "Động từ",
@@ -2163,7 +2086,7 @@
                       "question":  "74-76"
                   },
                   {
-                      "stt":  197,
+                      "stt":  190,
                       "term":  "Binder",
                       "ipa":  "/ˈbaɪndə(r)/",
                       "pos":  "Danh từ",
@@ -2174,7 +2097,7 @@
                       "question":  "74-76"
                   },
                   {
-                      "stt":  198,
+                      "stt":  191,
                       "term":  "Agenda",
                       "ipa":  "/əˈdʒendə/",
                       "pos":  "Danh từ",
@@ -2185,7 +2108,7 @@
                       "question":  "80-82"
                   },
                   {
-                      "stt":  199,
+                      "stt":  192,
                       "term":  "Overseas",
                       "ipa":  "/ˌəʊvəˈsiːz/",
                       "pos":  "Trạng từ / Tính từ",
@@ -2196,7 +2119,7 @@
                       "question":  "80-82"
                   },
                   {
-                      "stt":  200,
+                      "stt":  193,
                       "term":  "Consultant",
                       "ipa":  "/kənˈsʌltənt/",
                       "pos":  "Danh từ",
@@ -2207,7 +2130,7 @@
                       "question":  "80-82"
                   },
                   {
-                      "stt":  201,
+                      "stt":  194,
                       "term":  "Put together",
                       "ipa":  "/pʊt təˈɡeðə(r)/",
                       "pos":  "Cụm động từ",
@@ -2218,7 +2141,7 @@
                       "question":  "80-82"
                   },
                   {
-                      "stt":  202,
+                      "stt":  195,
                       "term":  "Pros and cons",
                       "ipa":  "/ˌprəʊz ən ˈkɒnz/",
                       "pos":  "Thành ngữ",
@@ -2229,7 +2152,7 @@
                       "question":  "80-82"
                   },
                   {
-                      "stt":  203,
+                      "stt":  196,
                       "term":  "Track",
                       "ipa":  "/træk/",
                       "pos":  "Danh từ",
@@ -2240,7 +2163,7 @@
                       "question":  "83-85"
                   },
                   {
-                      "stt":  204,
+                      "stt":  197,
                       "term":  "Commuter",
                       "ipa":  "/kəˈmjuːtə(r)/",
                       "pos":  "Danh từ",
@@ -2251,7 +2174,7 @@
                       "question":  "83-85"
                   },
                   {
-                      "stt":  205,
+                      "stt":  198,
                       "term":  "Kiosk",
                       "ipa":  "/ˈkiːɒsk/",
                       "pos":  "Danh từ",
@@ -2262,7 +2185,7 @@
                       "question":  "83-85"
                   },
                   {
-                      "stt":  206,
+                      "stt":  199,
                       "term":  "Bold",
                       "ipa":  "/bəʊld/",
                       "pos":  "Tính từ",
@@ -2273,7 +2196,7 @@
                       "question":  "86-88"
                   },
                   {
-                      "stt":  207,
+                      "stt":  200,
                       "term":  "Trendy",
                       "ipa":  "/ˈtrendi/",
                       "pos":  "Tính từ",
@@ -2284,7 +2207,7 @@
                       "question":  "86-88"
                   },
                   {
-                      "stt":  208,
+                      "stt":  201,
                       "term":  "Depart from",
                       "ipa":  "/dɪˈpɑːt frəm/",
                       "pos":  "Cụm động từ",
@@ -2295,7 +2218,7 @@
                       "question":  "86-88"
                   },
                   {
-                      "stt":  209,
+                      "stt":  202,
                       "term":  "Fuel-efficient",
                       "ipa":  "/ˈfjuːəl ɪˈfɪʃnt/",
                       "pos":  "Tính từ",
@@ -2306,7 +2229,7 @@
                       "question":  "89-91"
                   },
                   {
-                      "stt":  210,
+                      "stt":  203,
                       "term":  "Feasible",
                       "ipa":  "/ˈfiːzəbl/",
                       "pos":  "Tính từ",
@@ -2317,7 +2240,7 @@
                       "question":  "89-91"
                   },
                   {
-                      "stt":  211,
+                      "stt":  204,
                       "term":  "Economical",
                       "ipa":  "/ˌekəˈnɒmɪkl/",
                       "pos":  "Tính từ",
@@ -2328,7 +2251,7 @@
                       "question":  "89-91"
                   },
                   {
-                      "stt":  212,
+                      "stt":  205,
                       "term":  "Findings",
                       "ipa":  "/ˈfaɪndɪŋz/",
                       "pos":  "Danh từ số nhiều",
@@ -2339,7 +2262,7 @@
                       "question":  "89-91"
                   },
                   {
-                      "stt":  213,
+                      "stt":  206,
                       "term":  "Outdated",
                       "ipa":  "/ˌaʊtˈdeɪtɪd/",
                       "pos":  "Tính từ",
@@ -2350,7 +2273,7 @@
                       "question":  "89-91"
                   },
                   {
-                      "stt":  214,
+                      "stt":  207,
                       "term":  "Modernize",
                       "ipa":  "/ˈmɒdənaɪz/",
                       "pos":  "Động từ",
@@ -2361,7 +2284,7 @@
                       "question":  "92-94"
                   },
                   {
-                      "stt":  215,
+                      "stt":  208,
                       "term":  "By far",
                       "ipa":  "/baɪ fɑː(r)/",
                       "pos":  "Cụm trạng từ",
@@ -2372,7 +2295,7 @@
                       "question":  "92-94"
                   },
                   {
-                      "stt":  216,
+                      "stt":  209,
                       "term":  "Justify",
                       "ipa":  "/ˈdʒʌstɪfaɪ/",
                       "pos":  "Động từ",
@@ -2383,7 +2306,7 @@
                       "question":  "92-94"
                   },
                   {
-                      "stt":  217,
+                      "stt":  210,
                       "term":  "Cosmetics",
                       "ipa":  "/kɒzˈmetɪks/",
                       "pos":  "Danh từ số nhiều",
@@ -2394,7 +2317,7 @@
                       "question":  "92-94"
                   },
                   {
-                      "stt":  218,
+                      "stt":  211,
                       "term":  "Prospective",
                       "ipa":  "/prəˈspektɪv/",
                       "pos":  "Tính từ",
@@ -2405,7 +2328,7 @@
                       "question":  "98-100"
                   },
                   {
-                      "stt":  219,
+                      "stt":  212,
                       "term":  "Mine",
                       "ipa":  "/maɪn/",
                       "pos":  "Danh từ / Động từ",
@@ -2416,7 +2339,7 @@
                       "question":  "98-100"
                   },
                   {
-                      "stt":  220,
+                      "stt":  213,
                       "term":  "Exploratory",
                       "ipa":  "/ɪkˈsplɒrətri/",
                       "pos":  "Tính từ",
@@ -2427,7 +2350,7 @@
                       "question":  "98-100"
                   },
                   {
-                      "stt":  221,
+                      "stt":  214,
                       "term":  "Ore",
                       "ipa":  "/ɔː(r)/",
                       "pos":  "Danh từ",
@@ -2438,7 +2361,7 @@
                       "question":  "98-100"
                   },
                   {
-                      "stt":  222,
+                      "stt":  215,
                       "term":  "Deposit",
                       "ipa":  "/dɪˈpɒzɪt/",
                       "pos":  "Danh từ / Động từ",
