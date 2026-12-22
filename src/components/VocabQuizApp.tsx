@@ -71,6 +71,9 @@ function stripExampleLine(notes?: string): string {
 
 function normalizeDictationTokens(text: string): string[] {
   return text
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[đĐ]/g, "d")
     .toLowerCase()
     .replace(/[’‘]/g, "'")
     .replace(/[^a-z0-9'\s-]/g, " ")
