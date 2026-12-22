@@ -60,6 +60,33 @@ function extractExampleSentence(notes?: string): string {
   return match ? match[1].trim() : "";
 }
 
+function sanitizeMeaningForQuiz(meaning: string, term: string): string {
+  const termWords = term
+    .toLowerCase()
+    .replace(/\[.*?\]|\(.*?\)/g, "")
+    .split(/\s+/)
+    .filter((w) => w.length >= 3);
+  let out = meaning.replace(/\(\s*`[^)]*`\s*\)/g, "").replace(/`[^`]+`/g, "");
+  out = out.replace(/\(([^)]+)\)/g, (full, inner: string) => {
+    const tokens = inner.toLowerCase().split(/[^a-z]+/).filter(Boolean);
+    if (termWords.some((tw) => tokens.includes(tw))) return "";
+    if (/[=]/.test(inner)) return "";
+    const firstWord = inner.trim().split(/\s+/)[0] || "";
+    if (
+      /\b(v-ing|to v|sb|sth|with|from)\b/i.test(inner) &&
+      !/[àáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđ]/i.test(firstWord)
+    ) {
+      return "";
+    }
+    return full;
+  });
+  return out
+    .replace(/\s+,/g, ",")
+    .replace(/\s{2,}/g, " ")
+    .replace(/,\s*$/g, "")
+    .trim();
+}
+
 function stripExampleLine(notes?: string): string {
   if (!notes) return "";
   return notes
@@ -1103,7 +1130,9 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
               <div className="mb-5">
                 <div className="flex flex-wrap items-center gap-3">
                   <h2 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
-                    {mode === "en2vi" ? currentItem.term : currentItem.meaning_vi}
+                    {mode === "en2vi"
+                      ? currentItem.term
+                      : sanitizeMeaningForQuiz(currentItem.meaning_vi, currentItem.term)}
                   </h2>
                   {mode === "en2vi" && (
                     <button
@@ -1138,7 +1167,7 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                   }
                   const label =
                     mode === "en2vi"
-                      ? opt.meaning_vi
+                      ? sanitizeMeaningForQuiz(opt.meaning_vi, opt.term)
                       : `${opt.term}${opt.ipa ? `  (${opt.ipa})` : ""}`;
 
                   return (
