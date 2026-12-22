@@ -515,8 +515,12 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
       if (selectedIdx === null && ["1", "2", "3", "4"].includes(e.key)) {
         handleSelectOption(Number(e.key) - 1);
       } else if (selectedIdx !== null && (e.key === "Enter" || e.code === "Space")) {
-        e.preventDefault();
-        goNext();
+        const hasPendingDictation =
+          dictationEnabled && !dictationChecked && Boolean(extractExampleSentence(currentItem.notes));
+        if (!hasPendingDictation) {
+          e.preventDefault();
+          goNext();
+        }
       } else if (e.code === "KeyR" || e.key.toLowerCase() === "r") {
         e.preventDefault();
         speakWord(currentItem.term);
@@ -545,7 +549,7 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
       window.removeEventListener("keydown", onKeyDown);
       window.removeEventListener("keyup", onKeyUp);
     };
-  }, [tab, view, currentItem, mode, selectedIdx, dictationEnabled, handleSelectOption, goNext]);
+  }, [tab, view, currentItem, mode, selectedIdx, dictationEnabled, dictationChecked, handleSelectOption, goNext]);
 
   const browseItems = useMemo(() => {
     const q = searchText.trim().toLowerCase();
@@ -1213,6 +1217,7 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                                     onKeyDown={(e) => {
                                       if (e.key === "Enter" && !e.shiftKey) {
                                         e.preventDefault();
+                                        e.stopPropagation();
                                         if (dictationInput.trim()) {
                                           setDictationChecked(true);
                                           if (autoSpeak) {
