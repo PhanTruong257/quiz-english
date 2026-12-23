@@ -647,7 +647,7 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
       <header className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
-            ETS 2026 — Test 01 Vocab Quiz
+            TOEIC Vocab Quiz — {(meta.sheet || "ETS 2026").replace("ETS-2026 - ", "ETS 2026 ")}
           </h1>
           <p className="text-xs text-slate-500 sm:text-sm">
             {meta.sheet} • {allItems.length} từ cần ôn (FALSE) / {meta.totalInSheet} từ • Cập nhật{" "}

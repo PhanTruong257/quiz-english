@@ -41,7 +41,7 @@ export default function TestSelectorShell({ tests, grammar, knownWords }: Props)
           </div>
           <div>
             <div className="text-sm font-bold text-slate-900">
-              {languageMode === "en" ? "ETS 2026 Vocab" : "Học Tiếng Hàn"}
+              {languageMode === "en" ? "TOEIC ETS 2026" : "Học Tiếng Hàn"}
             </div>
             <div className="text-xs text-slate-500">
               {languageMode === "en" ? "Chọn đề để ôn tập" : "Chế độ riêng biệt"}
