@@ -1,3 +1,4 @@
+import rawCore from "@/data/ets2026-core.json";
 import rawTest1 from "@/data/ets2026-test1.json";
 import rawTest2 from "@/data/ets2026-test2.json";
 import rawTest3 from "@/data/ets2026-test3.json";
@@ -11,6 +12,13 @@ import type { VocabDataset } from "@/types/vocab";
 
 export default function HomePage() {
   const tests: TestDatasetEntry[] = [
+    {
+      id: "ets2026-core",
+      label: "ETS 2026 - Từ Tủ 10 Đề",
+      subtitle: `${rawCore.items.length} từ lặp lại nhiều nhất`,
+      storageKey: "toeic_ets2026_core_progress_v1",
+      dataset: rawCore as VocabDataset,
+    },
     {
       id: "ets2026-test1",
       label: "ETS 2026 - Test 01",
