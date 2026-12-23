@@ -134,6 +134,23 @@ function evaluateDailyDictation(expected: string, userInput: string) {
 
 let activeUtterance: SpeechSynthesisUtterance | null = null;
 let preferredVoiceName = "";
+let pendingSpeakTimer: ReturnType<typeof setTimeout> | null = null;
+let pendingDelayTimer: ReturnType<typeof setTimeout> | null = null;
+
+function cancelAllSpeech() {
+  if (pendingDelayTimer) {
+    clearTimeout(pendingDelayTimer);
+    pendingDelayTimer = null;
+  }
+  if (pendingSpeakTimer) {
+    clearTimeout(pendingSpeakTimer);
+    pendingSpeakTimer = null;
+  }
+  activeUtterance = null;
+  if (typeof window !== "undefined" && "speechSynthesis" in window) {
+    window.speechSynthesis.cancel();
+  }
+}
 
 function pickBestEnglishVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice | null {
   if (!voices.length) return null;
@@ -162,30 +179,42 @@ function pickBestEnglishVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVo
   );
 }
 
-function speakWord(term?: string, rate = 0.92) {
+function speakWord(term?: string, rate = 0.92, delayMs = 0) {
+  cancelAllSpeech();
   if (!term || typeof window === "undefined" || !("speechSynthesis" in window)) return;
   const clean = term.replace(/\[.*?\]/g, "").replace(/\s*\([^)]*\)/g, "").trim();
   if (!clean) return;
 
-  const synth = window.speechSynthesis;
-  synth.cancel();
+  const runSpeak = () => {
+    const synth = window.speechSynthesis;
+    synth.cancel();
+    pendingSpeakTimer = setTimeout(() => {
+      pendingSpeakTimer = null;
+      const utter = new SpeechSynthesisUtterance(clean);
+      const voice = pickBestEnglishVoice(synth.getVoices());
+      if (voice) {
+        utter.voice = voice;
+        utter.lang = voice.lang;
+      } else {
+        utter.lang = "en-US";
+      }
+      utter.rate = rate;
+      utter.onend = () => {
+        activeUtterance = null;
+      };
+      activeUtterance = utter;
+      synth.speak(utter);
+    }, 40);
+  };
 
-  setTimeout(() => {
-    const utter = new SpeechSynthesisUtterance(clean);
-    const voice = pickBestEnglishVoice(synth.getVoices());
-    if (voice) {
-      utter.voice = voice;
-      utter.lang = voice.lang;
-    } else {
-      utter.lang = "en-US";
-    }
-    utter.rate = rate;
-    utter.onend = () => {
-      activeUtterance = null;
-    };
-    activeUtterance = utter;
-    synth.speak(utter);
-  }, 40);
+  if (delayMs > 0) {
+    pendingDelayTimer = setTimeout(() => {
+      pendingDelayTimer = null;
+      runSpeak();
+    }, delayMs);
+  } else {
+    runSpeak();
+  }
 }
 
 let sharedAudioCtx: AudioContext | null = null;
@@ -478,15 +507,16 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
       }
       const ex = extractExampleSentence(currentItem.notes);
       if (mode === "vi2en") {
-        setTimeout(() => speakWord(currentItem.term), autoSpeak ? 240 : 0);
+        speakWord(currentItem.term, 0.92, autoSpeak ? 240 : 0);
       } else if (autoSpeak && ex) {
-        setTimeout(() => speakWord(ex), 320);
+        speakWord(ex, 0.92, 320);
       }
     },
     [selectedIdx, currentItem, options, recordResult, mode, autoSpeak]
   );
 
   const goNext = useCallback(() => {
+    cancelAllSpeech();
     const next = currentIdx + 1;
     if (next >= sessionItems.length) {
       setElapsedSecs(Math.max(1, Math.round((Date.now() - startTime) / 1000)));
@@ -1036,7 +1066,10 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                 </select>
               )}
               <button
-                onClick={() => setView("setup")}
+                onClick={() => {
+                  cancelAllSpeech();
+                  setView("setup");
+                }}
                 className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs font-medium text-slate-600 hover:border-slate-300 hover:text-slate-900"
               >
                 Thoát
