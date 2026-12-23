@@ -344,6 +344,7 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
   const [wrongItems, setWrongItems] = useState<VocabItem[]>([]);
   const [streak, setStreak] = useState(0);
   const [autoSpeak, setAutoSpeak] = useState(true);
+  const [autoSpeakExample, setAutoSpeakExample] = useState(true);
   const [dictationEnabled, setDictationEnabled] = useState(true);
   const [dictationInput, setDictationInput] = useState("");
   const [dictationChecked, setDictationChecked] = useState(false);
@@ -508,11 +509,11 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
       const ex = extractExampleSentence(currentItem.notes);
       if (mode === "vi2en") {
         speakWord(currentItem.term, 0.92, autoSpeak ? 240 : 0);
-      } else if (autoSpeak && ex) {
+      } else if (autoSpeak && autoSpeakExample && ex) {
         speakWord(ex, 0.92, 320);
       }
     },
-    [selectedIdx, currentItem, options, recordResult, mode, autoSpeak]
+    [selectedIdx, currentItem, options, recordResult, mode, autoSpeak, autoSpeakExample]
   );
 
   const goNext = useCallback(() => {
@@ -955,7 +956,7 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
               </div>
             </div>
 
-            <div className="mb-5 flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3">
+            <div className="mb-3 flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3">
               <div>
                 <div className="text-sm font-semibold text-slate-800">
                   ✍️ Chép chính tả câu ví dụ sau mỗi câu
@@ -974,6 +975,28 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
                 }`}
               >
                 {dictationEnabled ? "ĐANG BẬT" : "ĐANG TẮT"}
+              </button>
+            </div>
+
+            <div className="mb-5 flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3">
+              <div>
+                <div className="text-sm font-semibold text-slate-800">
+                  💬 Tự động đọc câu ví dụ sau khi trả lời
+                </div>
+                <div className="text-xs text-slate-500">
+                  Tắt nếu bạn chỉ muốn đọc từ vựng chính và chuyển câu nhanh
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => setAutoSpeakExample((v) => !v)}
+                className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-bold transition ${
+                  autoSpeakExample
+                    ? "bg-indigo-600 text-white shadow-sm"
+                    : "border border-slate-300 bg-white text-slate-600"
+                }`}
+              >
+                {autoSpeakExample ? "ĐANG BẬT" : "ĐANG TẮT"}
               </button>
             </div>
 
@@ -1021,6 +1044,17 @@ export default function VocabQuizApp({ dataset, storageKey = STORAGE_KEY }: Prop
               <span>
                 Đúng: <strong className="text-emerald-600">{correctItems.length}</strong>
               </span>
+              <button
+                onClick={() => setAutoSpeakExample((v) => !v)}
+                className={`rounded-lg border px-2.5 py-1.5 text-xs font-medium transition ${
+                  autoSpeakExample
+                    ? "border-sky-200 bg-sky-50 text-sky-700"
+                    : "border-slate-200 bg-slate-50 text-slate-500"
+                }`}
+                title="Bật/tắt tự động đọc câu ví dụ sau khi trả lời"
+              >
+                💬 Đọc VD: {autoSpeakExample ? "BẬT" : "TẮT"}
+              </button>
               <button
                 onClick={() => setDictationEnabled((v) => !v)}
                 className={`rounded-lg border px-2.5 py-1.5 text-xs font-medium transition ${
