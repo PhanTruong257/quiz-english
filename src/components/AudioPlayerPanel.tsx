@@ -502,7 +502,9 @@ export default function AudioPlayerPanel() {
             </div>
             <iframe
               key={`${selectedTest}-${pdfType}`}
-              src={`/api/pdf?test=${selectedTest}&type=${pdfType}`}
+              src={`/pdf/test-${selectedTest}/${
+                pdfType === "transcript_vi" ? "Transcript_VI.pdf" : "Listening.pdf"
+              }`}
               className="w-full flex-1 border-0"
               title={`Test ${selectedTest} ${pdfType}`}
             />
