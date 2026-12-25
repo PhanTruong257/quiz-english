@@ -64,6 +64,7 @@ export default function AudioPlayerPanel() {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const folderInputRef = useRef<HTMLInputElement | null>(null);
   const lastNTimeRef = useRef<number>(0);
+  const trackListRef = useRef<HTMLDivElement | null>(null);
   const trackRefs = useRef<Record<string, HTMLButtonElement | null>>({});
 
   const filteredTracks = useMemo(() => {
@@ -89,10 +90,23 @@ export default function AudioPlayerPanel() {
   }, [playbackRate, audioSrc]);
 
   useEffect(() => {
-    trackRefs.current[currentTrack]?.scrollIntoView({
-      behavior: "smooth",
-      block: "nearest",
-    });
+    const container = trackListRef.current;
+    const item = trackRefs.current[currentTrack];
+    if (!container || !item) return;
+
+    const itemTop = item.offsetTop - container.offsetTop;
+    const itemBottom = itemTop + item.offsetHeight;
+    const viewTop = container.scrollTop;
+    const viewBottom = viewTop + container.clientHeight;
+
+    if (itemTop < viewTop) {
+      container.scrollTo({ top: itemTop, behavior: "smooth" });
+    } else if (itemBottom > viewBottom) {
+      container.scrollTo({
+        top: itemBottom - container.clientHeight,
+        behavior: "smooth",
+      });
+    }
   }, [currentTrack]);
 
   useEffect(() => {
@@ -472,7 +486,7 @@ export default function AudioPlayerPanel() {
           ))}
         </div>
 
-        <div className="max-h-[300px] overflow-y-auto pr-1">
+        <div ref={trackListRef} className="max-h-[300px] overflow-y-auto pr-1 relative">
           <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-2">
             {filteredTracks.map((t) => {
               const active = t.track === currentTrack;
