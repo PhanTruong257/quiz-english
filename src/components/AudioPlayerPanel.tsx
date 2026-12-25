@@ -1,0 +1,358 @@
+"use client";
+
+import React, { useEffect, useMemo, useRef, useState } from "react";
+import {
+  FolderOpen,
+  Headphones,
+  Pause,
+  Play,
+  Repeat,
+  RotateCcw,
+  RotateCw,
+  SkipBack,
+  SkipForward,
+} from "lucide-react";
+
+type PartFilter = "ALL" | "1" | "2" | "3" | "4";
+
+interface TrackInfo {
+  track: string; // "01".."54"
+  part: "1" | "2" | "3" | "4";
+  label: string;
+}
+
+function getPartForTrack(num: number): "1" | "2" | "3" | "4" {
+  if (num <= 6) return "1";
+  if (num <= 31) return "2";
+  if (num <= 44) return "3";
+  return "4";
+}
+
+const ALL_TRACKS: TrackInfo[] = Array.from({ length: 54 }, (_, idx) => {
+  const num = idx + 1;
+  const track = String(num).padStart(2, "0");
+  const part = getPartForTrack(num);
+  return {
+    track,
+    part,
+    label: `Track ${track}`,
+  };
+});
+
+const TESTS = Array.from({ length: 10 }, (_, idx) =>
+  String(idx + 1).padStart(2, "0")
+);
+
+export default function AudioPlayerPanel() {
+  const [selectedTest, setSelectedTest] = useState<string>("02");
+  const [partFilter, setPartFilter] = useState<PartFilter>("ALL");
+  const [currentTrack, setCurrentTrack] = useState<string>("01");
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
+  const [playbackRate, setPlaybackRate] = useState<number>(1);
+  const [loop, setLoop] = useState<boolean>(false);
+  const [autoNext, setAutoNext] = useState<boolean>(true);
+  const [localFiles, setLocalFiles] = useState<Record<string, string>>({});
+
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const folderInputRef = useRef<HTMLInputElement | null>(null);
+
+  const filteredTracks = useMemo(() => {
+    if (partFilter === "ALL") return ALL_TRACKS;
+    return ALL_TRACKS.filter((t) => t.part === partFilter);
+  }, [partFilter]);
+
+  const currentInfo = useMemo(
+    () => ALL_TRACKS.find((t) => t.track === currentTrack) ?? ALL_TRACKS[0],
+    [currentTrack]
+  );
+
+  const audioSrc = useMemo(() => {
+    const localKey = `E26-T${selectedTest}-${currentTrack}.mp3`;
+    if (localFiles[localKey]) return localFiles[localKey];
+    return `/api/audio?test=${selectedTest}&track=${currentTrack}`;
+  }, [selectedTest, currentTrack, localFiles]);
+
+  useEffect(() => {
+    if (audioRef.current) {
+      audioRef.current.playbackRate = playbackRate;
+    }
+  }, [playbackRate, audioSrc]);
+
+  const handleSelectTrack = (track: string) => {
+    setCurrentTrack(track);
+    setIsPlaying(true);
+    setTimeout(() => {
+      audioRef.current?.play().catch(() => {});
+    }, 50);
+  };
+
+  const togglePlay = () => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    if (audio.paused) {
+      audio.play().catch(() => {});
+    } else {
+      audio.pause();
+    }
+  };
+
+  const seekBy = (seconds: number) => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    audio.currentTime = Math.max(0, Math.min(audio.duration || 0, audio.currentTime + seconds));
+  };
+
+  const goRelativeTrack = (delta: number) => {
+    const idx = filteredTracks.findIndex((t) => t.track === currentTrack);
+    const nextIdx = idx === -1 ? 0 : idx + delta;
+    if (nextIdx >= 0 && nextIdx < filteredTracks.length) {
+      handleSelectTrack(filteredTracks[nextIdx].track);
+    }
+  };
+
+  const handleEnded = () => {
+    if (loop) return;
+    if (autoNext) {
+      const idx = filteredTracks.findIndex((t) => t.track === currentTrack);
+      if (idx !== -1 && idx + 1 < filteredTracks.length) {
+        handleSelectTrack(filteredTracks[idx + 1].track);
+        return;
+      }
+    }
+    setIsPlaying(false);
+  };
+
+  const handleFolderPick = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const files = e.target.files;
+    if (!files || files.length === 0) return;
+    const map: Record<string, string> = {};
+    for (let i = 0; i < files.length; i++) {
+      const f = files[i];
+      if (f.name.toLowerCase().endsWith(".mp3")) {
+        map[f.name] = URL.createObjectURL(f);
+      }
+    }
+    setLocalFiles(map);
+  };
+
+  return (
+    <div className="max-w-5xl mx-auto p-4 sm:p-6 space-y-5">
+      {/* Header */}
+      <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div className="flex items-center gap-3">
+          <div className="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center">
+            <Headphones className="w-5 h-5" />
+          </div>
+          <div>
+            <h1 className="text-lg font-bold text-slate-900">
+              Luyện Nghe Audio — ETS 2026
+            </h1>
+            <p className="text-xs text-slate-500">
+              54 tracks / Test · Tua ±5s · Chỉnh tốc độ · Lặp lại
+            </p>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-2">
+          <select
+            value={selectedTest}
+            onChange={(e) => {
+              setSelectedTest(e.target.value);
+              setIsPlaying(false);
+            }}
+            className="px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          >
+            {TESTS.map((t) => (
+              <option key={t} value={t}>
+                Test {t}
+              </option>
+            ))}
+          </select>
+
+          <input
+            ref={folderInputRef}
+            type="file"
+            webkitdirectory=""
+            multiple
+            accept=".mp3"
+            onChange={handleFolderPick}
+            className="hidden"
+          />
+          <button
+            type="button"
+            onClick={() => folderInputRef.current?.click()}
+            className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs font-medium text-slate-700"
+            title="Dùng khi mở web online (không chạy server local)"
+          >
+            <FolderOpen className="w-4 h-4 text-indigo-600" />
+            {Object.keys(localFiles).length > 0
+              ? `Đã nạp ${Object.keys(localFiles).length} file`
+              : "Chọn thư mục Audio"}
+          </button>
+        </div>
+      </div>
+
+      {/* Player Card */}
+      <div className="bg-white rounded-2xl border border-indigo-200 p-4 sm:p-5 shadow-sm space-y-4">
+        <div className="flex items-center justify-between gap-2">
+          <div>
+            <span className="inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-700 mb-1">
+              Test {selectedTest} · Part {currentInfo.part}
+            </span>
+            <h2 className="text-base font-bold text-slate-900">
+              {currentInfo.label} (E26-T{selectedTest}-{currentTrack}.mp3)
+            </h2>
+          </div>
+
+          <div className="flex items-center gap-1.5">
+            {[0.75, 1, 1.25].map((rate) => (
+              <button
+                key={rate}
+                type="button"
+                onClick={() => setPlaybackRate(rate)}
+                className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition ${
+                  playbackRate === rate
+                    ? "bg-indigo-600 text-white"
+                    : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+                }`}
+              >
+                {rate}x
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <audio
+          ref={audioRef}
+          src={audioSrc}
+          controls
+          loop={loop}
+          onPlay={() => setIsPlaying(true)}
+          onPause={() => setIsPlaying(false)}
+          onEnded={handleEnded}
+          className="w-full"
+        />
+
+        <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => goRelativeTrack(-1)}
+              className="p-2 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-700"
+              title="Track trước"
+            >
+              <SkipBack className="w-4 h-4" />
+            </button>
+            <button
+              type="button"
+              onClick={() => seekBy(-5)}
+              className="inline-flex items-center gap-1 px-3 py-2 rounded-xl border border-slate-200 hover:bg-slate-100 text-xs font-semibold text-slate-700"
+            >
+              <RotateCcw className="w-3.5 h-3.5" />
+              -5s
+            </button>
+            <button
+              type="button"
+              onClick={togglePlay}
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold shadow-sm"
+            >
+              {isPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
+              {isPlaying ? "Tạm dừng" : "Phát"}
+            </button>
+            <button
+              type="button"
+              onClick={() => seekBy(5)}
+              className="inline-flex items-center gap-1 px-3 py-2 rounded-xl border border-slate-200 hover:bg-slate-100 text-xs font-semibold text-slate-700"
+            >
+              +5s
+              <RotateCw className="w-3.5 h-3.5" />
+            </button>
+            <button
+              type="button"
+              onClick={() => goRelativeTrack(1)}
+              className="p-2 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-700"
+              title="Track tiếp theo"
+            >
+              <SkipForward className="w-4 h-4" />
+            </button>
+          </div>
+
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setLoop((v) => !v)}
+              className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold border ${
+                loop
+                  ? "bg-indigo-50 text-indigo-700 border-indigo-200"
+                  : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50"
+              }`}
+            >
+              <Repeat className="w-3.5 h-3.5" />
+              Lặp lại
+            </button>
+            <button
+              type="button"
+              onClick={() => setAutoNext((v) => !v)}
+              className={`px-3 py-1.5 rounded-xl text-xs font-semibold border ${
+                autoNext
+                  ? "bg-emerald-50 text-emerald-700 border-emerald-200"
+                  : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50"
+              }`}
+            >
+              Tự chuyển bài: {autoNext ? "Bật" : "Tắt"}
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* Part Filter + Track List */}
+      <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm space-y-4">
+        <div className="flex flex-wrap gap-2">
+          {(
+            [
+              { id: "ALL", label: "Tất cả (54)" },
+              { id: "1", label: "Part 1 (01–06)" },
+              { id: "2", label: "Part 2 (07–31)" },
+              { id: "3", label: "Part 3 (32–44)" },
+              { id: "4", label: "Part 4 (45–54)" },
+            ] as const
+          ).map((p) => (
+            <button
+              key={p.id}
+              type="button"
+              onClick={() => setPartFilter(p.id)}
+              className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition ${
+                partFilter === p.id
+                  ? "bg-indigo-600 text-white"
+                  : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+              }`}
+            >
+              {p.label}
+            </button>
+          ))}
+        </div>
+
+        <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-2">
+          {filteredTracks.map((t) => {
+            const active = t.track === currentTrack;
+            return (
+              <button
+                key={t.track}
+                type="button"
+                onClick={() => handleSelectTrack(t.track)}
+                className={`p-2.5 rounded-xl border text-left transition ${
+                  active
+                    ? "bg-indigo-50 border-indigo-300 text-indigo-700 shadow-sm"
+                    : "bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100"
+                }`}
+              >
+                <div className="text-sm font-bold">{t.label}</div>
+                <div className="text-[11px] text-slate-500">Part {t.part}</div>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}

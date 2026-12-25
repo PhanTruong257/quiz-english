@@ -1,7 +1,8 @@
 "use client";
 
 import React, { useState } from "react";
-import { BookOpen, CheckCircle2, GraduationCap, Languages, Layers } from "lucide-react";
+import { BookOpen, CheckCircle2, GraduationCap, Headphones, Languages, Layers } from "lucide-react";
+import AudioPlayerPanel from "@/components/AudioPlayerPanel";
 import VocabQuizApp from "@/components/VocabQuizApp";
 import GrammarTableView, { type GrammarDataset } from "@/components/GrammarTableView";
 import HangulPracticeView from "@/components/HangulPracticeView";
@@ -27,9 +28,10 @@ export default function TestSelectorShell({ tests, grammar, knownWords }: Props)
   const [selectedId, setSelectedId] = useState<string>(tests[0]?.id ?? "");
   const isGrammar = languageMode === "en" && selectedId === "toeic-grammar" && Boolean(grammar);
   const isKnown = languageMode === "en" && selectedId === "known-words" && Boolean(knownWords);
+  const isAudio = languageMode === "en" && selectedId === "toeic-audio";
   const activeTest = tests.find((t) => t.id === selectedId) ?? tests[0];
 
-  if (languageMode === "en" && !activeTest && !isGrammar && !isKnown) return null;
+  if (languageMode === "en" && !activeTest && !isGrammar && !isKnown && !isAudio) return null;
 
   return (
     <div className="min-h-screen flex flex-col lg:flex-row bg-slate-50">
@@ -180,6 +182,28 @@ export default function TestSelectorShell({ tests, grammar, knownWords }: Props)
                   </span>
                 </button>
               )}
+
+              <button
+                type="button"
+                onClick={() => setSelectedId("toeic-audio")}
+                className={`flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-left transition-all whitespace-nowrap lg:whitespace-normal ${
+                  isAudio
+                    ? "bg-indigo-50 text-indigo-700 border border-indigo-200 shadow-sm"
+                    : "text-slate-700 hover:bg-slate-100 border border-transparent"
+                }`}
+              >
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <Headphones
+                    className={`w-4 h-4 flex-shrink-0 ${
+                      isAudio ? "text-indigo-600" : "text-slate-400"
+                    }`}
+                  />
+                  <div className="min-w-0">
+                    <div className="text-sm font-semibold truncate">Luyện Nghe (Audio)</div>
+                    <div className="text-xs text-slate-500 truncate">Test 01–10 (MP3)</div>
+                  </div>
+                </div>
+              </button>
             </>
           ) : (
             <div className="flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl bg-indigo-50 text-indigo-700 border border-indigo-200 shadow-sm">
@@ -206,6 +230,8 @@ export default function TestSelectorShell({ tests, grammar, knownWords }: Props)
           <GrammarTableView dataset={grammar} />
         ) : isKnown && knownWords ? (
           <KnownWordsView dataset={knownWords} />
+        ) : isAudio ? (
+          <AudioPlayerPanel />
         ) : (
           activeTest && (
             <VocabQuizApp
