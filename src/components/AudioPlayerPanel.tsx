@@ -94,8 +94,10 @@ export default function AudioPlayerPanel() {
     const item = trackRefs.current[currentTrack];
     if (!container || !item) return;
 
-    const itemTop = item.offsetTop - container.offsetTop;
-    const itemBottom = itemTop + item.offsetHeight;
+    const containerRect = container.getBoundingClientRect();
+    const itemRect = item.getBoundingClientRect();
+    const itemTop = itemRect.top - containerRect.top + container.scrollTop;
+    const itemBottom = itemTop + itemRect.height;
     const viewTop = container.scrollTop;
     const viewBottom = viewTop + container.clientHeight;
 
