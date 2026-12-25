@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import {
   FolderOpen,
   Headphones,
+  Keyboard,
   Pause,
   Play,
   Repeat,
@@ -50,6 +51,7 @@ export default function AudioPlayerPanel() {
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [playbackRate, setPlaybackRate] = useState<number>(1);
   const [seekStep, setSeekStep] = useState<number>(5);
+  const [focusMode, setFocusMode] = useState<boolean>(false);
   const [loop, setLoop] = useState<boolean>(false);
   const [autoNext, setAutoNext] = useState<boolean>(true);
   const [localFiles, setLocalFiles] = useState<Record<string, string>>({});
@@ -79,6 +81,45 @@ export default function AudioPlayerPanel() {
     }
   }, [playbackRate, audioSrc]);
 
+  useEffect(() => {
+    if (!focusMode) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.tagName === "SELECT")
+      ) {
+        return;
+      }
+      if (e.code === "Space") {
+        e.preventDefault();
+        const audio = audioRef.current;
+        if (!audio) return;
+        if (audio.paused) {
+          audio.play().catch(() => {});
+        } else {
+          audio.pause();
+        }
+      } else if (e.code === "ArrowLeft") {
+        e.preventDefault();
+        const audio = audioRef.current;
+        if (!audio) return;
+        audio.currentTime = Math.max(0, audio.currentTime - seekStep);
+        if (audio.paused) audio.play().catch(() => {});
+      } else if (e.code === "ArrowRight") {
+        e.preventDefault();
+        const audio = audioRef.current;
+        if (!audio) return;
+        audio.currentTime = Math.min(audio.duration || 0, audio.currentTime + seekStep);
+        if (audio.paused) audio.play().catch(() => {});
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [focusMode, seekStep]);
+
   const handleSelectTrack = (track: string) => {
     setCurrentTrack(track);
     setIsPlaying(true);
@@ -101,6 +142,7 @@ export default function AudioPlayerPanel() {
     const audio = audioRef.current;
     if (!audio) return;
     audio.currentTime = Math.max(0, Math.min(audio.duration || 0, audio.currentTime + seconds));
+    if (audio.paused) audio.play().catch(() => {});
   };
 
   const goRelativeTrack = (delta: number) => {
@@ -293,6 +335,19 @@ export default function AudioPlayerPanel() {
           <div className="flex items-center gap-2">
             <button
               type="button"
+              onClick={() => setFocusMode((v) => !v)}
+              className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
+                focusMode
+                  ? "bg-amber-50 text-amber-700 border-amber-300 shadow-sm"
+                  : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50"
+              }`}
+              title="Bật phím tắt Space (Phát/Dừng) và ← / → (Tua)"
+            >
+              <Keyboard className="w-3.5 h-3.5" />
+              Tập trung nghe: {focusMode ? "Bật" : "Tắt"}
+            </button>
+            <button
+              type="button"
               onClick={() => setLoop((v) => !v)}
               className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold border ${
                 loop
@@ -316,6 +371,30 @@ export default function AudioPlayerPanel() {
             </button>
           </div>
         </div>
+
+        {focusMode && (
+          <div className="rounded-xl bg-amber-50 border border-amber-200 px-3 py-2 text-xs text-amber-800 flex flex-wrap items-center gap-x-4 gap-y-1">
+            <span className="font-semibold">Phím tắt đang bật:</span>
+            <span>
+              <kbd className="px-1.5 py-0.5 rounded bg-white border border-amber-300 font-mono text-[11px]">
+                Space
+              </kbd>{" "}
+              Phát / Tạm dừng
+            </span>
+            <span>
+              <kbd className="px-1.5 py-0.5 rounded bg-white border border-amber-300 font-mono text-[11px]">
+                ←
+              </kbd>{" "}
+              Lùi {seekStep}s
+            </span>
+            <span>
+              <kbd className="px-1.5 py-0.5 rounded bg-white border border-amber-300 font-mono text-[11px]">
+                →
+              </kbd>{" "}
+              Tới {seekStep}s
+            </span>
+          </div>
+        )}
       </div>
 
       {/* Part Filter + Track List */}

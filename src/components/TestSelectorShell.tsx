@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { BookOpen, CheckCircle2, GraduationCap, Headphones, Languages, Layers } from "lucide-react";
+import { BookOpen, CheckCircle2, GraduationCap, Headphones, Languages, Layers, PanelLeftClose, PanelLeftOpen } from "lucide-react";
 import AudioPlayerPanel from "@/components/AudioPlayerPanel";
 import VocabQuizApp from "@/components/VocabQuizApp";
 import GrammarTableView, { type GrammarDataset } from "@/components/GrammarTableView";
@@ -26,6 +26,7 @@ interface Props {
 export default function TestSelectorShell({ tests, grammar, knownWords }: Props) {
   const [languageMode, setLanguageMode] = useState<"en" | "ko">("en");
   const [selectedId, setSelectedId] = useState<string>(tests[0]?.id ?? "");
+  const [sidebarOpen, setSidebarOpen] = useState<boolean>(true);
   const isGrammar = languageMode === "en" && selectedId === "toeic-grammar" && Boolean(grammar);
   const isKnown = languageMode === "en" && selectedId === "known-words" && Boolean(knownWords);
   const isAudio = languageMode === "en" && selectedId === "toeic-audio";
@@ -36,19 +37,30 @@ export default function TestSelectorShell({ tests, grammar, knownWords }: Props)
   return (
     <div className="min-h-screen flex flex-col lg:flex-row bg-slate-50">
       {/* Left Sidebar */}
+      {sidebarOpen && (
       <aside className="w-full lg:w-64 lg:min-h-screen bg-white border-b lg:border-b-0 lg:border-r border-slate-200 p-4 flex-shrink-0">
-        <div className="flex items-center gap-2.5 px-2 pb-3 mb-3 border-b border-slate-100">
-          <div className="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center">
-            <Layers className="w-4 h-4" />
-          </div>
-          <div>
-            <div className="text-sm font-bold text-slate-900">
-              {languageMode === "en" ? "TOEIC ETS 2026" : "Học Tiếng Hàn"}
+        <div className="flex items-center justify-between gap-2 px-2 pb-3 mb-3 border-b border-slate-100">
+          <div className="flex items-center gap-2.5">
+            <div className="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center">
+              <Layers className="w-4 h-4" />
             </div>
-            <div className="text-xs text-slate-500">
-              {languageMode === "en" ? "Chọn đề để ôn tập" : "Chế độ riêng biệt"}
+            <div>
+              <div className="text-sm font-bold text-slate-900">
+                {languageMode === "en" ? "TOEIC ETS 2026" : "Học Tiếng Hàn"}
+              </div>
+              <div className="text-xs text-slate-500">
+                {languageMode === "en" ? "Chọn đề để ôn tập" : "Chế độ riêng biệt"}
+              </div>
             </div>
           </div>
+          <button
+            type="button"
+            onClick={() => setSidebarOpen(false)}
+            className="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition"
+            title="Thu gọn thanh bên"
+          >
+            <PanelLeftClose className="w-4 h-4" />
+          </button>
         </div>
 
         {/* Language Mode Switcher */}
@@ -221,9 +233,23 @@ export default function TestSelectorShell({ tests, grammar, knownWords }: Props)
           )}
         </nav>
       </aside>
+      )}
 
       {/* Main Quiz Area */}
-      <main className="flex-1 min-w-0">
+      <main className="flex-1 min-w-0 relative">
+        {!sidebarOpen && (
+          <div className="p-3 pb-0">
+            <button
+              type="button"
+              onClick={() => setSidebarOpen(true)}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 shadow-sm text-xs font-semibold text-slate-700 hover:bg-slate-50 transition"
+              title="Mở thanh bên"
+            >
+              <PanelLeftOpen className="w-4 h-4 text-indigo-600" />
+              Mở menu
+            </button>
+          </div>
+        )}
         {languageMode === "ko" ? (
           <HangulPracticeView />
         ) : isGrammar && grammar ? (
