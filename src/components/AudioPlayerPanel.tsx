@@ -63,6 +63,7 @@ export default function AudioPlayerPanel() {
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const folderInputRef = useRef<HTMLInputElement | null>(null);
+  const lastNTimeRef = useRef<number>(0);
 
   const filteredTracks = useMemo(() => {
     if (partFilter === "ALL") return ALL_TRACKS;
@@ -119,11 +120,23 @@ export default function AudioPlayerPanel() {
         if (!audio) return;
         audio.currentTime = Math.min(audio.duration || 0, audio.currentTime + seekStep);
         if (audio.paused) audio.play().catch(() => {});
+      } else if (e.code === "KeyN") {
+        const now = Date.now();
+        if (now - lastNTimeRef.current <= 450) {
+          e.preventDefault();
+          lastNTimeRef.current = 0;
+          const idx = filteredTracks.findIndex((t) => t.track === currentTrack);
+          if (idx !== -1 && idx + 1 < filteredTracks.length) {
+            handleSelectTrack(filteredTracks[idx + 1].track);
+          }
+        } else {
+          lastNTimeRef.current = now;
+        }
       }
     };
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [focusMode, seekStep]);
+  }, [focusMode, seekStep, filteredTracks, currentTrack]);
 
   const handleSelectTrack = (track: string) => {
     setCurrentTrack(track);
@@ -413,6 +426,12 @@ export default function AudioPlayerPanel() {
                 →
               </kbd>{" "}
               Tới {seekStep}s
+            </span>
+            <span>
+              <kbd className="px-1.5 py-0.5 rounded bg-white border border-amber-300 font-mono text-[11px]">
+                N × 2
+              </kbd>{" "}
+              Bài tiếp
             </span>
           </div>
         )}
