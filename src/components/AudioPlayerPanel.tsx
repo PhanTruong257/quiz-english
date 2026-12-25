@@ -2,6 +2,9 @@
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import {
+  Eye,
+  EyeOff,
+  FileText,
   FolderOpen,
   Headphones,
   Keyboard,
@@ -52,6 +55,8 @@ export default function AudioPlayerPanel() {
   const [playbackRate, setPlaybackRate] = useState<number>(1);
   const [seekStep, setSeekStep] = useState<number>(5);
   const [focusMode, setFocusMode] = useState<boolean>(false);
+  const [showPdf, setShowPdf] = useState<boolean>(true);
+  const [pdfType, setPdfType] = useState<"transcript_vi" | "listening">("transcript_vi");
   const [loop, setLoop] = useState<boolean>(false);
   const [autoNext, setAutoNext] = useState<boolean>(true);
   const [localFiles, setLocalFiles] = useState<Record<string, string>>({});
@@ -179,7 +184,7 @@ export default function AudioPlayerPanel() {
   };
 
   return (
-    <div className="max-w-5xl mx-auto p-4 sm:p-6 space-y-5">
+    <div className={`${showPdf ? "max-w-7xl" : "max-w-5xl"} mx-auto p-4 sm:p-6 space-y-5`}>
       {/* Header */}
       <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div className="flex items-center gap-3">
@@ -232,8 +237,24 @@ export default function AudioPlayerPanel() {
               ? `Đã nạp ${Object.keys(localFiles).length} file`
               : "Chọn thư mục Audio"}
           </button>
+
+          <button
+            type="button"
+            onClick={() => setShowPdf((v) => !v)}
+            className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border text-xs font-semibold transition ${
+              showPdf
+                ? "bg-indigo-50 text-indigo-700 border-indigo-200"
+                : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
+            }`}
+          >
+            {showPdf ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+            {showPdf ? "Ẩn PDF" : "Hiện PDF"}
+          </button>
         </div>
       </div>
+
+      <div className={`grid gap-5 ${showPdf ? "grid-cols-1 xl:grid-cols-2 items-start" : "grid-cols-1"}`}>
+        <div className="space-y-5">
 
       {/* Player Card */}
       <div className="bg-white rounded-2xl border border-indigo-200 p-4 sm:p-5 shadow-sm space-y-4">
@@ -444,6 +465,49 @@ export default function AudioPlayerPanel() {
             );
           })}
         </div>
+      </div>
+        </div>
+
+        {showPdf && (
+          <div className="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden xl:sticky xl:top-4 flex flex-col h-[75vh] xl:h-[calc(100vh-7rem)]">
+            <div className="flex items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 bg-slate-50">
+              <div className="flex items-center gap-2 text-xs font-bold text-slate-700">
+                <FileText className="w-4 h-4 text-indigo-600" />
+                <span>Test {selectedTest}</span>
+              </div>
+              <div className="flex items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => setPdfType("transcript_vi")}
+                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
+                    pdfType === "transcript_vi"
+                      ? "bg-indigo-600 text-white"
+                      : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
+                  }`}
+                >
+                  Transcript_VI.pdf
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setPdfType("listening")}
+                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
+                    pdfType === "listening"
+                      ? "bg-indigo-600 text-white"
+                      : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
+                  }`}
+                >
+                  Listening.pdf
+                </button>
+              </div>
+            </div>
+            <iframe
+              key={`${selectedTest}-${pdfType}`}
+              src={`/api/pdf?test=${selectedTest}&type=${pdfType}`}
+              className="w-full flex-1 border-0"
+              title={`Test ${selectedTest} ${pdfType}`}
+            />
+          </div>
+        )}
       </div>
     </div>
   );
