@@ -54,7 +54,7 @@ export default function AudioPlayerPanel() {
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [playbackRate, setPlaybackRate] = useState<number>(1);
   const [seekStep, setSeekStep] = useState<number>(3);
-  const [focusMode, setFocusMode] = useState<boolean>(false);
+  const [focusMode, setFocusMode] = useState<boolean>(true);
   const [showPdf, setShowPdf] = useState<boolean>(false);
   const [pdfType, setPdfType] = useState<"transcript_vi" | "listening">("transcript_vi");
   const [loop, setLoop] = useState<boolean>(false);
