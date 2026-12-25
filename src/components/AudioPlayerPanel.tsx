@@ -219,81 +219,23 @@ export default function AudioPlayerPanel() {
   };
 
   return (
-    <div className={`${showPdf ? "max-w-7xl" : "max-w-5xl"} mx-auto p-4 sm:p-6 space-y-5`}>
-      {/* Header */}
-      <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-        <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center">
-            <Headphones className="w-5 h-5" />
-          </div>
-          <div>
-            <h1 className="text-lg font-bold text-slate-900">
-              Luyện Nghe Audio — ETS 2026
-            </h1>
-            <p className="text-xs text-slate-500">
-              54 tracks / Test · Tua ±5s · Chỉnh tốc độ · Lặp lại
-            </p>
-          </div>
-        </div>
-
-        <div className="flex flex-wrap items-center gap-2">
-          <select
-            value={selectedTest}
-            onChange={(e) => {
-              setSelectedTest(e.target.value);
-              setIsPlaying(false);
-            }}
-            className="px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"
-          >
-            {TESTS.map((t) => (
-              <option key={t} value={t}>
-                Test {t}
-              </option>
-            ))}
-          </select>
-
-          <input
-            ref={folderInputRef}
-            type="file"
-            webkitdirectory=""
-            multiple
-            accept=".mp3"
-            onChange={handleFolderPick}
-            className="hidden"
-          />
-          <button
-            type="button"
-            onClick={() => folderInputRef.current?.click()}
-            className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs font-medium text-slate-700"
-            title="Dùng khi mở web online (không chạy server local)"
-          >
-            <FolderOpen className="w-4 h-4 text-indigo-600" />
-            {Object.keys(localFiles).length > 0
-              ? `Đã nạp ${Object.keys(localFiles).length} file`
-              : "Chọn thư mục Audio"}
-          </button>
-
-          <button
-            type="button"
-            onClick={() => setShowPdf((v) => !v)}
-            className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border text-xs font-semibold transition ${
-              showPdf
-                ? "bg-indigo-50 text-indigo-700 border-indigo-200"
-                : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
-            }`}
-          >
-            {showPdf ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
-            {showPdf ? "Ẩn PDF" : "Hiện PDF"}
-          </button>
-        </div>
-      </div>
+    <div className={`${showPdf ? "max-w-7xl" : "max-w-5xl"} mx-auto p-4 sm:p-5 space-y-4`}>
+      <input
+        ref={folderInputRef}
+        type="file"
+        webkitdirectory=""
+        multiple
+        accept=".mp3"
+        onChange={handleFolderPick}
+        className="hidden"
+      />
 
       <div className={`grid gap-5 ${showPdf ? "grid-cols-1 xl:grid-cols-2 items-start" : "grid-cols-1"}`}>
-        <div className="space-y-5">
+        <div className="space-y-4">
 
       {/* Player Card */}
       <div className="bg-white rounded-2xl border border-indigo-200 p-4 sm:p-5 shadow-sm space-y-4">
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <span className="inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-700 mb-1">
               Test {selectedTest} · Part {currentInfo.part}
@@ -303,7 +245,49 @@ export default function AudioPlayerPanel() {
             </h2>
           </div>
 
-          <div className="flex items-center gap-1.5">
+          <div className="flex flex-wrap items-center gap-1.5">
+            <select
+              value={selectedTest}
+              onChange={(e) => {
+                setSelectedTest(e.target.value);
+                setIsPlaying(false);
+              }}
+              className="px-2.5 py-1.5 rounded-xl border border-slate-200 bg-slate-50 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            >
+              {TESTS.map((t) => (
+                <option key={t} value={t}>
+                  Test {t}
+                </option>
+              ))}
+            </select>
+
+            <button
+              type="button"
+              onClick={() => folderInputRef.current?.click()}
+              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs font-medium text-slate-700"
+              title="Dùng khi mở web online (không chạy server local)"
+            >
+              <FolderOpen className="w-3.5 h-3.5 text-indigo-600" />
+              {Object.keys(localFiles).length > 0
+                ? `${Object.keys(localFiles).length} file`
+                : "Chọn thư mục"}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setShowPdf((v) => !v)}
+              className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition ${
+                showPdf
+                  ? "bg-indigo-50 text-indigo-700 border-indigo-200"
+                  : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
+              }`}
+            >
+              {showPdf ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
+              {showPdf ? "Ẩn PDF" : "Hiện PDF"}
+            </button>
+
+            <div className="h-5 w-px bg-slate-200 mx-0.5 hidden sm:block" />
+
             {[0.75, 1, 1.25].map((rate) => (
               <button
                 key={rate}
