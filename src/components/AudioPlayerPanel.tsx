@@ -53,17 +53,18 @@ export default function AudioPlayerPanel() {
   const [currentTrack, setCurrentTrack] = useState<string>("01");
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [playbackRate, setPlaybackRate] = useState<number>(1);
-  const [seekStep, setSeekStep] = useState<number>(5);
+  const [seekStep, setSeekStep] = useState<number>(3);
   const [focusMode, setFocusMode] = useState<boolean>(false);
-  const [showPdf, setShowPdf] = useState<boolean>(true);
+  const [showPdf, setShowPdf] = useState<boolean>(false);
   const [pdfType, setPdfType] = useState<"transcript_vi" | "listening">("transcript_vi");
   const [loop, setLoop] = useState<boolean>(false);
-  const [autoNext, setAutoNext] = useState<boolean>(true);
+  const [autoNext, setAutoNext] = useState<boolean>(false);
   const [localFiles, setLocalFiles] = useState<Record<string, string>>({});
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const folderInputRef = useRef<HTMLInputElement | null>(null);
   const lastNTimeRef = useRef<number>(0);
+  const trackRefs = useRef<Record<string, HTMLButtonElement | null>>({});
 
   const filteredTracks = useMemo(() => {
     if (partFilter === "ALL") return ALL_TRACKS;
@@ -86,6 +87,13 @@ export default function AudioPlayerPanel() {
       audioRef.current.playbackRate = playbackRate;
     }
   }, [playbackRate, audioSrc]);
+
+  useEffect(() => {
+    trackRefs.current[currentTrack]?.scrollIntoView({
+      behavior: "smooth",
+      block: "nearest",
+    });
+  }, [currentTrack]);
 
   useEffect(() => {
     if (!focusMode) return;
@@ -464,25 +472,30 @@ export default function AudioPlayerPanel() {
           ))}
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-2">
-          {filteredTracks.map((t) => {
-            const active = t.track === currentTrack;
-            return (
-              <button
-                key={t.track}
-                type="button"
-                onClick={() => handleSelectTrack(t.track)}
-                className={`p-2.5 rounded-xl border text-left transition ${
-                  active
-                    ? "bg-indigo-50 border-indigo-300 text-indigo-700 shadow-sm"
-                    : "bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100"
-                }`}
-              >
-                <div className="text-sm font-bold">{t.label}</div>
-                <div className="text-[11px] text-slate-500">Part {t.part}</div>
-              </button>
-            );
-          })}
+        <div className="max-h-[300px] overflow-y-auto pr-1">
+          <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-2">
+            {filteredTracks.map((t) => {
+              const active = t.track === currentTrack;
+              return (
+                <button
+                  key={t.track}
+                  ref={(el) => {
+                    trackRefs.current[t.track] = el;
+                  }}
+                  type="button"
+                  onClick={() => handleSelectTrack(t.track)}
+                  className={`p-2.5 rounded-xl border text-left transition ${
+                    active
+                      ? "bg-indigo-50 border-indigo-300 text-indigo-700 shadow-sm"
+                      : "bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100"
+                  }`}
+                >
+                  <div className="text-sm font-bold">{t.label}</div>
+                  <div className="text-[11px] text-slate-500">Part {t.part}</div>
+                </button>
+              );
+            })}
+          </div>
         </div>
       </div>
         </div>
