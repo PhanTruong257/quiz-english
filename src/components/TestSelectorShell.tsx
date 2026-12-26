@@ -6,6 +6,7 @@ import AudioPlayerPanel from "@/components/AudioPlayerPanel";
 import VocabQuizApp from "@/components/VocabQuizApp";
 import GrammarTableView, { type GrammarDataset } from "@/components/GrammarTableView";
 import HangulPracticeView from "@/components/HangulPracticeView";
+import KoreanVocabView from "@/components/KoreanVocabView";
 import KnownWordsView, { type KnownWordsDataset } from "@/components/KnownWordsView";
 import type { VocabDataset } from "@/types/vocab";
 
@@ -25,6 +26,7 @@ interface Props {
 
 export default function TestSelectorShell({ tests, grammar, knownWords }: Props) {
   const [languageMode, setLanguageMode] = useState<"en" | "ko">("en");
+  const [koSection, setKoSection] = useState<"hangul" | "lesson01">("lesson01");
   const [selectedId, setSelectedId] = useState<string>(tests[0]?.id ?? "");
   const [sidebarOpen, setSidebarOpen] = useState<boolean>(true);
   const isGrammar = languageMode === "en" && selectedId === "toeic-grammar" && Boolean(grammar);
@@ -218,18 +220,69 @@ export default function TestSelectorShell({ tests, grammar, knownWords }: Props)
               </button>
             </>
           ) : (
-            <div className="flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl bg-indigo-50 text-indigo-700 border border-indigo-200 shadow-sm">
-              <div className="flex items-center gap-2.5 min-w-0">
-                <Languages className="w-4 h-4 flex-shrink-0 text-indigo-600" />
-                <div className="min-w-0">
-                  <div className="text-sm font-semibold truncate">Bảng chữ cái Hangul</div>
-                  <div className="text-xs text-slate-500 truncate">40 chữ cái & Quiz</div>
+            <>
+              <button
+                type="button"
+                onClick={() => setKoSection("lesson01")}
+                className={`flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-left transition-all whitespace-nowrap lg:whitespace-normal ${
+                  koSection === "lesson01"
+                    ? "bg-indigo-50 text-indigo-700 border border-indigo-200 shadow-sm"
+                    : "text-slate-700 hover:bg-slate-100 border border-transparent"
+                }`}
+              >
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <BookOpen
+                    className={`w-4 h-4 flex-shrink-0 ${
+                      koSection === "lesson01" ? "text-indigo-600" : "text-slate-400"
+                    }`}
+                  />
+                  <div className="min-w-0">
+                    <div className="text-sm font-semibold truncate">Bài 01: 소개</div>
+                    <div className="text-xs text-slate-500 truncate">Giới thiệu &amp; Nghề nghiệp</div>
+                  </div>
                 </div>
-              </div>
-              <span className="text-xs font-medium px-2 py-0.5 rounded-full flex-shrink-0 bg-indigo-100 text-indigo-700">
-                40
-              </span>
-            </div>
+                <span
+                  className={`text-xs font-medium px-2 py-0.5 rounded-full flex-shrink-0 ${
+                    koSection === "lesson01"
+                      ? "bg-indigo-100 text-indigo-700"
+                      : "bg-slate-100 text-slate-600"
+                  }`}
+                >
+                  58
+                </span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setKoSection("hangul")}
+                className={`flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-left transition-all whitespace-nowrap lg:whitespace-normal ${
+                  koSection === "hangul"
+                    ? "bg-indigo-50 text-indigo-700 border border-indigo-200 shadow-sm"
+                    : "text-slate-700 hover:bg-slate-100 border border-transparent"
+                }`}
+              >
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <Languages
+                    className={`w-4 h-4 flex-shrink-0 ${
+                      koSection === "hangul" ? "text-indigo-600" : "text-slate-400"
+                    }`}
+                  />
+                  <div className="min-w-0">
+                    <div className="text-sm font-semibold truncate">Bảng chữ cái Hangul</div>
+                    <div className="text-xs text-slate-500 truncate">40 chữ cái &amp; Quiz</div>
+                  </div>
+                </div>
+                <span
+                  className={`text-xs font-medium px-2 py-0.5 rounded-full flex-shrink-0 ${
+                    koSection === "hangul"
+                      ? "bg-indigo-100 text-indigo-700"
+                      : "bg-slate-100 text-slate-600"
+                  }`}
+                >
+                  40
+                </span>
+              </button>
+            </>
           )}
         </nav>
       </aside>
@@ -251,7 +304,11 @@ export default function TestSelectorShell({ tests, grammar, knownWords }: Props)
           </div>
         )}
         {languageMode === "ko" ? (
-          <HangulPracticeView />
+          koSection === "lesson01" ? (
+            <KoreanVocabView />
+          ) : (
+            <HangulPracticeView />
+          )
         ) : isGrammar && grammar ? (
           <GrammarTableView dataset={grammar} />
         ) : isKnown && knownWords ? (
