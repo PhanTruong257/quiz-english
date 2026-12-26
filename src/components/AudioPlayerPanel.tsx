@@ -382,19 +382,51 @@ export default function AudioPlayerPanel() {
           </div>
 
           <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={() => setFocusMode((v) => !v)}
-              className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
-                focusMode
-                  ? "bg-amber-50 text-amber-700 border-amber-300 shadow-sm"
-                  : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50"
-              }`}
-              title="Bật phím tắt Space (Phát/Dừng) và ← / → (Tua)"
-            >
-              <Keyboard className="w-3.5 h-3.5" />
-              Tập trung nghe: {focusMode ? "Bật" : "Tắt"}
-            </button>
+            <div className="relative group">
+              <button
+                type="button"
+                onClick={() => setFocusMode((v) => !v)}
+                className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
+                  focusMode
+                    ? "bg-amber-50 text-amber-700 border-amber-300 shadow-sm"
+                    : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50"
+                }`}
+              >
+                <Keyboard className="w-3.5 h-3.5" />
+                Tập trung nghe: {focusMode ? "Bật" : "Tắt"}
+              </button>
+              <div className="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-150 absolute right-0 bottom-full mb-2 z-30 w-max max-w-xs rounded-xl bg-slate-900 text-white px-3 py-2 text-xs shadow-lg">
+                <div className="font-semibold text-amber-300 mb-1">
+                  Phím tắt {focusMode ? "đang bật" : "khi bật"}:
+                </div>
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <span>
+                    <kbd className="px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 font-mono text-[11px]">
+                      Space
+                    </kbd>{" "}
+                    Phát / Dừng
+                  </span>
+                  <span>
+                    <kbd className="px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 font-mono text-[11px]">
+                      ←
+                    </kbd>{" "}
+                    Lùi {seekStep}s
+                  </span>
+                  <span>
+                    <kbd className="px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 font-mono text-[11px]">
+                      →
+                    </kbd>{" "}
+                    Tới {seekStep}s
+                  </span>
+                  <span>
+                    <kbd className="px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 font-mono text-[11px]">
+                      N × 2
+                    </kbd>{" "}
+                    Bài tiếp
+                  </span>
+                </div>
+              </div>
+            </div>
             <button
               type="button"
               onClick={() => setLoop((v) => !v)}
@@ -420,36 +452,6 @@ export default function AudioPlayerPanel() {
             </button>
           </div>
         </div>
-
-        {focusMode && (
-          <div className="rounded-xl bg-amber-50 border border-amber-200 px-3 py-2 text-xs text-amber-800 flex flex-wrap items-center gap-x-4 gap-y-1">
-            <span className="font-semibold">Phím tắt đang bật:</span>
-            <span>
-              <kbd className="px-1.5 py-0.5 rounded bg-white border border-amber-300 font-mono text-[11px]">
-                Space
-              </kbd>{" "}
-              Phát / Tạm dừng
-            </span>
-            <span>
-              <kbd className="px-1.5 py-0.5 rounded bg-white border border-amber-300 font-mono text-[11px]">
-                ←
-              </kbd>{" "}
-              Lùi {seekStep}s
-            </span>
-            <span>
-              <kbd className="px-1.5 py-0.5 rounded bg-white border border-amber-300 font-mono text-[11px]">
-                →
-              </kbd>{" "}
-              Tới {seekStep}s
-            </span>
-            <span>
-              <kbd className="px-1.5 py-0.5 rounded bg-white border border-amber-300 font-mono text-[11px]">
-                N × 2
-              </kbd>{" "}
-              Bài tiếp
-            </span>
-          </div>
-        )}
       </div>
 
       {/* Part Filter + Track List */}
