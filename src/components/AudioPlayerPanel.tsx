@@ -34,8 +34,15 @@ function getPartForTrack(num: number): "1" | "2" | "3" | "4" {
 
 const ALL_TRACKS: TrackInfo[] = Array.from({ length: 54 }, (_, idx) => {
   const num = idx + 1;
-  const track = String(num).padStart(2, "0");
   const part = getPartForTrack(num);
+  let track: string;
+  if (num <= 31) {
+    track = String(num).padStart(2, "0");
+  } else {
+    const startQ = 32 + (num - 32) * 3;
+    const endQ = startQ + 2;
+    track = `${startQ}-${endQ}`;
+  }
   return {
     track,
     part,

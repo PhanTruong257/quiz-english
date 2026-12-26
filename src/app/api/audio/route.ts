@@ -14,7 +14,7 @@ export async function GET(request: NextRequest) {
   const test = searchParams.get("test") ?? "01";
   const track = searchParams.get("track") ?? "01";
 
-  if (!/^(0[1-9]|10)$/.test(test) || !/^(0[1-9]|[1-4][0-9]|5[0-4])$/.test(track)) {
+  if (!/^(0[1-9]|10)$/.test(test) || !/^(\d{2}|\d{2}-\d{2,3})$/.test(track)) {
     return NextResponse.json({ error: "Invalid test or track" }, { status: 400 });
   }
 
