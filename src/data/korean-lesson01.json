@@ -84,13 +84,14 @@
       "section": "Từ vựng & Biểu hiện",
       "title": "Bài 4 (Trang 14): Hoàn thành hội thoại chào hỏi",
       "pattern": "안녕하십니까? / 안녕히 계세요. / 안녕히 가세요.",
-      "note": "Người ở lại chào người đi: '안녕히 가세요'. Người đi chào người ở lại: '안녕히 계세요'.",
+      "note": "Người ở lại chào người đi: '안녕히 가세요'. Người đi chào người ở lại: '안녕히 계세요'. Nếu cả hai cùng rời đi thì cả hai đều nói '안녕히 가세요'.",
       "sentences": [
         { "label": "(1) A", "ko": "안녕하세요?", "roman": "an-nyeong-ha-se-yo", "vi": "Xin chào!" },
         { "label": "(1) B", "ko": "안녕하십니까?", "roman": "an-nyeong-ha-sim-ni-kka", "vi": "Xin chào! (trang trọng)" },
         { "label": "(2) A", "ko": "안녕히 계세요.", "roman": "an-nyeong-hi gye-se-yo", "vi": "Tạm biệt (người ở lại nhé)." },
         { "label": "(2) B", "ko": "안녕히 가세요.", "roman": "an-nyeong-hi ga-se-yo", "vi": "Tạm biệt (đi về bình an nhé)." },
-        { "label": "(3)", "ko": "반갑습니다.", "roman": "ban-gap-seum-ni-da", "vi": "Rất vui được gặp." }
+        { "label": "(3) A", "ko": "안녕히 가세요.", "roman": "an-nyeong-hi ga-se-yo", "vi": "Tạm biệt (bạn về bình an nhé)." },
+        { "label": "(3) B", "ko": "안녕히 가세요.", "roman": "an-nyeong-hi ga-se-yo", "vi": "Tạm biệt (bạn cũng về bình an nhé)." }
       ]
     },
     {
