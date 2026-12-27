@@ -606,11 +606,13 @@ export default function KoreanVocabView() {
             {filteredItems.map((item) => {
               const isActive = activeId === item.id;
               return (
-                <button
+                <div
                   key={item.id}
-                  type="button"
-                  onClick={() => handlePlay(item)}
-                  className={`text-left p-3.5 rounded-2xl border transition-all flex items-start justify-between gap-3 group ${
+                  onClick={() => {
+                    if (window.getSelection()?.toString().trim()) return;
+                    handlePlay(item);
+                  }}
+                  className={`text-left p-3.5 rounded-2xl border transition-all flex items-start justify-between gap-3 group select-text cursor-pointer ${
                     isActive
                       ? "bg-indigo-50 border-indigo-400 ring-2 ring-indigo-200"
                       : "bg-white border-slate-200 hover:border-indigo-300 hover:shadow-sm"
@@ -630,16 +632,22 @@ export default function KoreanVocabView() {
                     </div>
                     <div className="text-[11px] text-slate-400">{item.category}</div>
                   </div>
-                  <span
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      handlePlay(item);
+                    }}
                     className={`p-2 rounded-xl flex-shrink-0 transition ${
                       isActive
                         ? "bg-indigo-600 text-white"
                         : "bg-slate-100 text-slate-500 group-hover:bg-indigo-100 group-hover:text-indigo-600"
                     }`}
+                    title="Nghe phát âm"
                   >
                     <Volume2 className="w-4 h-4" />
-                  </span>
-                </button>
+                  </button>
+                </div>
               );
             })}
           </div>
@@ -704,17 +712,17 @@ export default function KoreanVocabView() {
                     const sId = `${ex.id}-${idx}`;
                     const isPlaying = activeId === sId;
                     return (
-                      <button
+                      <div
                         key={sId}
-                        type="button"
                         onClick={() => {
+                          if (window.getSelection()?.toString().trim()) return;
                           setActiveId(sId);
                           speakKorean(s.ko, rate);
                           setTimeout(() => {
                             setActiveId((prev) => (prev === sId ? null : prev));
                           }, 1200);
                         }}
-                        className={`text-left p-3 rounded-xl border transition flex items-start justify-between gap-3 group ${
+                        className={`text-left p-3 rounded-xl border transition flex items-start justify-between gap-3 group select-text cursor-pointer ${
                           isPlaying
                             ? "bg-indigo-50 border-indigo-400 ring-2 ring-indigo-200"
                             : "bg-slate-50/50 border-slate-200 hover:bg-white hover:border-indigo-300"
@@ -736,16 +744,26 @@ export default function KoreanVocabView() {
                             {s.vi}
                           </div>
                         </div>
-                        <span
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setActiveId(sId);
+                            speakKorean(s.ko, rate);
+                            setTimeout(() => {
+                              setActiveId((prev) => (prev === sId ? null : prev));
+                            }, 1200);
+                          }}
                           className={`p-2 rounded-lg flex-shrink-0 transition ${
                             isPlaying
                               ? "bg-indigo-600 text-white"
                               : "bg-white text-slate-500 border border-slate-200 group-hover:bg-indigo-100 group-hover:text-indigo-600"
                           }`}
+                          title="Nghe phát âm"
                         >
                           <Volume2 className="w-4 h-4" />
-                        </span>
-                      </button>
+                        </button>
+                      </div>
                     );
                   })}
                 </div>
