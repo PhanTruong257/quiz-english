@@ -70,7 +70,6 @@ export default function AudioPlayerPanel() {
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const folderInputRef = useRef<HTMLInputElement | null>(null);
-  const lastNTimeRef = useRef<number>(0);
   const trackListRef = useRef<HTMLDivElement | null>(null);
   const trackRefs = useRef<Record<string, HTMLButtonElement | null>>({});
 
@@ -151,17 +150,11 @@ export default function AudioPlayerPanel() {
         if (!audio) return;
         audio.currentTime = Math.min(audio.duration || 0, audio.currentTime + seekStep);
         if (audio.paused) audio.play().catch(() => {});
-      } else if (e.code === "KeyN") {
-        const now = Date.now();
-        if (now - lastNTimeRef.current <= 450) {
-          e.preventDefault();
-          lastNTimeRef.current = 0;
-          const idx = filteredTracks.findIndex((t) => t.track === currentTrack);
-          if (idx !== -1 && idx + 1 < filteredTracks.length) {
-            handleSelectTrack(filteredTracks[idx + 1].track);
-          }
-        } else {
-          lastNTimeRef.current = now;
+      } else if (e.code === "KeyN" && !e.ctrlKey && !e.metaKey && !e.altKey && !e.repeat) {
+        e.preventDefault();
+        const idx = filteredTracks.findIndex((t) => t.track === currentTrack);
+        if (idx !== -1 && idx + 1 < filteredTracks.length) {
+          handleSelectTrack(filteredTracks[idx + 1].track);
         }
       }
     };
@@ -420,7 +413,7 @@ export default function AudioPlayerPanel() {
                   </span>
                   <span>
                     <kbd className="px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 font-mono text-[11px]">
-                      N × 2
+                      N
                     </kbd>{" "}
                     Bài tiếp
                   </span>
