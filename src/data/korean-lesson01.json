@@ -99,7 +99,7 @@
       "section": "Ngữ pháp",
       "title": "Ngữ pháp 입니다 — Bài 1 (Trang 15): Giới thiệu nghề nghiệp",
       "pattern": "저는 [Nghề nghiệp]입니다.",
-      "note": "'입니다' nghĩa là 'là...', đứng cuối câu trần thuật lịch sự.",
+      "note": "Cấu trúc: [Chủ ngữ + 는/은] đứng đầu câu + [Danh từ] đứng ngay trước '입니다' (viết liền, vd: 의사입니다). '저는' = Tôi (có thể lược bỏ khi đã rõ ngữ cảnh).",
       "sentences": [
         { "label": "<Mẫu>", "ko": "저는 의사입니다.", "roman": "jeo-neun ui-sa-im-ni-da", "vi": "Tôi là bác sĩ." },
         { "label": "(1)", "ko": "저는 학생입니다.", "roman": "jeo-neun hak-saeng-im-ni-da", "vi": "Tôi là học sinh / sinh viên." },
@@ -113,7 +113,7 @@
       "section": "Ngữ pháp",
       "title": "Ngữ pháp 입니다 — Bài 2 (Trang 15): Giới thiệu tên",
       "pattern": "제 이름은 [Tên]입니다.",
-      "note": "'제 이름은' nghĩa là 'Tên của tôi là...'.",
+      "note": "Cấu trúc: [제 이름은] (Tên của tôi) đứng đầu câu + [Tên] đứng ngay trước '입니다' (viết liền, vd: 남입니다). Lưu ý: '이름' có phụ âm cuối ㅁ nên đi với '은' → '이름은'.",
       "sentences": [
         { "label": "<Mẫu>", "ko": "제 이름은 남입니다.", "roman": "je i-reu-meun nam-im-ni-da", "vi": "Tên tôi là Nam." },
         { "label": "(1)", "ko": "제 이름은 조민재입니다.", "roman": "je i-reu-meun jo-min-jae-im-ni-da", "vi": "Tên tôi là Jo Min-jae." },
@@ -127,7 +127,7 @@
       "section": "Ngữ pháp",
       "title": "Ngữ pháp 입니까? — Bài 1 (Trang 16): Hỏi quốc tịch",
       "pattern": "[Tên nước] 사람입니까?",
-      "note": "'입니까?' là dạng câu hỏi của '입니다' (Có phải là ... không?).",
+      "note": "'입니까?' là dạng câu hỏi của '입니다' (Có phải là... không?), gắn liền sau danh từ (vd: 사람입니까?). Khi hỏi có thể thêm chủ ngữ (vd: 베트남 사람입니까?).",
       "sentences": [
         { "label": "<Mẫu>", "ko": "미국 사람입니까?", "roman": "mi-guk sa-ram-im-ni-kka", "vi": "Bạn là người Mỹ phải không?" },
         { "label": "(1)", "ko": "일본 사람입니까?", "roman": "il-bon sa-ram-im-ni-kka", "vi": "Bạn là người Nhật phải không?" },
@@ -141,7 +141,7 @@
       "section": "Ngữ pháp",
       "title": "Ngữ pháp 입니까? — Bài 2 (Trang 16): Hỏi đáp nghề nghiệp",
       "pattern": "A: [Nghề nghiệp]입니까?  /  B: 네, [Nghề nghiệp]입니다.",
-      "note": "Trả lời khẳng định dùng '네, ...입니다.' (Vâng, là...).",
+      "note": "Danh từ chỉ nghề nghiệp đứng ngay trước '입니까?' (câu hỏi) hoặc '입니다.' (câu trả lời). Chủ ngữ (저는/선생님은...) thường được lược bỏ khi hai người đang nói trực tiếp với nhau.",
       "sentences": [
         { "label": "<Mẫu>", "ko": "의사입니까? 네, 의사입니다.", "roman": "ui-sa-im-ni-kka? ne, ui-sa-im-ni-da", "vi": "Bạn là bác sĩ phải không? Vâng, tôi là bác sĩ." },
         { "label": "(1)", "ko": "학생입니까? 네, 학생입니다.", "roman": "hak-saeng-im-ni-kka? ne, hak-saeng-im-ni-da", "vi": "Bạn là học sinh phải không? Vâng, tôi là học sinh." },
@@ -155,7 +155,7 @@
       "section": "Ngữ pháp",
       "title": "Ngữ pháp 은/는 — Bài 1 & 2 (Trang 17): Tiểu từ chủ ngữ",
       "pattern": "Danh từ có phụ âm cuối + 은  |  Không có phụ âm cuối + 는",
-      "note": "Ví dụ: 이름, 사람 (có ㅁ) → 이름은, 사람은 | 저, 씨 (không có patchim) → 저는, 씨는.",
+      "note": "Tiểu từ '은/는' gắn liền sau danh từ đứng đầu câu để đánh dấu chủ ngữ: có phụ âm cuối (patchim) + 은 (이름은, 사람은); không có phụ âm cuối + 는 (저는, 씨는). Lưu ý '씨' (bạn/anh/chị) đứng sau tên và có dấu cách (vd: 완 씨는).",
       "sentences": [
         { "label": "Bài 1 (1)", "ko": "저는 학생입니다.", "roman": "jeo-neun hak-saeng-im-ni-da", "vi": "Tôi là học sinh." },
         { "label": "Bài 1 (2)", "ko": "완 씨는 공무원입니다.", "roman": "wan ssi-neun gong-mu-won-im-ni-da", "vi": "Anh Wan là công chức." },
