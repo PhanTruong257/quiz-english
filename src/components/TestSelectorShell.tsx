@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { BookOpen, CheckCircle2, GraduationCap, Headphones, Languages, Layers, PanelLeftClose, PanelLeftOpen } from "lucide-react";
 import AudioPlayerPanel from "@/components/AudioPlayerPanel";
 import VocabQuizApp from "@/components/VocabQuizApp";
@@ -22,10 +23,11 @@ interface Props {
   tests: TestDatasetEntry[];
   grammar?: GrammarDataset;
   knownWords?: KnownWordsDataset;
+  initialLanguageMode?: "en" | "ko";
 }
 
-export default function TestSelectorShell({ tests, grammar, knownWords }: Props) {
-  const [languageMode, setLanguageMode] = useState<"en" | "ko">("en");
+export default function TestSelectorShell({ tests, grammar, knownWords, initialLanguageMode = "en" }: Props) {
+  const languageMode = initialLanguageMode;
   const [koSection, setKoSection] = useState<"hangul" | "lesson01">("lesson01");
   const [selectedId, setSelectedId] = useState<string>(tests[0]?.id ?? "");
   const [sidebarOpen, setSidebarOpen] = useState<boolean>(true);
@@ -67,28 +69,26 @@ export default function TestSelectorShell({ tests, grammar, knownWords }: Props)
 
         {/* Language Mode Switcher */}
         <div className="grid grid-cols-2 gap-1.5 rounded-xl bg-slate-100 p-1 mb-4">
-          <button
-            type="button"
-            onClick={() => setLanguageMode("en")}
-            className={`rounded-lg py-1.5 text-xs font-bold transition ${
+          <Link
+            href="/english"
+            className={`rounded-lg py-1.5 text-xs font-bold text-center transition ${
               languageMode === "en"
                 ? "bg-white text-indigo-700 shadow-sm"
                 : "text-slate-600 hover:text-slate-900"
             }`}
           >
             🇬🇧 Tiếng Anh
-          </button>
-          <button
-            type="button"
-            onClick={() => setLanguageMode("ko")}
-            className={`rounded-lg py-1.5 text-xs font-bold transition ${
+          </Link>
+          <Link
+            href="/korean"
+            className={`rounded-lg py-1.5 text-xs font-bold text-center transition ${
               languageMode === "ko"
                 ? "bg-white text-indigo-700 shadow-sm"
                 : "text-slate-600 hover:text-slate-900"
             }`}
           >
             🇰🇷 Tiếng Hàn
-          </button>
+          </Link>
         </div>
 
         <nav className="flex lg:flex-col gap-2 overflow-x-auto lg:overflow-visible">
