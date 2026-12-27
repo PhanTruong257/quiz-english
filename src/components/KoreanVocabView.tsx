@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useCallback, useEffect, useMemo, useState } from "react";
-import { BookOpen, CheckCircle2, Delete, Keyboard, RotateCcw, Search, Sparkles, Volume2, X, XCircle } from "lucide-react";
+import { BookOpen, CheckCircle2, Delete, GraduationCap, Keyboard, RotateCcw, Search, Sparkles, Volume2, X, XCircle } from "lucide-react";
 import lesson01Data from "@/data/korean-lesson01.json";
 
 export interface KoreanVocabItem {
@@ -12,7 +12,28 @@ export interface KoreanVocabItem {
   category: string;
 }
 
+export interface KoreanExerciseSentence {
+  label: string;
+  ko: string;
+  roman: string;
+  vi: string;
+}
+
+export interface KoreanExerciseGroup {
+  id: string;
+  section: string;
+  title: string;
+  pattern: string;
+  note: string;
+  sentences: KoreanExerciseSentence[];
+}
+
 const ITEMS: KoreanVocabItem[] = lesson01Data.items;
+const EXERCISES: KoreanExerciseGroup[] = lesson01Data.exercises ?? [];
+const EXERCISE_SECTIONS = [
+  "Tất cả",
+  ...Array.from(new Set(EXERCISES.map((ex) => ex.section))),
+];
 
 const CATEGORIES = [
   "Tất cả",
@@ -240,8 +261,9 @@ const HANGUL_ROWS: Array<Array<{ base: string; shift?: string }>> = [
 ];
 
 export default function KoreanVocabView() {
-  const [subTab, setSubTab] = useState<"vocab" | "quiz">("vocab");
+  const [subTab, setSubTab] = useState<"vocab" | "grammar" | "quiz">("vocab");
   const [category, setCategory] = useState<string>("Tất cả");
+  const [exSection, setExSection] = useState<string>("Tất cả");
   const [search, setSearch] = useState<string>("");
   const [showKeyboard, setShowKeyboard] = useState<boolean>(false);
   const [shiftOn, setShiftOn] = useState<boolean>(false);
@@ -377,6 +399,18 @@ export default function KoreanVocabView() {
             >
               <BookOpen className="w-3.5 h-3.5" />
               Bảng từ ({ITEMS.length})
+            </button>
+            <button
+              type="button"
+              onClick={() => setSubTab("grammar")}
+              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition ${
+                subTab === "grammar"
+                  ? "bg-white text-indigo-700 shadow-sm"
+                  : "text-slate-600 hover:text-slate-900"
+              }`}
+            >
+              <GraduationCap className="w-3.5 h-3.5" />
+              Ngữ pháp &amp; Bài tập ({EXERCISES.length})
             </button>
             <button
               type="button"
@@ -608,6 +642,115 @@ export default function KoreanVocabView() {
                 </button>
               );
             })}
+          </div>
+        </div>
+      ) : subTab === "grammar" ? (
+        /* GRAMMAR & WORKBOOK EXERCISES VIEW */
+        <div className="space-y-4">
+          <div className="flex flex-wrap gap-1.5">
+            {EXERCISE_SECTIONS.map((sec) => {
+              const count =
+                sec === "Tất cả"
+                  ? EXERCISES.length
+                  : EXERCISES.filter((e) => e.section === sec).length;
+              const active = exSection === sec;
+              return (
+                <button
+                  key={sec}
+                  type="button"
+                  onClick={() => setExSection(sec)}
+                  className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition border ${
+                    active
+                      ? "bg-indigo-600 text-white border-indigo-600 shadow-sm"
+                      : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
+                  }`}
+                >
+                  {sec} ({count})
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="space-y-4">
+            {EXERCISES.filter(
+              (ex) => exSection === "Tất cả" || ex.section === exSection
+            ).map((ex) => (
+              <div
+                key={ex.id}
+                className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm space-y-3"
+              >
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-100">
+                  <div>
+                    <span className="inline-block text-[11px] font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 mb-1">
+                      {ex.section}
+                    </span>
+                    <h2 className="text-base font-bold text-slate-900">
+                      {ex.title}
+                    </h2>
+                  </div>
+                  <div className="text-xs font-mono font-semibold bg-amber-50 text-amber-800 border border-amber-200 px-3 py-1.5 rounded-xl">
+                    {ex.pattern}
+                  </div>
+                </div>
+
+                {ex.note && (
+                  <p className="text-xs text-slate-600 bg-slate-50 px-3 py-2 rounded-xl border border-slate-100">
+                    💡 {ex.note}
+                  </p>
+                )}
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+                  {ex.sentences.map((s, idx) => {
+                    const sId = `${ex.id}-${idx}`;
+                    const isPlaying = activeId === sId;
+                    return (
+                      <button
+                        key={sId}
+                        type="button"
+                        onClick={() => {
+                          setActiveId(sId);
+                          speakKorean(s.ko, rate);
+                          setTimeout(() => {
+                            setActiveId((prev) => (prev === sId ? null : prev));
+                          }, 1200);
+                        }}
+                        className={`text-left p-3 rounded-xl border transition flex items-start justify-between gap-3 group ${
+                          isPlaying
+                            ? "bg-indigo-50 border-indigo-400 ring-2 ring-indigo-200"
+                            : "bg-slate-50/50 border-slate-200 hover:bg-white hover:border-indigo-300"
+                        }`}
+                      >
+                        <div className="min-w-0 space-y-1">
+                          <div className="flex items-center gap-2 flex-wrap">
+                            <span className="text-[11px] font-bold px-1.5 py-0.5 rounded bg-slate-200/80 text-slate-700">
+                              {s.label}
+                            </span>
+                            <span className="text-sm sm:text-base font-bold text-slate-900">
+                              {s.ko}
+                            </span>
+                          </div>
+                          <div className="text-xs font-mono text-indigo-600">
+                            [{s.roman}]
+                          </div>
+                          <div className="text-xs sm:text-sm text-slate-700">
+                            {s.vi}
+                          </div>
+                        </div>
+                        <span
+                          className={`p-2 rounded-lg flex-shrink-0 transition ${
+                            isPlaying
+                              ? "bg-indigo-600 text-white"
+                              : "bg-white text-slate-500 border border-slate-200 group-hover:bg-indigo-100 group-hover:text-indigo-600"
+                          }`}
+                        >
+                          <Volume2 className="w-4 h-4" />
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       ) : (

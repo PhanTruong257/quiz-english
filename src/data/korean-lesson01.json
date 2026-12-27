@@ -63,5 +63,124 @@
     { "id": "k1-56", "ko": "한국어", "roman": "han-gu-geo", "vi": "tiếng Hàn", "category": "Từ mới khác" },
     { "id": "k1-57", "ko": "한국어과", "roman": "han-gu-geo-kwa", "vi": "khoa Hàn ngữ", "category": "Từ mới khác" },
     { "id": "k1-58", "ko": "한국어 선생님", "roman": "han-gu-geo seon-saeng-nim", "vi": "giáo viên tiếng Hàn", "category": "Từ mới khác" }
+  ],
+  "exercises": [
+    {
+      "id": "ex-vocab-3",
+      "section": "Từ vựng & Biểu hiện",
+      "title": "Bài 3 (Trang 14): Viết câu giới thiệu quốc tịch",
+      "pattern": "[Tên nước] + 사람입니다.",
+      "note": "Ghép tên quốc gia với '사람입니다' (là người ...).",
+      "sentences": [
+        { "label": "<Mẫu>", "ko": "미국 사람입니다.", "roman": "mi-guk sa-ram-im-ni-da", "vi": "Là người Mỹ." },
+        { "label": "(1)", "ko": "일본 사람입니다.", "roman": "il-bon sa-ram-im-ni-da", "vi": "Là người Nhật Bản." },
+        { "label": "(2)", "ko": "중국 사람입니다.", "roman": "jung-guk sa-ram-im-ni-da", "vi": "Là người Trung Quốc." },
+        { "label": "(3)", "ko": "베트남 사람입니다.", "roman": "be-teu-nam sa-ram-im-ni-da", "vi": "Là người Việt Nam." },
+        { "label": "(4)", "ko": "한국 사람입니다.", "roman": "han-guk sa-ram-im-ni-da", "vi": "Là người Hàn Quốc." }
+      ]
+    },
+    {
+      "id": "ex-vocab-4",
+      "section": "Từ vựng & Biểu hiện",
+      "title": "Bài 4 (Trang 14): Hoàn thành hội thoại chào hỏi",
+      "pattern": "안녕하십니까? / 안녕히 계세요. / 안녕히 가세요.",
+      "note": "Người ở lại chào người đi: '안녕히 가세요'. Người đi chào người ở lại: '안녕히 계세요'.",
+      "sentences": [
+        { "label": "(1) A", "ko": "안녕하세요?", "roman": "an-nyeong-ha-se-yo", "vi": "Xin chào!" },
+        { "label": "(1) B", "ko": "안녕하십니까?", "roman": "an-nyeong-ha-sim-ni-kka", "vi": "Xin chào! (trang trọng)" },
+        { "label": "(2) A", "ko": "안녕히 계세요.", "roman": "an-nyeong-hi gye-se-yo", "vi": "Tạm biệt (người ở lại nhé)." },
+        { "label": "(2) B", "ko": "안녕히 가세요.", "roman": "an-nyeong-hi ga-se-yo", "vi": "Tạm biệt (đi về bình an nhé)." },
+        { "label": "(3)", "ko": "반갑습니다.", "roman": "ban-gap-seum-ni-da", "vi": "Rất vui được gặp." }
+      ]
+    },
+    {
+      "id": "ex-grammar-imnida-1",
+      "section": "Ngữ pháp",
+      "title": "Ngữ pháp 입니다 — Bài 1 (Trang 15): Giới thiệu nghề nghiệp",
+      "pattern": "저는 [Nghề nghiệp]입니다.",
+      "note": "'입니다' nghĩa là 'là...', đứng cuối câu trần thuật lịch sự.",
+      "sentences": [
+        { "label": "<Mẫu>", "ko": "저는 의사입니다.", "roman": "jeo-neun ui-sa-im-ni-da", "vi": "Tôi là bác sĩ." },
+        { "label": "(1)", "ko": "저는 학생입니다.", "roman": "jeo-neun hak-saeng-im-ni-da", "vi": "Tôi là học sinh / sinh viên." },
+        { "label": "(2)", "ko": "저는 관광 가이드입니다.", "roman": "jeo-neun gwan-gwang ga-i-deu-im-ni-da", "vi": "Tôi là hướng dẫn viên du lịch." },
+        { "label": "(3)", "ko": "저는 회사원입니다.", "roman": "jeo-neun hoe-sa-won-im-ni-da", "vi": "Tôi là nhân viên công ty." },
+        { "label": "(4)", "ko": "저는 선생님입니다.", "roman": "jeo-neun seon-saeng-nim-im-ni-da", "vi": "Tôi là giáo viên." }
+      ]
+    },
+    {
+      "id": "ex-grammar-imnida-2",
+      "section": "Ngữ pháp",
+      "title": "Ngữ pháp 입니다 — Bài 2 (Trang 15): Giới thiệu tên",
+      "pattern": "제 이름은 [Tên]입니다.",
+      "note": "'제 이름은' nghĩa là 'Tên của tôi là...'.",
+      "sentences": [
+        { "label": "<Mẫu>", "ko": "제 이름은 남입니다.", "roman": "je i-reu-meun nam-im-ni-da", "vi": "Tên tôi là Nam." },
+        { "label": "(1)", "ko": "제 이름은 조민재입니다.", "roman": "je i-reu-meun jo-min-jae-im-ni-da", "vi": "Tên tôi là Jo Min-jae." },
+        { "label": "(2)", "ko": "제 이름은 디엠입니다.", "roman": "je i-reu-meun di-em-im-ni-da", "vi": "Tên tôi là Diễm." },
+        { "label": "(3)", "ko": "제 이름은 한지원입니다.", "roman": "je i-reu-meun han-ji-won-im-ni-da", "vi": "Tên tôi là Han Ji-won." },
+        { "label": "(4)", "ko": "제 이름은 풍입니다.", "roman": "je i-reu-meun pung-im-ni-da", "vi": "Tên tôi là Phong." }
+      ]
+    },
+    {
+      "id": "ex-grammar-imnikka-1",
+      "section": "Ngữ pháp",
+      "title": "Ngữ pháp 입니까? — Bài 1 (Trang 16): Hỏi quốc tịch",
+      "pattern": "[Tên nước] 사람입니까?",
+      "note": "'입니까?' là dạng câu hỏi của '입니다' (Có phải là ... không?).",
+      "sentences": [
+        { "label": "<Mẫu>", "ko": "미국 사람입니까?", "roman": "mi-guk sa-ram-im-ni-kka", "vi": "Bạn là người Mỹ phải không?" },
+        { "label": "(1)", "ko": "일본 사람입니까?", "roman": "il-bon sa-ram-im-ni-kka", "vi": "Bạn là người Nhật phải không?" },
+        { "label": "(2)", "ko": "중국 사람입니까?", "roman": "jung-guk sa-ram-im-ni-kka", "vi": "Bạn là người Trung Quốc phải không?" },
+        { "label": "(3)", "ko": "베트남 사람입니까?", "roman": "be-teu-nam sa-ram-im-ni-kka", "vi": "Bạn là người Việt Nam phải không?" },
+        { "label": "(4)", "ko": "한국 사람입니까?", "roman": "han-guk sa-ram-im-ni-kka", "vi": "Bạn là người Hàn Quốc phải không?" }
+      ]
+    },
+    {
+      "id": "ex-grammar-imnikka-2",
+      "section": "Ngữ pháp",
+      "title": "Ngữ pháp 입니까? — Bài 2 (Trang 16): Hỏi đáp nghề nghiệp",
+      "pattern": "A: [Nghề nghiệp]입니까?  /  B: 네, [Nghề nghiệp]입니다.",
+      "note": "Trả lời khẳng định dùng '네, ...입니다.' (Vâng, là...).",
+      "sentences": [
+        { "label": "<Mẫu>", "ko": "의사입니까? 네, 의사입니다.", "roman": "ui-sa-im-ni-kka? ne, ui-sa-im-ni-da", "vi": "Bạn là bác sĩ phải không? Vâng, tôi là bác sĩ." },
+        { "label": "(1)", "ko": "학생입니까? 네, 학생입니다.", "roman": "hak-saeng-im-ni-kka? ne, hak-saeng-im-ni-da", "vi": "Bạn là học sinh phải không? Vâng, tôi là học sinh." },
+        { "label": "(2)", "ko": "주부입니까? 네, 주부입니다.", "roman": "ju-bu-im-ni-kka? ne, ju-bu-im-ni-da", "vi": "Chị là nội trợ phải không? Vâng, tôi là nội trợ." },
+        { "label": "(3)", "ko": "회사원입니까? 네, 회사원입니다.", "roman": "hoe-sa-won-im-ni-kka? ne, hoe-sa-won-im-ni-da", "vi": "Anh là nhân viên công ty phải không? Vâng, tôi là nhân viên công ty." },
+        { "label": "(4)", "ko": "선생님입니까? 네, 선생님입니다.", "roman": "seon-saeng-nim-im-ni-kka? ne, seon-saeng-nim-im-ni-da", "vi": "Thầy/cô là giáo viên phải không? Vâng, tôi là giáo viên." }
+      ]
+    },
+    {
+      "id": "ex-grammar-eunneun",
+      "section": "Ngữ pháp",
+      "title": "Ngữ pháp 은/는 — Bài 1 & 2 (Trang 17): Tiểu từ chủ ngữ",
+      "pattern": "Danh từ có phụ âm cuối + 은  |  Không có phụ âm cuối + 는",
+      "note": "Ví dụ: 이름, 사람 (có ㅁ) → 이름은, 사람은 | 저, 씨 (không có patchim) → 저는, 씨는.",
+      "sentences": [
+        { "label": "Bài 1 (1)", "ko": "저는 학생입니다.", "roman": "jeo-neun hak-saeng-im-ni-da", "vi": "Tôi là học sinh." },
+        { "label": "Bài 1 (2)", "ko": "완 씨는 공무원입니다.", "roman": "wan ssi-neun gong-mu-won-im-ni-da", "vi": "Anh Wan là công chức." },
+        { "label": "Bài 1 (3)", "ko": "제 이름은 김민준입니다.", "roman": "je i-reu-meun gim-min-jun-im-ni-da", "vi": "Tên tôi là Kim Min-jun." },
+        { "label": "Bài 1 (4)", "ko": "잔반두 씨는 주부입니다.", "roman": "jan-ban-du ssi-neun ju-bu-im-ni-da", "vi": "Chị Trần Văn Tú là nội trợ." },
+        { "label": "Bài 1 (5)", "ko": "이 사람은 풍 씨입니다.", "roman": "i sa-ra-meun pung ssi-im-ni-da", "vi": "Người này là anh Phong." },
+        { "label": "Bài 2 (2)", "ko": "반 씨는 회사원입니다.", "roman": "ban ssi-neun hoe-sa-won-im-ni-da", "vi": "Anh Văn là nhân viên công ty." },
+        { "label": "Bài 2 (3)", "ko": "이 사람은 한국어 선생님입니다.", "roman": "i sa-ra-meun han-gu-geo seon-saeng-nim-im-ni-da", "vi": "Người này là giáo viên tiếng Hàn." },
+        { "label": "Bài 2 (4)", "ko": "최정우 씨는 학생입니다.", "roman": "choe-jeong-u ssi-neun hak-saeng-im-ni-da", "vi": "Bạn Choi Jeong-woo là học sinh." },
+        { "label": "Bài 2 (5)", "ko": "저는 베트남 사람입니다.", "roman": "jeo-neun be-teu-nam sa-ram-im-ni-da", "vi": "Tôi là người Việt Nam." },
+        { "label": "Bài 2 (6)", "ko": "이 사람은 뚜안입니다.", "roman": "i sa-ra-meun ttu-an-im-ni-da", "vi": "Người này là Tuấn." }
+      ]
+    },
+    {
+      "id": "ex-reading-1-4",
+      "section": "Đọc hiểu",
+      "title": "Phần Đọc — Bài 1–4 (Trang 18–20): Hội thoại & Đoạn văn",
+      "pattern": "아니요, [Danh từ]입니다.",
+      "note": "Luyện nghe và đọc các câu hội thoại ngắn trong phần Đọc hiểu Bài 01.",
+      "sentences": [
+        { "label": "Bài 1 (1)", "ko": "뚜안 씨는 학생입니까? 네, 학생입니다.", "roman": "ttu-an ssi-neun hak-saeng-im-ni-kka? ne, hak-saeng-im-ni-da", "vi": "Tuấn là học sinh phải không? Vâng, là học sinh." },
+        { "label": "Bài 1 (2)", "ko": "이 사람은 루이엔 씨입니까? 아니요, 흐엉 씨입니다.", "roman": "i sa-ra-meun ru-i-en ssi-im-ni-kka? a-ni-yo, heu-eong ssi-im-ni-da", "vi": "Người này là Luyến phải không? Không, là Hương." },
+        { "label": "Bài 1 (4)", "ko": "마이클 씨는 미국 사람입니까? 아니요, 호주 사람입니다.", "roman": "ma-i-keul ssi-neun mi-guk sa-ram-im-ni-kka? a-ni-yo, ho-ju sa-ram-im-ni-da", "vi": "Michael là người Mỹ phải không? Không, là người Úc." },
+        { "label": "Bài 2 (1)", "ko": "처음 뵙겠습니다. 반갑습니다.", "roman": "cheo-eum boep-get-seum-ni-da. ban-gap-seum-ni-da", "vi": "Rất hân hạnh được gặp. Rất vui được gặp." },
+        { "label": "Bài 4", "ko": "안녕하세요? 제 이름은 리양입니다. 중국 사람입니다. 저는 공무원입니다.", "roman": "an-nyeong-ha-se-yo? je i-reu-meun ri-yang-im-ni-da. jung-guk sa-ram-im-ni-da. jeo-neun gong-mu-won-im-ni-da", "vi": "Xin chào? Tên tôi là Lý Dương. Tôi là người Trung Quốc. Tôi là công chức." }
+      ]
+    }
   ]
 }
