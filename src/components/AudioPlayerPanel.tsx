@@ -25,6 +25,14 @@ interface TrackInfo {
   label: string;
 }
 
+interface TrackTranscript {
+  track: string;
+  header: string;
+  part: "1" | "2" | "3" | "4";
+  answers: Record<string, string>;
+  lines: string[];
+}
+
 function getPartForTrack(num: number): "1" | "2" | "3" | "4" {
   if (num <= 6) return "1";
   if (num <= 31) return "2";
@@ -55,15 +63,19 @@ const TESTS = Array.from({ length: 10 }, (_, idx) =>
 );
 
 export default function AudioPlayerPanel() {
-  const [selectedTest, setSelectedTest] = useState<string>("02");
+  const [selectedTest, setSelectedTest] = useState<string>("05");
   const [partFilter, setPartFilter] = useState<PartFilter>("ALL");
   const [currentTrack, setCurrentTrack] = useState<string>("01");
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [playbackRate, setPlaybackRate] = useState<number>(1);
   const [seekStep, setSeekStep] = useState<number>(3);
   const [focusMode, setFocusMode] = useState<boolean>(true);
-  const [showPdf, setShowPdf] = useState<boolean>(false);
+  const [showPanel, setShowPanel] = useState<boolean>(true);
+  const [panelTab, setPanelTab] = useState<"script" | "pdf">("script");
+  const [revealScript, setRevealScript] = useState<boolean>(true);
+  const [showAnswers, setShowAnswers] = useState<boolean>(false);
   const [pdfType, setPdfType] = useState<"transcript_vi" | "listening">("transcript_vi");
+  const [transcripts, setTranscripts] = useState<Record<string, TrackTranscript>>({});
   const [loop, setLoop] = useState<boolean>(false);
   const [autoNext, setAutoNext] = useState<boolean>(false);
   const [localFiles, setLocalFiles] = useState<Record<string, string>>({});
@@ -88,6 +100,23 @@ export default function AudioPlayerPanel() {
     if (localFiles[localKey]) return localFiles[localKey];
     return `/api/audio?test=${selectedTest}&track=${currentTrack}`;
   }, [selectedTest, currentTrack, localFiles]);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch(`/transcripts/test-${selectedTest}.json`)
+      .then((res) => (res.ok ? res.json() : {}))
+      .then((data) => {
+        if (!cancelled) setTranscripts(data || {});
+      })
+      .catch(() => {
+        if (!cancelled) setTranscripts({});
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [selectedTest]);
+
+  const currentTranscript = transcripts[currentTrack];
 
   useEffect(() => {
     if (audioRef.current) {
@@ -221,7 +250,7 @@ export default function AudioPlayerPanel() {
   };
 
   return (
-    <div className={`${showPdf ? "max-w-7xl" : "max-w-5xl"} mx-auto p-4 sm:p-5 space-y-4`}>
+    <div className={`${showPanel ? "max-w-7xl" : "max-w-5xl"} mx-auto p-4 sm:p-5 space-y-4`}>
       <input
         ref={folderInputRef}
         type="file"
@@ -232,8 +261,8 @@ export default function AudioPlayerPanel() {
         className="hidden"
       />
 
-      <div className={`grid gap-5 ${showPdf ? "grid-cols-1 xl:grid-cols-2 items-start" : "grid-cols-1"}`}>
-        <div className="space-y-4">
+      <div className={`grid gap-5 ${showPanel ? "grid-cols-1 xl:grid-cols-12 items-start" : "grid-cols-1"}`}>
+        <div className={`space-y-4 ${showPanel ? "xl:col-span-6" : ""}`}>
 
       {/* Player Card */}
       <div className="bg-white rounded-2xl border border-indigo-200 p-4 sm:p-5 shadow-sm space-y-4">
@@ -277,15 +306,15 @@ export default function AudioPlayerPanel() {
 
             <button
               type="button"
-              onClick={() => setShowPdf((v) => !v)}
+              onClick={() => setShowPanel((v) => !v)}
               className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition ${
-                showPdf
+                showPanel
                   ? "bg-indigo-50 text-indigo-700 border-indigo-200"
                   : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
               }`}
             >
-              {showPdf ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
-              {showPdf ? "Ẩn PDF" : "Hiện PDF"}
+              {showPanel ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
+              {showPanel ? "Ẩn Script" : "Hiện Script"}
             </button>
 
             <div className="h-5 w-px bg-slate-200 mx-0.5 hidden sm:block" />
@@ -502,46 +531,215 @@ export default function AudioPlayerPanel() {
       </div>
         </div>
 
-        {showPdf && (
-          <div className="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden xl:sticky xl:top-4 flex flex-col h-[75vh] xl:h-[calc(100vh-7rem)]">
-            <div className="flex items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 bg-slate-50">
-              <div className="flex items-center gap-2 text-xs font-bold text-slate-700">
-                <FileText className="w-4 h-4 text-indigo-600" />
-                <span>Test {selectedTest}</span>
-              </div>
+        {showPanel && (
+          <div className="xl:col-span-6 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden xl:sticky xl:top-4 flex flex-col h-[75vh] xl:h-[calc(100vh-7rem)]">
+            <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 bg-slate-50">
               <div className="flex items-center gap-1.5">
                 <button
                   type="button"
-                  onClick={() => setPdfType("transcript_vi")}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
-                    pdfType === "transcript_vi"
-                      ? "bg-indigo-600 text-white"
+                  onClick={() => setPanelTab("script")}
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
+                    panelTab === "script"
+                      ? "bg-indigo-600 text-white shadow-sm"
                       : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
                   }`}
                 >
-                  Transcript_VI.pdf
+                  <FileText className="w-3.5 h-3.5" />
+                  Script Song Ngữ
                 </button>
                 <button
                   type="button"
-                  onClick={() => setPdfType("listening")}
+                  onClick={() => setPanelTab("pdf")}
                   className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
-                    pdfType === "listening"
-                      ? "bg-indigo-600 text-white"
+                    panelTab === "pdf"
+                      ? "bg-indigo-600 text-white shadow-sm"
                       : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
                   }`}
                 >
-                  Listening.pdf
+                  PDF gốc
                 </button>
               </div>
+
+              {panelTab === "script" ? (
+                <div className="flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setRevealScript((v) => !v)}
+                    className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition ${
+                      revealScript
+                        ? "bg-white text-slate-700 border-slate-200 hover:bg-slate-100"
+                        : "bg-amber-50 text-amber-700 border-amber-300"
+                    }`}
+                  >
+                    {revealScript ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
+                    {revealScript ? "Che chữ" : "Hiện chữ"}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setShowAnswers((v) => !v)}
+                    className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition ${
+                      showAnswers
+                        ? "bg-emerald-600 text-white border-emerald-600"
+                        : "bg-white text-slate-700 border-slate-200 hover:bg-slate-100"
+                    }`}
+                  >
+                    {showAnswers ? "Ẩn đáp án" : "Hiện đáp án"}
+                  </button>
+                </div>
+              ) : (
+                <div className="flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setPdfType("transcript_vi")}
+                    className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold transition ${
+                      pdfType === "transcript_vi"
+                        ? "bg-indigo-600 text-white"
+                        : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
+                    }`}
+                  >
+                    Transcript_VI.pdf
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setPdfType("listening")}
+                    className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold transition ${
+                      pdfType === "listening"
+                        ? "bg-indigo-600 text-white"
+                        : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
+                    }`}
+                  >
+                    Listening.pdf
+                  </button>
+                </div>
+              )}
             </div>
-            <iframe
-              key={`${selectedTest}-${pdfType}`}
-              src={`/pdf/test-${selectedTest}/${
-                pdfType === "transcript_vi" ? "Transcript_VI.pdf" : "Listening.pdf"
-              }`}
-              className="w-full flex-1 border-0"
-              title={`Test ${selectedTest} ${pdfType}`}
-            />
+
+            {panelTab === "script" ? (
+              <div className="flex-1 overflow-y-auto p-4 sm:p-5 space-y-3">
+                {currentTranscript ? (
+                  <>
+                    <div className="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-100">
+                      <div className="text-sm font-bold text-indigo-700">
+                        {showAnswers
+                          ? currentTranscript.header
+                          : currentTranscript.header.replace(/\s*—\s*Đáp án:\s*\([ABCD]\)/i, "")}
+                      </div>
+                      {showAnswers && Object.keys(currentTranscript.answers).length > 0 && (
+                        <div className="flex flex-wrap gap-1.5">
+                          {Object.entries(currentTranscript.answers).map(([q, ans]) => (
+                            <span
+                              key={q}
+                              className="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-xs font-bold"
+                            >
+                              Câu {q}: ({ans})
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+
+                    {!revealScript ? (
+                      <div className="py-16 text-center space-y-3">
+                        <p className="text-sm text-slate-500">
+                          Script đang được che để bạn luyện nghe chủ động.
+                        </p>
+                        <button
+                          type="button"
+                          onClick={() => setRevealScript(true)}
+                          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold shadow-sm"
+                        >
+                          <Eye className="w-4 h-4" />
+                          Mở Script xem ngay
+                        </button>
+                      </div>
+                    ) : (
+                      <div className="space-y-1.5 text-[13.5px] leading-relaxed">
+                        {(() => {
+                          let activeQuestion =
+                            currentTranscript.part === "1" || currentTranscript.part === "2"
+                              ? String(Number(currentTranscript.track))
+                              : "";
+                          return currentTranscript.lines.map((line, idx) => {
+                            const qMatch = line.match(/^(\d{1,3})\.\s+/);
+                            if (qMatch) activeQuestion = qMatch[1];
+
+                            if (line === "Câu hỏi & Đáp án:") {
+                              return (
+                                <div
+                                  key={idx}
+                                  className="pt-3 mt-3 border-t border-slate-200 text-xs font-bold uppercase tracking-wider text-indigo-600"
+                                >
+                                  {line}
+                                </div>
+                              );
+                            }
+
+                            const optMatch = line.match(/^\(([ABCD])\)\s+/);
+                            if (optMatch) {
+                              const letter = optMatch[1];
+                              const isCorrect =
+                                showAnswers &&
+                                activeQuestion &&
+                                currentTranscript.answers[activeQuestion] === letter;
+                              return (
+                                <div
+                                  key={idx}
+                                  className={`px-3 py-1.5 rounded-lg border text-[13px] ${
+                                    isCorrect
+                                      ? "bg-emerald-50 border-emerald-300 text-emerald-900 font-semibold"
+                                      : "bg-slate-50/70 border-slate-200/70 text-slate-800"
+                                  }`}
+                                >
+                                  {line}
+                                </div>
+                              );
+                            }
+
+                            const isEnglishLine =
+                              /^(Q:|W\d?:|M\d?:|\d{1,3}\.\s)/.test(line) ||
+                              (idx > 0 && currentTranscript.lines[idx - 1]?.match(/^\([ABCD]\)\s+/) === null && /^[A-Za-z0-9"'\(\[]/.test(line) && !/^\(/.test(line));
+
+                            if (/^\(/.test(line) && !optMatch) {
+                              return (
+                                <div key={idx} className="text-slate-500 text-[13px] pb-1">
+                                  {line}
+                                </div>
+                              );
+                            }
+
+                            return (
+                              <div
+                                key={idx}
+                                className={
+                                  isEnglishLine
+                                    ? "font-semibold text-slate-900 pt-1.5"
+                                    : "text-slate-600 pb-0.5"
+                                }
+                              >
+                                {line}
+                              </div>
+                            );
+                          });
+                        })()}
+                      </div>
+                    )}
+                  </>
+                ) : (
+                  <div className="py-12 text-center text-sm text-slate-400">
+                    Đang tải script cho Test {selectedTest} · {currentInfo.label}...
+                  </div>
+                )}
+              </div>
+            ) : (
+              <iframe
+                key={`${selectedTest}-${pdfType}`}
+                src={`/pdf/test-${selectedTest}/${
+                  pdfType === "transcript_vi" ? "Transcript_VI.pdf" : "Listening.pdf"
+                }`}
+                className="w-full flex-1 border-0"
+                title={`Test ${selectedTest} ${pdfType}`}
+              />
+            )}
           </div>
         )}
       </div>

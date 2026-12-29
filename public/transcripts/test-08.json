@@ -1,0 +1,1415 @@
+{
+    "01":  {
+               "track":  "01",
+               "header":  "Câu 1 (M-Cn) — Đáp án: (D)",
+               "part":  "1",
+               "answers":  {
+                               "1":  "D"
+                           },
+               "lines":  [
+                             "(A) A wooden post is being painted.",
+                             "Một cây cột gỗ đang được sơn.",
+                             "(B) Flowerpots have been placed under some chairs.",
+                             "Những chậu hoa được đặt dưới một vài chiếc ghế.",
+                             "(C) A rug has been spread out on the ground.",
+                             "Một tấm thảm được trải ra trên mặt đất.",
+                             "(D) Some furniture has been placed on a covered patio.",
+                             "Một số đồ nội thất đã được đặt trên sân hiên có mái che."
+                         ]
+           },
+    "02":  {
+               "track":  "02",
+               "header":  "Câu 2 (M-Au) — Đáp án: (B)",
+               "part":  "1",
+               "answers":  {
+                               "2":  "B"
+                           },
+               "lines":  [
+                             "(A) Some people are exiting a parked vehicle.",
+                             "Một vài người đang bước ra khỏi một chiếc xe đang đỗ.",
+                             "(B) A woman is walking past a pedestrian crosswalk.",
+                             "Một người phụ nữ đang đi bộ ngang qua vạch sang đường dành cho người đi bộ.",
+                             "(C) Some cars are crossing an intersection.",
+                             "Một vài chiếc ô tô đang băng qua ngã tư.",
+                             "(D) A woman is taping a flyer to a light pole.",
+                             "Một người phụ nữ đang dán tờ rơi lên cột đèn."
+                         ]
+           },
+    "03":  {
+               "track":  "03",
+               "header":  "Câu 3 (W-Br) — Đáp án: (A)",
+               "part":  "1",
+               "answers":  {
+                               "3":  "A"
+                           },
+               "lines":  [
+                             "(A) A man is standing behind a counter.",
+                             "Một người đàn ông đang đứng sau quầy.",
+                             "(B) A man is setting up a display of items.",
+                             "Một người đàn ông đang bày trí kệ trưng bày hàng hóa.",
+                             "(C) Some floor tiles are being repaired.",
+                             "Một vài viên gạch lát sàn đang được sửa chữa.",
+                             "(D) Customers are lined up at a cash register.",
+                             "Khách hàng đang xếp hàng tại quầy thu ngân."
+                         ]
+           },
+    "04":  {
+               "track":  "04",
+               "header":  "Câu 4 (W-Am) — Đáp án: (D)",
+               "part":  "1",
+               "answers":  {
+                               "4":  "D"
+                           },
+               "lines":  [
+                             "(A) Some desks are pushed up against a window.",
+                             "Một vài chiếc bàn làm việc được đẩy sát vào cửa sổ.",
+                             "(B) A light fixture is hanging from the ceiling.",
+                             "Một chiếc đèn trần đang treo từ trên trần nhà.",
+                             "(C) Some armchairs have been stacked in a corner.",
+                             "Một vài chiếc ghế bành đã được xếp chồng lên nhau ở góc phòng.",
+                             "(D) A fence is visible through the window.",
+                             "Có thể nhìn thấy một hàng rào qua cửa sổ."
+                         ]
+           },
+    "05":  {
+               "track":  "05",
+               "header":  "Câu 5 (W-Br) — Đáp án: (C)",
+               "part":  "1",
+               "answers":  {
+                               "5":  "C"
+                           },
+               "lines":  [
+                             "(A) The women are assembling a shelving unit.",
+                             "Những người phụ nữ đang lắp ráp một bộ kệ.",
+                             "(B) One of the women is packing some store decorations.",
+                             "Một trong những người phụ nữ đang đóng gói đồ trang trí cửa hàng.",
+                             "(C) One of the women is holding up a book.",
+                             "Một trong những người phụ nữ đang giơ một cuốn sách lên.",
+                             "(D) The women are unloading a shipment of books.",
+                             "Những người phụ nữ đang dỡ một lô hàng sách."
+                         ]
+           },
+    "06":  {
+               "track":  "06",
+               "header":  "Câu 6 (M-Cn) — Đáp án: (A)",
+               "part":  "1",
+               "answers":  {
+                               "6":  "A"
+                           },
+               "lines":  [
+                             "(A) They\u0027re climbing some stairs.",
+                             "Họ đang bước lên cầu thang.",
+                             "(B) They\u0027re sitting in a park.",
+                             "Họ đang ngồi trong công viên.",
+                             "(C) They\u0027re raking some leaves.",
+                             "Họ đang cào lá rụng.",
+                             "(D) They\u0027re planting some trees.",
+                             "Họ đang trồng cây."
+                         ]
+           },
+    "07":  {
+               "track":  "07",
+               "header":  "Câu 7 (M-Cn / W-Br) — Đáp án: (C)",
+               "part":  "2",
+               "answers":  {
+                               "7":  "C"
+                           },
+               "lines":  [
+                             "Q: Can I pick up my prescription glasses here?",
+                             "Tôi có thể lấy kính thuốc theo đơn của mình ở đây không?",
+                             "(A) It\u0027s a new magazine subscription. — Đó là gói đăng ký tạp chí mới.",
+                             "(B) The window glass needs to be repaired. — Kính cửa sổ cần được sửa chữa.",
+                             "(C) Yes, they\u0027ll be ready soon. — Vâng, kính sẽ sớm sẵn sàng thôi."
+                         ]
+           },
+    "08":  {
+               "track":  "08",
+               "header":  "Câu 8 (M-Cn / W-Am) — Đáp án: (B)",
+               "part":  "2",
+               "answers":  {
+                               "8":  "B"
+                           },
+               "lines":  [
+                             "Q: Have you signed up for delivery updates?",
+                             "Bạn đã đăng ký nhận thông báo cập nhật giao hàng chưa?",
+                             "(A) I\u0027m sorry—you can\u0027t park here. — Xin lỗi—bạn không thể đỗ xe ở đây.",
+                             "(B) Yes, I get alerts on my phone. — Rồi, tôi nhận được thông báo qua điện thoại.",
+                             "(C) Where\u0027s the security desk? — Quầy bảo vệ ở đâu vậy?"
+                         ]
+           },
+    "09":  {
+               "track":  "09",
+               "header":  "Câu 9 (W-Br / M-Cn) — Đáp án: (C)",
+               "part":  "2",
+               "answers":  {
+                               "9":  "C"
+                           },
+               "lines":  [
+                             "Q: Where are the notes from the client meeting?",
+                             "Ghi chú từ cuộc họp với khách hàng ở đâu rồi?",
+                             "(A) No, I already have plans. — Không, tôi đã có kế hoạch rồi.",
+                             "(B) Yes, eight o\u0027clock is fine. — Vâng, 8 giờ cũng được.",
+                             "(C) I saved them on my laptop. — Tôi đã lưu chúng trên máy tính xách tay của mình."
+                         ]
+           },
+    "10":  {
+               "track":  "10",
+               "header":  "Câu 10 (M-Cn / W-Am) — Đáp án: (A)",
+               "part":  "2",
+               "answers":  {
+                               "10":  "A"
+                           },
+               "lines":  [
+                             "Q: Does Dr. Cao schedule appointments in the morning or in the afternoon?",
+                             "Bác sĩ Cao sắp xếp lịch hẹn vào buổi sáng hay buổi chiều?",
+                             "(A) She leaves at noon. — Cô ấy rời đi vào buổi trưa.",
+                             "(B) I agree, that\u0027s a good point. — Tôi đồng ý, đó là một ý kiến hay.",
+                             "(C) Flight number 223. — Chuyến bay số 223."
+                         ]
+           },
+    "11":  {
+               "track":  "11",
+               "header":  "Câu 11 (M-Au / W-Br) — Đáp án: (C)",
+               "part":  "2",
+               "answers":  {
+                               "11":  "C"
+                           },
+               "lines":  [
+                             "Q: Can you bring these agendas to the staff meeting?",
+                             "Bạn có thể mang những bản chương trình nghị sự này đến cuộc họp nhân viên không?",
+                             "(A) The new travel agency. — Công ty du lịch mới.",
+                             "(B) I\u0027d prefer blue paint for the walls. — Tôi thích sơn tường màu xanh dương hơn.",
+                             "(C) Sure, I\u0027ll take them with me. — Chắc chắn rồi, tôi sẽ mang chúng theo."
+                         ]
+           },
+    "12":  {
+               "track":  "12",
+               "header":  "Câu 12 (W-Am / W-Br) — Đáp án: (B)",
+               "part":  "2",
+               "answers":  {
+                               "12":  "B"
+                           },
+               "lines":  [
+                             "Q: It\u0027ll be nice to get a bonus this month.",
+                             "Tháng này nhận được tiền thưởng thì thật tuyệt.",
+                             "(A) My office wasn\u0027t cleaned last night. — Văn phòng của tôi tối qua chưa được dọn dẹp.",
+                             "(B) The money will be deposited tomorrow. — Tiền sẽ được chuyển vào tài khoản vào ngày mai.",
+                             "(C) The weather has been very nice. — Thời tiết dạo này rất đẹp."
+                         ]
+           },
+    "13":  {
+               "track":  "13",
+               "header":  "Câu 13 (W-Br / M-Au) — Đáp án: (C)",
+               "part":  "2",
+               "answers":  {
+                               "13":  "C"
+                           },
+               "lines":  [
+                             "Q: When is the city council going to vote on the new housing development?",
+                             "Khi nào hội đồng thành phố sẽ bỏ phiếu về dự án phát triển nhà ở mới?",
+                             "(A) Yes, I\u0027m going. — Vâng, tôi sẽ đi.",
+                             "(B) It\u0027s near the library. — Nó ở gần thư viện.",
+                             "(C) At the next meeting. — Vào cuộc họp tiếp theo."
+                         ]
+           },
+    "14":  {
+               "track":  "14",
+               "header":  "Câu 14 (W-Am / W-Br) — Đáp án: (A)",
+               "part":  "2",
+               "answers":  {
+                               "14":  "A"
+                           },
+               "lines":  [
+                             "Q: Why can\u0027t we keep the factory open for an overnight shift?",
+                             "Tại sao chúng ta không thể mở cửa nhà máy cho ca làm việc qua đêm?",
+                             "(A) Management might be changing that policy. — Ban quản lý có thể sẽ thay đổi chính sách đó.",
+                             "(B) No, production costs haven\u0027t increased. — Không, chi phí sản xuất chưa tăng.",
+                             "(C) Only a thirty-minute commute. — Chỉ mất 30 phút đi làm thôi."
+                         ]
+           },
+    "15":  {
+               "track":  "15",
+               "header":  "Câu 15 (W-Am / M-Cn) — Đáp án: (A)",
+               "part":  "2",
+               "answers":  {
+                               "15":  "A"
+                           },
+               "lines":  [
+                             "Q: I put out more of our informational brochures in the waiting room.",
+                             "Tôi đã đặt thêm các tờ rơi giới thiệu thông tin của chúng ta ở phòng chờ rồi.",
+                             "(A) Thanks for doing that. — Cảm ơn bạn đã làm việc đó.",
+                             "(B) No, he\u0027s still waiting. — Không, anh ấy vẫn đang đợi.",
+                             "(C) About eight pages, I think. — Khoảng tám trang, tôi nghĩ vậy."
+                         ]
+           },
+    "16":  {
+               "track":  "16",
+               "header":  "Câu 16 (W-Am / M-Au) — Đáp án: (B)",
+               "part":  "2",
+               "answers":  {
+                               "16":  "B"
+                           },
+               "lines":  [
+                             "Q: What\u0027s the starting pay rate for a software engineer at your firm?",
+                             "Mức lương khởi điểm cho kỹ sư phần mềm tại công ty của bạn là bao nhiêu?",
+                             "(A) Shifts are from nine to five. — Các ca làm việc từ 9 giờ đến 5 giờ.",
+                             "(B) Around 50 dollars an hour. — Khoảng 50 đô la một giờ.",
+                             "(C) Our customer satisfaction rates are high. — Tỷ lệ hài lòng của khách hàng bên chúng tôi rất cao."
+                         ]
+           },
+    "17":  {
+               "track":  "17",
+               "header":  "Câu 17 (M-Au / W-Br) — Đáp án: (A)",
+               "part":  "2",
+               "answers":  {
+                               "17":  "A"
+                           },
+               "lines":  [
+                             "Q: That flight is scheduled to take off at seven P.M., right?",
+                             "Chuyến bay đó dự kiến cất cánh lúc 7 giờ tối phải không?",
+                             "(A) Stormy weather is predicted. — Dự báo sẽ có thời tiết bão tố.",
+                             "(B) A seat on the aisle. — Một ghế ở lối đi.",
+                             "(C) In the lower right corner. — Ở góc dưới bên phải."
+                         ]
+           },
+    "18":  {
+               "track":  "18",
+               "header":  "Câu 18 (M-Cn / W-Br) — Đáp án: (A)",
+               "part":  "2",
+               "answers":  {
+                               "18":  "A"
+                           },
+               "lines":  [
+                             "Q: Should we take the client to Asako\u0027s Steakhouse?",
+                             "Chúng ta có nên đưa khách hàng đến nhà hàng bít tết Asako\u0027s không?",
+                             "(A) He\u0027s a vegetarian. — Ông ấy là người ăn chay.",
+                             "(B) I don\u0027t have any extra copies. — Tôi không có bản sao dư nào cả.",
+                             "(C) It was a very interesting report. — Đó là một bản báo cáo rất thú vị."
+                         ]
+           },
+    "19":  {
+               "track":  "19",
+               "header":  "Câu 19 (W-Br / M-Au) — Đáp án: (C)",
+               "part":  "2",
+               "answers":  {
+                               "19":  "C"
+                           },
+               "lines":  [
+                             "Q: How often do you travel abroad?",
+                             "Bạn có thường xuyên đi công tác/du lịch nước ngoài không?",
+                             "(A) An overseas assignment. — Một nhiệm vụ ở nước ngoài.",
+                             "(B) I love Italian food. — Tôi thích đồ ăn Ý.",
+                             "(C) Twice a year. — Hai lần một năm."
+                         ]
+           },
+    "20":  {
+               "track":  "20",
+               "header":  "Câu 20 (W-Am / M-Cn) — Đáp án: (B)",
+               "part":  "2",
+               "answers":  {
+                               "20":  "B"
+                           },
+               "lines":  [
+                             "Q: The product launch was a success, wasn\u0027t it?",
+                             "Buổi ra mắt sản phẩm đã thành công tốt đẹp phải không?",
+                             "(A) No, I haven\u0027t eaten yet. — Không, tôi vẫn chưa ăn.",
+                             "(B) Yes, we already have a lot of orders. — Đúng vậy, chúng tôi đã nhận được rất nhiều đơn hàng rồi.",
+                             "(C) He\u0027ll meet you next week. — Anh ấy sẽ gặp bạn vào tuần tới."
+                         ]
+           },
+    "21":  {
+               "track":  "21",
+               "header":  "Câu 21 (W-Am / W-Br) — Đáp án: (A)",
+               "part":  "2",
+               "answers":  {
+                               "21":  "A"
+                           },
+               "lines":  [
+                             "Q: How many books are in this mystery series?",
+                             "Bộ truyện trinh thám này có bao nhiêu cuốn vậy?",
+                             "(A) There are seven. — Có bảy cuốn.",
+                             "(B) You can book an appointment online. — Bạn có thể đặt lịch hẹn trực tuyến.",
+                             "(C) A serious topic. — Một chủ đề nghiêm túc."
+                         ]
+           },
+    "22":  {
+               "track":  "22",
+               "header":  "Câu 22 (W-Am / M-Cn) — Đáp án: (A)",
+               "part":  "2",
+               "answers":  {
+                               "22":  "A"
+                           },
+               "lines":  [
+                             "Q: Can we finalize the budget today?",
+                             "Hôm nay chúng ta có thể chốt ngân sách không?",
+                             "(A) We haven\u0027t received the report from Marketing. — Chúng ta vẫn chưa nhận được báo cáo từ phòng Marketing.",
+                             "(B) No, I don\u0027t need anything from the store. — Không, tôi không cần gì từ cửa hàng cả.",
+                             "(C) A representative from the bank. — Một người đại diện từ ngân hàng."
+                         ]
+           },
+    "23":  {
+               "track":  "23",
+               "header":  "Câu 23 (M-Cn / W-Br) — Đáp án: (A)",
+               "part":  "2",
+               "answers":  {
+                               "23":  "A"
+                           },
+               "lines":  [
+                             "Q: Who should I talk to about moving some bookshelves?",
+                             "Tôi nên nói chuyện với ai về việc di chuyển vài chiếc giá sách?",
+                             "(A) Mr. Kim can help you. — Ông Kim có thể giúp bạn.",
+                             "(B) Yes, I moved to Chicago a few years ago. — Vâng, tôi đã chuyển đến Chicago vài năm trước.",
+                             "(C) To the new office. — Đến văn phòng mới."
+                         ]
+           },
+    "24":  {
+               "track":  "24",
+               "header":  "Câu 24 (M-Au / M-Cn) — Đáp án: (C)",
+               "part":  "2",
+               "answers":  {
+                               "24":  "C"
+                           },
+               "lines":  [
+                             "Q: Wouldn\u0027t you rather lead the workshop next week?",
+                             "Bạn không muốn chủ trì buổi hội thảo vào tuần tới hơn sao?",
+                             "(A) Twenty dollars per person. — Hai mươi đô la một người.",
+                             "(B) That meeting was productive. — Cuộc họp đó rất hiệu quả.",
+                             "(C) Abidemi is a better teacher. — Abidemi là một người giảng dạy giỏi hơn."
+                         ]
+           },
+    "25":  {
+               "track":  "25",
+               "header":  "Câu 25 (W-Am / M-Au) — Đáp án: (B)",
+               "part":  "2",
+               "answers":  {
+                               "25":  "B"
+                           },
+               "lines":  [
+                             "Q: When does the bookstore open?",
+                             "Hiệu sách mở cửa lúc mấy giờ?",
+                             "(A) A new travel guide. — Một cuốn sách hướng dẫn du lịch mới.",
+                             "(B) At eight o\u0027clock. — Lúc 8 giờ.",
+                             "(C) On the shelf. — Ở trên kệ."
+                         ]
+           },
+    "26":  {
+               "track":  "26",
+               "header":  "Câu 26 (M-Au / M-Cn) — Đáp án: (A)",
+               "part":  "2",
+               "answers":  {
+                               "26":  "A"
+                           },
+               "lines":  [
+                             "Q: Can\u0027t you help me install this furniture?",
+                             "Bạn không thể giúp tôi lắp đặt món đồ nội thất này sao?",
+                             "(A) Sure, if you can wait a minute. — Được chứ, nếu bạn có thể đợi một lát.",
+                             "(B) It\u0027s not very comfortable. — Nó không thoải mái lắm.",
+                             "(C) That\u0027s a good sofa. — Đó là một chiếc ghế sofa tốt."
+                         ]
+           },
+    "27":  {
+               "track":  "27",
+               "header":  "Câu 27 (W-Am / M-Cn) — Đáp án: (B)",
+               "part":  "2",
+               "answers":  {
+                               "27":  "B"
+                           },
+               "lines":  [
+                             "Q: Where can I find the eating utensils?",
+                             "Tôi có thể tìm thấy dụng cụ ăn uống ở đâu?",
+                             "(A) The meal was delicious. — Bữa ăn rất ngon.",
+                             "(B) In the drawer next to the sink. — Trong ngăn kéo bên cạnh bồn rửa.",
+                             "(C) That\u0027s very kind. — Bạn thật tốt bụng."
+                         ]
+           },
+    "28":  {
+               "track":  "28",
+               "header":  "Câu 28 (M-Au / W-Br) — Đáp án: (B)",
+               "part":  "2",
+               "answers":  {
+                               "28":  "B"
+                           },
+               "lines":  [
+                             "Q: What can I do for you, ma\u0027am?",
+                             "Tôi có thể giúp gì cho bà ạ?",
+                             "(A) Tomorrow would be fine. — Ngày mai cũng được.",
+                             "(B) My key card doesn\u0027t work. — Thẻ từ của tôi không hoạt động.",
+                             "(C) Thanks, I will. — Cảm ơn, tôi sẽ làm vậy."
+                         ]
+           },
+    "29":  {
+               "track":  "29",
+               "header":  "Câu 29 (W-Am / M-Au) — Đáp án: (C)",
+               "part":  "2",
+               "answers":  {
+                               "29":  "C"
+                           },
+               "lines":  [
+                             "Q: Why is the conference in London this year?",
+                             "Tại sao hội nghị năm nay lại tổ chức ở London?",
+                             "(A) Yes, they\u0027re coming too. — Vâng, họ cũng đang đến.",
+                             "(B) Just last week. — Mới tuần trước thôi.",
+                             "(C) Because it\u0027s convenient to travel there. — Bởi vì đi lại đến đó rất thuận tiện."
+                         ]
+           },
+    "30":  {
+               "track":  "30",
+               "header":  "Câu 30 (M-Cn / W-Br) — Đáp án: (C)",
+               "part":  "2",
+               "answers":  {
+                               "30":  "C"
+                           },
+               "lines":  [
+                             "Q: Dr. Tong\u0027s arriving at the laboratory tomorrow.",
+                             "Tiến sĩ Tong sẽ đến phòng thí nghiệm vào ngày mai.",
+                             "(A) No, an extra microscope. — Không, một chiếc kính hiển vi dự phòng.",
+                             "(B) Fifty dollars a day. — Năm mươi đô la một ngày.",
+                             "(C) I saw him this morning. — Sáng nay tôi đã gặp ông ấy rồi."
+                         ]
+           },
+    "31":  {
+               "track":  "31",
+               "header":  "Câu 31 (M-Cn / W-Br) — Đáp án: (C)",
+               "part":  "2",
+               "answers":  {
+                               "31":  "C"
+                           },
+               "lines":  [
+                             "Q: The restaurant is finally getting a new stove.",
+                             "Cuối cùng nhà hàng cũng sắp có một chiếc bếp mới.",
+                             "(A) The recipe requires a saucepan. — Công thức nấu ăn cần một chiếc nồi nhỏ.",
+                             "(B) Can I have a salad for lunch? — Tôi có thể ăn salad cho bữa trưa không?",
+                             "(C) I hope it arrives soon. — Tôi hy vọng nó sẽ sớm được giao tới."
+                         ]
+           },
+    "32-34":  {
+                  "track":  "32-34",
+                  "header":  "Câu 32–34 (W-Am / M-Cn)",
+                  "part":  "3",
+                  "answers":  {
+                                  "32":  "A",
+                                  "33":  "B",
+                                  "34":  "A"
+                              },
+                  "lines":  [
+                                "W: Luca, after we finish rewiring the electricity in this room, the client asked if we could also fix the ceiling light in the kitchen. It flickers off and on sometimes.",
+                                "Luca, sau khi chúng ta đi lại dây điện xong trong phòng này, khách hàng hỏi liệu chúng ta có thể sửa luôn đèn trần trong bếp không. Thỉnh thoảng nó cứ chập chờn tắt rồi lại bật.",
+                                "M: Hmm. I know which light you\u0027re talking about, and that fixture\u0027s really old. It\u0027d be better to replace it.",
+                                "Ừm. Tôi biết cái đèn bạn đang nói đến rồi, bộ đèn đó cũ lắm rồi. Tốt hơn là nên thay mới.",
+                                "W: I agree—it wouldn\u0027t be worth repairing. I have a catalog of fixtures in my truck. Let me go get it so we can show the client.",
+                                "Tôi đồng ý—sửa lại cũng không đáng. Tôi có cuốn danh mục các mẫu đèn ở trong xe tải. Để tôi ra lấy để chúng ta cho khách hàng xem.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "32. What most likely are the speakers?",
+                                "(Những người nói nhiều khả năng là ai?)",
+                                "(A) Electricians — Thợ điện",
+                                "(B) Real estate agents — Nhân viên môi giới bất động sản",
+                                "(C) House painters — Thợ sơn nhà",
+                                "(D) Decorators — Người trang trí nội thất",
+                                "33. What do the speakers agree to do?",
+                                "(Hai người nói đồng ý làm gì?)",
+                                "(A) Come back on another day — Quay lại vào một ngày khác",
+                                "(B) Replace an item — Thay thế một món đồ",
+                                "(C) Apply a discount — Áp dụng giảm giá",
+                                "(D) Try a new technique — Thử một kỹ thuật mới",
+                                "34. What will the woman do next?",
+                                "(Người phụ nữ sẽ làm gì tiếp theo?)",
+                                "(A) Go to her truck — Ra xe tải của cô ấy",
+                                "(B) Call her manager — Gọi cho quản lý của cô ấy",
+                                "(C) Calculate a bill — Tính hóa đơn",
+                                "(D) Revise a schedule — Điều chỉnh lịch trình"
+                            ]
+              },
+    "35-37":  {
+                  "track":  "35-37",
+                  "header":  "Câu 35–37 (M-Au / W-Am)",
+                  "part":  "3",
+                  "answers":  {
+                                  "35":  "A",
+                                  "36":  "D",
+                                  "37":  "A"
+                              },
+                  "lines":  [
+                                "M: Hey, Silvia. Did you leave the refrigerator door in the laboratory open this morning?",
+                                "Chào Silvia. Sáng nay bạn có để mở cửa tủ lạnh trong phòng thí nghiệm không?",
+                                "W: No, I just arrived at the lab. I haven\u0027t opened the refrigerator yet. Why?",
+                                "Không, tôi mới đến phòng thí nghiệm thôi. Tôi còn chưa mở tủ lạnh nữa. Sao thế?",
+                                "M: Well, the temperature is off by a few degrees. We just purchased that refrigerator last month, so it should be in perfect working order.",
+                                "À, nhiệt độ bị lệch mất vài độ. Chúng ta mới mua chiếc tủ lạnh đó tháng trước, nên lẽ ra nó phải hoạt động hoàn hảo chứ.",
+                                "W: Oh, I see. I\u0027ll be working late tonight. Would you like me to check the temperature every few hours?",
+                                "Ồ, tôi hiểu rồi. Tối nay tôi sẽ làm việc muộn. Bạn có muốn tôi kiểm tra nhiệt độ cứ mỗi vài tiếng một lần không?",
+                                "M: That\u0027s OK. I can monitor it from home with my smartphone. Thanks, anyway.",
+                                "Không cần đâu. Tôi có thể theo dõi nó từ nhà bằng điện thoại thông minh. Dù sao cũng cảm ơn nhé.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "35. Where do the speakers work?",
+                                "(Những người nói làm việc ở đâu?)",
+                                "(A) At a laboratory — Tại một phòng thí nghiệm",
+                                "(B) At a cafeteria — Tại một căng-tin",
+                                "(C) At a grocery store — Tại một cửa hàng tạp hóa",
+                                "(D) At a hotel — Tại một khách sạn",
+                                "36. What problem does the man mention?",
+                                "(Người đàn ông đề cập đến vấn đề gì?)",
+                                "(A) Some data are incomplete. — Một số dữ liệu bị thiếu.",
+                                "(B) A deadline was missed. — Đã trễ hạn chót.",
+                                "(C) Funding may be insufficient. — Kinh phí có thể không đủ.",
+                                "(D) Equipment might be faulty. — Thiết bị có thể bị lỗi.",
+                                "37. What does the man say he will do?",
+                                "(Người đàn ông nói anh ấy sẽ làm gì?)",
+                                "(A) Monitor a situation — Theo dõi tình hình",
+                                "(B) Place an order — Đặt hàng",
+                                "(C) Make a phone call — Gọi điện thoại",
+                                "(D) Compile test results — Tổng hợp kết quả kiểm tra"
+                            ]
+              },
+    "38-40":  {
+                  "track":  "38-40",
+                  "header":  "Câu 38–40 (W-Br / M-Au)",
+                  "part":  "3",
+                  "answers":  {
+                                  "38":  "B",
+                                  "39":  "D",
+                                  "40":  "A"
+                              },
+                  "lines":  [
+                                "W: Hiroki, good news! We\u0027ve received the grant money we requested to digitize our rare book collection.",
+                                "Hiroki, tin vui đây! Chúng ta đã nhận được khoản tiền tài trợ mà mình yêu cầu để số hóa bộ sưu tập sách quý hiếm rồi.",
+                                "M: Excellent! I\u0027m glad we\u0027ll finally be able to expand access to our collections. Right now, only local residents can see those books.",
+                                "Tuyệt vời! Tôi rất vui vì cuối cùng chúng ta cũng có thể mở rộng quyền tiếp cận bộ sưu tập của mình. Hiện tại, chỉ có cư dân địa phương mới xem được những cuốn sách đó.",
+                                "W: True. You know, I\u0027m not sure how the digitization process works.",
+                                "Đúng vậy. Anh biết đấy, tôi không chắc quy trình số hóa diễn ra như thế nào.",
+                                "M: Well, Archester Library is running a workshop next month on digitization practices. I think we should attend.",
+                                "À, Thư viện Archester sẽ tổ chức một buổi hội thảo vào tháng tới về các phương pháp số hóa. Tôi nghĩ chúng ta nên tham gia.",
+                                "W: Great idea. Let\u0027s register right away.",
+                                "Ý hay đấy. Hãy đăng ký ngay lập tức đi.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "38. What are the speakers mainly discussing?",
+                                "(Hai người nói chủ yếu đang thảo luận về việc gì?)",
+                                "(A) Starting a book club — Thành lập một câu lạc bộ sách",
+                                "(B) Digitizing some books — Số hóa một số cuốn sách",
+                                "(C) Partnering with another business — Hợp tác với một doanh nghiệp khác",
+                                "(D) Opening a new library location — Mở một địa điểm thư viện mới",
+                                "39. What does the man like about a project?",
+                                "(Người đàn ông thích điều gì về một dự án?)",
+                                "(A) Costs will be reduced. — Chi phí sẽ được giảm bớt.",
+                                "(B) A process will be faster. — Một quy trình sẽ nhanh hơn.",
+                                "(C) An organization will receive publicity. — Một tổ chức sẽ được quảng bá rộng rãi.",
+                                "(D) Access to some materials will be expanded. — Quyền tiếp cận một số tài liệu sẽ được mở rộng.",
+                                "40. What does the man suggest doing?",
+                                "(Người đàn ông gợi ý làm gì?)",
+                                "(A) Attending a workshop — Tham dự một buổi hội thảo",
+                                "(B) Hiring additional employees — Tuyển thêm nhân viên",
+                                "(C) Investing in new equipment — Đầu tư vào thiết bị mới",
+                                "(D) Changing a program design — Thay đổi thiết kế chương trình"
+                            ]
+              },
+    "41-43":  {
+                  "track":  "41-43",
+                  "header":  "Câu 41–43 (W-Am / M-Cn)",
+                  "part":  "3",
+                  "answers":  {
+                                  "41":  "C",
+                                  "42":  "A",
+                                  "43":  "B"
+                              },
+                  "lines":  [
+                                "W: Jong-Gyu, I have some amazing news. Our proposal was approved!",
+                                "Jong-Gyu, tôi có một tin cực kỳ tuyệt vời. Đề xuất của chúng ta đã được phê duyệt rồi!",
+                                "M: You mean our design for the new wing of the city hall building? That\u0027s fantastic.",
+                                "Ý bạn là bản thiết kế của chúng ta cho khu nhà phụ mới của tòa thị chính sao? Thật tuyệt vời.",
+                                "W: Yes! I just spoke with a representative from the mayor\u0027s office. The mayor wants to meet with us next week.",
+                                "Đúng vậy! Tôi vừa nói chuyện với một đại diện từ văn phòng thị trưởng. Thị trưởng muốn gặp chúng ta vào tuần tới.",
+                                "M: It\u0027s a good thing we took those aerial photographs of the site. We should use those to create a 3-D model of the building.",
+                                "May mà chúng ta đã chụp những bức ảnh từ trên cao của khu đất đó. Chúng ta nên dùng chúng để tạo mô hình 3D của tòa nhà.",
+                                "W: You\u0027re right. Then we can bring that to the meeting.",
+                                "Bạn nói đúng đấy. Sau đó chúng ta có thể mang mô hình đó đến cuộc họp.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "41. Who most likely are the speakers?",
+                                "(Những người nói nhiều khả năng là ai?)",
+                                "(A) Information technology specialists — Chuyên gia công nghệ thông tin",
+                                "(B) Artists — Nghệ sĩ",
+                                "(C) Architects — Kiến trúc sư",
+                                "(D) Newspaper journalists — Nhà báo",
+                                "42. What will take place next week?",
+                                "(Sự kiện gì sẽ diễn ra vào tuần tới?)",
+                                "(A) A meeting with a government official — Một cuộc họp với quan chức chính quyền",
+                                "(B) A tour of a construction site — Một chuyến tham quan công trường xây dựng",
+                                "(C) A community celebration — Một lễ kỷ niệm cộng đồng",
+                                "(D) A trade show — Một triển lãm thương mại",
+                                "43. What does the man want to do?",
+                                "(Người đàn ông muốn làm gì?)",
+                                "(A) Review a contract — Xem xét hợp đồng",
+                                "(B) Create a model — Tạo một mô hình",
+                                "(C) Reserve a meeting room — Đặt phòng họp",
+                                "(D) Update a Web site — Cập nhật trang web"
+                            ]
+              },
+    "44-46":  {
+                  "track":  "44-46",
+                  "header":  "Câu 44–46 (W-Br / M-Cn)",
+                  "part":  "3",
+                  "answers":  {
+                                  "44":  "B",
+                                  "45":  "D",
+                                  "46":  "C"
+                              },
+                  "lines":  [
+                                "W: Hi. I heard the county is sponsoring a program for residents to have their garden soil analyzed here at the county agriculture building.",
+                                "Xin chào. Tôi nghe nói hạt đang tài trợ một chương trình cho người dân mang đất vườn đến phân tích ngay tại tòa nhà nông nghiệp của hạt.",
+                                "M: That\u0027s right. Interested residents get a free soil analysis.",
+                                "Đúng rồi ạ. Người dân quan tâm sẽ được phân tích đất miễn phí.",
+                                "W: Great. How long will it take to get the results? I want to plant a vegetable garden this spring, and I\u0027m very curious about my soil quality.",
+                                "Tuyệt quá. Mất bao lâu để có kết quả vậy? Mùa xuân này tôi muốn trồng một vườn rau, và tôi rất tò mò về chất lượng đất nhà mình.",
+                                "M: It only takes two to three days. Do you have your sample with you?",
+                                "Chỉ mất hai đến ba ngày thôi ạ. Chị có mang theo mẫu đất không?",
+                                "W: Yes. I have it right here.",
+                                "Có. Tôi mang theo ngay đây.",
+                                "M: OK. Here\u0027s a label. Please write your name and phone number on it. Then I\u0027ll submit your sample.",
+                                "Vâng. Đây là nhãn dán. Chị vui lòng ghi tên và số điện thoại lên đó nhé. Sau đó tôi sẽ nộp mẫu của chị.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "44. Where does the man most likely work?",
+                                "(Người đàn ông nhiều khả năng làm việc ở đâu?)",
+                                "(A) At a university library — Tại thư viện trường đại học",
+                                "(B) At a government facility — Tại một cơ sở của chính quyền",
+                                "(C) At a home improvement store — Tại một cửa hàng vật liệu sửa chữa nhà cửa",
+                                "(D) At a county park — Tại một công viên của hạt",
+                                "45. What does the woman want to do in the spring?",
+                                "(Người phụ nữ muốn làm gì vào mùa xuân?)",
+                                "(A) Write a book — Viết một cuốn sách",
+                                "(B) Apply for a job — Nộp đơn xin việc",
+                                "(C) Take a course — Tham gia một khóa học",
+                                "(D) Plant a garden — Trồng một khu vườn",
+                                "46. What does the man ask the woman to do?",
+                                "(Người đàn ông yêu cầu người phụ nữ làm gì?)",
+                                "(A) Make a payment — Thanh toán",
+                                "(B) Visit a Web site — Truy cập một trang web",
+                                "(C) Provide contact information — Cung cấp thông tin liên hệ",
+                                "(D) Wait for a supervisor — Chờ người giám sát"
+                            ]
+              },
+    "47-49":  {
+                  "track":  "47-49",
+                  "header":  "Câu 47–49 (M-Cn / W-Br)",
+                  "part":  "3",
+                  "answers":  {
+                                  "47":  "B",
+                                  "48":  "A",
+                                  "49":  "D"
+                              },
+                  "lines":  [
+                                "M: Hi, Liliana. Here\u0027s the current script for the cartoon episode to be televised in three months. The animation department wants us to complete the episode\u0027s storyboards in five weeks.",
+                                "Chào Liliana. Đây là kịch bản hiện tại cho tập phim hoạt hình sẽ được phát sóng trên truyền hình sau ba tháng nữa. Bộ phận hoạt họa muốn chúng ta hoàn thành bảng phân cảnh của tập phim trong năm tuần.",
+                                "W: I\u0027ll go grab some lunch for us before we get started. Do you like Danny\u0027s Café on the corner?",
+                                "Tôi sẽ đi mua chút đồ ăn trưa cho chúng ta trước khi bắt đầu. Anh có thích quán Danny\u0027s Café ở góc đường không?",
+                                "M: Sounds good. Thank you. After you get back, we can read through the script so we can check the timing of each scene.",
+                                "Nghe ổn đấy. Cảm ơn bạn. Sau khi bạn quay lại, chúng ta có thể đọc lướt qua kịch bản để kiểm tra thời lượng của từng cảnh.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "47. What are the speakers working on?",
+                                "(Hai người nói đang làm việc về sản phẩm gì?)",
+                                "(A) A piece of music — Một bản nhạc",
+                                "(B) A television cartoon — Một bộ phim hoạt hình truyền hình",
+                                "(C) A theater production — Một vở kịch sân khấu",
+                                "(D) An advertisement — Một quảng cáo",
+                                "48. What does the woman say she will do?",
+                                "(Người phụ nữ nói cô ấy sẽ làm gì?)",
+                                "(A) Pick up some lunch — Mua đồ ăn trưa",
+                                "(B) Set up an interview — Sắp xếp một cuộc phỏng vấn",
+                                "(C) Buy some art supplies — Mua một ít đồ dùng mỹ thuật",
+                                "(D) Turn on some equipment — Bật một số thiết bị",
+                                "49. What does the man suggest that they do later?",
+                                "(Người đàn ông gợi ý lát nữa họ sẽ làm gì?)",
+                                "(A) Download some software — Tải xuống một số phần mềm",
+                                "(B) Review some expenses — Xem xét lại một số khoản chi phí",
+                                "(C) Contact a performer — Liên hệ với một diễn viên",
+                                "(D) Read a script — Đọc kịch bản"
+                            ]
+              },
+    "50-52":  {
+                  "track":  "50-52",
+                  "header":  "Câu 50–52 (W-Br / W-Am / M-Au — Hội thoại 3 người)",
+                  "part":  "3",
+                  "answers":  {
+                                  "50":  "D",
+                                  "51":  "B",
+                                  "52":  "A"
+                              },
+                  "lines":  [
+                                "W1: Hi, my name is Kelly Stewart. I really love your restaurant\u0027s outdoor dining area. I was hoping to reserve it next Thursday evening for a group of 25.",
+                                "Xin chào, tôi tên là Kelly Stewart. Tôi rất thích khu vực ăn uống ngoài trời của nhà hàng các bạn. Tôi đang hy vọng đặt chỗ ở đó vào tối thứ Năm tuần tới cho một nhóm 25 người.",
+                                "W2: Hello, Ms. Stewart. I\u0027m Sakura. Unfortunately, I believe another large group reserved the patio for Thursday, but let me quickly check with my manager. Mr. Gomez? Do we have a large group on the patio this Thursday evening?",
+                                "Xin chào cô Stewart. Tôi là Sakura. Rất tiếc là tôi nhớ có một nhóm lớn khác đã đặt khu sân hiên vào thứ Năm rồi, nhưng để tôi kiểm tra nhanh với quản lý của mình nhé. Anh Gomez ơi? Tối thứ Năm tuần này chúng ta có nhóm lớn nào đặt ở sân hiên không ạ?",
+                                "M: Actually, that group changed their reservation to Wednesday.",
+                                "Thực ra nhóm đó đã đổi lịch đặt bàn sang thứ Tư rồi.",
+                                "W1: Great! Is there a special menu for large groups?",
+                                "Tuyệt quá! Có thực đơn đặc biệt nào dành cho nhóm đông người không ạ?",
+                                "M: We offer a special menu for large groups that charges a flat rate per person. Let me go get that for you. Sakura, can you take down the customer\u0027s reservation details?",
+                                "Chúng tôi có phục vụ thực đơn đặc biệt cho nhóm đông với mức giá cố định mỗi người. Để tôi đi lấy cho cô xem. Sakura, em ghi lại thông tin đặt bàn của khách giúp anh nhé?",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "50. What does Ms. Stewart like about a restaurant?",
+                                "(Cô Stewart thích điều gì ở nhà hàng?)",
+                                "(A) Its varied menu — Thực đơn đa dạng",
+                                "(B) Its positive reviews — Những đánh giá tích cực",
+                                "(C) Its convenient location — Vị trí thuận tiện",
+                                "(D) Its outdoor seating — Chỗ ngồi ngoài trời",
+                                "51. What problem does Sakura mention?",
+                                "(Sakura đề cập đến vấn đề gì?)",
+                                "(A) A kitchen appliance is broken. — Một thiết bị nhà bếp bị hỏng.",
+                                "(B) A space may not be available. — Một khu vực có thể không còn trống.",
+                                "(C) A daily special is no longer offered. — Món đặc biệt trong ngày không còn được phục vụ nữa.",
+                                "(D) A delivery may be delayed. — Việc giao hàng có thể bị chậm trễ.",
+                                "52. What will the man do next?",
+                                "(Người đàn ông sẽ làm gì tiếp theo?)",
+                                "(A) Provide a menu — Đưa thực đơn",
+                                "(B) Speak to a chef — Nói chuyện với đầu bếp",
+                                "(C) Prepare a dining area — Chuẩn bị khu vực ăn uống",
+                                "(D) Order restaurant supplies — Đặt mua vật tư cho nhà hàng"
+                            ]
+              },
+    "53-55":  {
+                  "track":  "53-55",
+                  "header":  "Câu 53–55 (W-Am / M-Au)",
+                  "part":  "3",
+                  "answers":  {
+                                  "53":  "A",
+                                  "54":  "A",
+                                  "55":  "C"
+                              },
+                  "lines":  [
+                                "W: Hi! How are you enjoying the agricultural trade show?",
+                                "Xin chào! Anh thấy triển lãm thương mại nông nghiệp lần này thế nào?",
+                                "M: I\u0027ve seen some great demonstrations. That being said, one of the reasons I came to this show was to visit your booth. I\u0027ve been watching some promotional videos online about the machinery that you sell.",
+                                "Tôi đã xem vài buổi trình diễn rất tuyệt. Nói vậy chứ một trong những lý do tôi đến triển lãm này là để ghé thăm gian hàng của bên bạn. Tôi đã xem vài video quảng bá trực tuyến về các loại máy móc mà bên bạn bán.",
+                                "W: Is this our new line of automated farming technology?",
+                                "Có phải dòng công nghệ nông nghiệp tự động hóa mới của chúng tôi không ạ?",
+                                "M: That\u0027s right. I watched a video about a machine that can transplant seedlings from small pots to bigger pots. It handles 10,000 plants in an hour?",
+                                "Đúng rồi. Tôi đã xem video về một cỗ máy có thể chuyển cây giống từ chậu nhỏ sang chậu lớn hơn. Nó xử lý được tới 10.000 cây trong một giờ cơ à?",
+                                "W: It sure does! And we have several payment options. Let me give you some details about our financing plans.",
+                                "Chắc chắn rồi ạ! Và chúng tôi có nhiều phương thức thanh toán khác nhau. Để tôi cung cấp cho anh một số thông tin chi tiết về các gói hỗ trợ tài chính của bên tôi nhé.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "53. Where are the speakers?",
+                                "(Những người nói đang ở đâu?)",
+                                "(A) At a trade show — Tại một triển lãm thương mại",
+                                "(B) At a press conference — Tại một buổi họp báo",
+                                "(C) At a job fair — Tại một hội chợ việc làm",
+                                "(D) At a factory opening — Tại lễ khánh thành nhà máy",
+                                "54. Why does the man say, \"It handles 10,000 plants in an hour\"?",
+                                "(Tại sao người đàn ông lại nói \"Nó xử lý được 10.000 cây trong một giờ cơ à\"?)",
+                                "(A) To express amazement — Để bày tỏ sự kinh ngạc",
+                                "(B) To justify an expense — Để giải thích cho một khoản chi phí",
+                                "(C) To correct an error — Để sửa một lỗi sai",
+                                "(D) To recommend caution — Để khuyên nên thận trọng",
+                                "55. What will the speakers do next?",
+                                "(Hai người nói sẽ làm gì tiếp theo?)",
+                                "(A) Exchange business cards — Trao đổi danh thiếp",
+                                "(B) Watch a product demonstration — Xem trình diễn sản phẩm",
+                                "(C) Review financing options — Xem xét các phương án tài chính",
+                                "(D) Contact an event organizer — Liên hệ với ban tổ chức sự kiện"
+                            ]
+              },
+    "56-58":  {
+                  "track":  "56-58",
+                  "header":  "Câu 56–58 (W-Br / M-Cn / M-Au — Hội thoại 3 người)",
+                  "part":  "3",
+                  "answers":  {
+                                  "56":  "A",
+                                  "57":  "D",
+                                  "58":  "C"
+                              },
+                  "lines":  [
+                                "W: OK. You\u0027re all set to board flight 1216 to Toronto. Thank you for flying with us. Unfortunately, I\u0027ve just learned that the flight is delayed because of inclement weather in Canada.",
+                                "Vâng. Hai anh đã hoàn tất thủ tục lên chuyến bay 1216 đi Toronto rồi ạ. Cảm ơn quý khách đã bay cùng chúng tôi. Rất tiếc là tôi vừa nhận được thông báo chuyến bay bị hoãn do thời tiết xấu ở Canada.",
+                                "M1: Oh, no! My colleague here and I are presenting at a conference in Toronto this evening. Do you have any idea how long the delay might be?",
+                                "Ôi không! Tôi và đồng nghiệp đây có bài thuyết trình tại một hội nghị ở Toronto vào tối nay. Cô có biết chuyến bay có thể bị hoãn bao lâu không?",
+                                "W: We\u0027ll be hearing from Toronto regularly. I\u0027m sorry, but that\u0027s all we know at this point.",
+                                "Chúng tôi sẽ cập nhật thông tin thường xuyên từ Toronto. Tôi rất xin lỗi, nhưng hiện tại đó là tất cả những gì chúng tôi biết.",
+                                "M2: It\u0027s all right, Jinyu. I doubt we\u0027ll get there in time. Maybe the organizers can reschedule us for tomorrow. I\u0027ll call them.",
+                                "Không sao đâu, Jinyu. Tôi e rằng chúng ta sẽ không đến kịp giờ đâu. Có lẽ ban tổ chức có thể dời lịch thuyết trình của chúng ta sang ngày mai. Tôi sẽ gọi cho họ.",
+                                "W: In the meantime, I can offer you meal vouchers if you like.",
+                                "Trong thời gian chờ đợi, tôi có thể gửi hai anh phiếu ăn uống miễn phí nếu quý khách muốn.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "56. Where is the conversation taking place?",
+                                "(Cuộc hội thoại đang diễn ra ở đâu?)",
+                                "(A) At an airport — Tại một sân bay",
+                                "(B) At a travel agency — Tại một công ty du lịch",
+                                "(C) At a bus station — Tại một bến xe buýt",
+                                "(D) At a train station — Tại một nhà ga tàu hỏa",
+                                "57. Why are the men traveling to Toronto?",
+                                "(Tại sao hai người đàn ông đi đến Toronto?)",
+                                "(A) To attend a sports event — Để tham dự một sự kiện thể thao",
+                                "(B) To meet with a client — Để gặp gỡ khách hàng",
+                                "(C) To tour a factory — Để tham quan nhà máy",
+                                "(D) To present at a conference — Để thuyết trình tại một hội nghị",
+                                "58. What does the woman offer to do?",
+                                "(Người phụ nữ đề nghị làm gì?)",
+                                "(A) Rebook a trip — Đặt lại chuyến đi",
+                                "(B) Restart a computer system — Khởi động lại hệ thống máy tính",
+                                "(C) Provide some vouchers — Cung cấp một số phiếu quà tặng/ăn uống",
+                                "(D) Call a hotel — Gọi cho một khách sạn"
+                            ]
+              },
+    "59-61":  {
+                  "track":  "59-61",
+                  "header":  "Câu 59–61 (M-Au / W-Am)",
+                  "part":  "3",
+                  "answers":  {
+                                  "59":  "A",
+                                  "60":  "C",
+                                  "61":  "D"
+                              },
+                  "lines":  [
+                                "M: So, Raquel, I\u0027ve been working on repairing this tractor, but I\u0027m not having much luck. I think it\u0027s the hydraulic system. I cleaned the pump, but it\u0027s not running any better. I\u0027ve done this before, and it usually fixes it.",
+                                "Này Raquel, tôi đang sửa chiếc máy kéo này nãy giờ mà không ăn thua lắm. Tôi nghĩ vấn đề nằm ở hệ thống thủy lực. Tôi đã vệ sinh máy bơm rồi nhưng nó vẫn không chạy khá hơn chút nào. Trước đây tôi từng làm vậy và thường là sửa được.",
+                                "W: I see. Maybe it\u0027s a problem with a piston in the hydraulic cylinder. But a repair that big should be under warranty. It was Hamdy Equipment that sold it to us.",
+                                "Tôi hiểu rồi. Có thể là do vấn đề ở pít-tông trong xi-lanh thủy lực. Nhưng một sửa chữa lớn như vậy đáng lẽ phải được bảo hành chứ. Chính công ty Hamdy Equipment đã bán nó cho chúng ta mà.",
+                                "M: Good point. I\u0027ll give them a call later. I\u0027ve spent too much time on this tractor. I need to go over to the fields to check on the peppers and cucumbers—it may be time to pick them.",
+                                "Ý kiến hay đấy. Lát nữa tôi sẽ gọi cho họ. Tôi đã tốn quá nhiều thời gian cho chiếc máy kéo này rồi. Tôi cần ra ngoài đồng kiểm tra đám ớt và dưa chuột—có thể đã đến lúc thu hoạch chúng rồi.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "59. What has the man been doing?",
+                                "(Người đàn ông nãy giờ đang làm gì?)",
+                                "(A) Repairing a vehicle — Sửa chữa một phương tiện",
+                                "(B) Painting a fence — Sơn hàng rào",
+                                "(C) Training an assistant — Đào tạo trợ lý",
+                                "(D) Cleaning out a shed — Dọn dẹp nhà kho",
+                                "60. Why does the woman say, \"It was Hamdy Equipment that sold it to us\"?",
+                                "(Tại sao người phụ nữ lại nói \"Chính Hamdy Equipment đã bán nó cho chúng ta\"?)",
+                                "(A) To complain about a decision — Để phàn nàn về một quyết định",
+                                "(B) To correct some misinformation — Để đính chính thông tin sai lệch",
+                                "(C) To make a suggestion — Để đưa ra một gợi ý",
+                                "(D) To give a compliment — Để khen ngợi",
+                                "61. What will the man check next?",
+                                "(Người đàn ông sẽ kiểm tra gì tiếp theo?)",
+                                "(A) An invoice — Một hóa đơn",
+                                "(B) A manual — Một cuốn sách hướng dẫn",
+                                "(C) Some cattle — Một đàn gia súc",
+                                "(D) Some vegetables — Một số loại rau củ"
+                            ]
+              },
+    "62-64":  {
+                  "track":  "62-64",
+                  "header":  "Câu 62–64 (W-Br / M-Cn — Kèm bảng giá lốp xe)",
+                  "part":  "3",
+                  "answers":  {
+                                  "62":  "B",
+                                  "63":  "B",
+                                  "64":  "C"
+                              },
+                  "lines":  [
+                                "W: Hi. I\u0027m here to pick up my car. My name\u0027s Olga Popova. You replaced one of my tires.",
+                                "Xin chào. Tôi đến lấy xe. Tên tôi là Olga Popova. Bên anh đã thay một chiếc lốp cho tôi.",
+                                "M: Yes, Ms. Popova. Your car is ready. Your bill is $133.",
+                                "Vâng, cô Popova. Xe của cô đã xong rồi ạ. Hóa đơn của cô là 133 đô la.",
+                                "W: That\u0027s quite a bit more than listed on your Web site. I thought the cost would be $98.",
+                                "Giá đó cao hơn khá nhiều so với mức niêm yết trên trang web của bên anh. Tôi cứ nghĩ chi phí chỉ là 98 đô la thôi.",
+                                "M: Let me look at the work order. It looks like I billed you for the wrong tire. Apologies—let me fix that. Also, if you\u0027d like to share your e-mail, I can sign you up for our rewards program.",
+                                "Để tôi xem lại phiếu sửa chữa. Có vẻ tôi đã tính nhầm tiền sang loại lốp khác cho cô rồi. Thành thật xin lỗi—để tôi sửa lại ngay. Ngoài ra, nếu cô muốn chia sẻ địa chỉ email, tôi có thể đăng ký cho cô tham gia chương trình khách hàng thân thiết của bên tôi.",
+                                "Tài liệu (Bảng giá lốp xe — Tire Model / Price per Tire):",
+                                "City Cruiser: $75",
+                                "Snow King: $98",
+                                "High Summit: $120",
+                                "Sport Plus: $133",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "62. What most likely is the woman?",
+                                "(Người phụ nữ nhiều khả năng là ai?)",
+                                "(A) A mechanic — Thợ sửa xe",
+                                "(B) A customer — Khách hàng",
+                                "(C) An auto parts supplier — Nhà cung cấp phụ tùng ô tô",
+                                "(D) A social media coordinator — Điều phối viên mạng xã hội",
+                                "63. Look at the graphic. Which tire model should have been listed on an invoice?",
+                                "(Nhìn vào bảng giá. Mẫu lốp xe nào lẽ ra phải được ghi trên hóa đơn?)",
+                                "(A) City Cruiser",
+                                "(B) Snow King",
+                                "(C) High Summit",
+                                "(D) Sport Plus",
+                                "64. What does the man invite the woman to share?",
+                                "(Người đàn ông mời người phụ nữ chia sẻ thông tin gì?)",
+                                "(A) Some consultant names — Tên một vài chuyên gia tư vấn",
+                                "(B) Some feedback — Một số ý kiến phản hồi",
+                                "(C) An e-mail address — Một địa chỉ email",
+                                "(D) A collection of photographs — Một bộ sưu tập ảnh"
+                            ]
+              },
+    "65-67":  {
+                  "track":  "65-67",
+                  "header":  "Câu 65–67 (W-Am / M-Au — Kèm tài liệu thông tin các loại gối)",
+                  "part":  "3",
+                  "answers":  {
+                                  "65":  "D",
+                                  "66":  "C",
+                                  "67":  "D"
+                              },
+                  "lines":  [
+                                "W: Hi. I want to buy a new pillow. I recently started waking up with a stiff neck, so I want something that will help me sleep better.",
+                                "Xin chào. Tôi muốn mua một chiếc gối mới. Gần đây tôi bắt đầu bị đau cứng cổ khi thức dậy, nên tôi muốn tìm thứ gì đó giúp ngủ ngon hơn.",
+                                "M: I can assist you with that. The first thing you should consider is the position you sleep in. Do you sleep on your back, your stomach, or your side?",
+                                "Tôi có thể hỗ trợ chị việc đó. Điều đầu tiên chị nên cân nhắc là tư thế ngủ của mình. Chị thường nằm ngửa, nằm sấp hay nằm nghiêng?",
+                                "W: On my side.",
+                                "Tôi nằm nghiêng.",
+                                "M: OK. For side sleepers, we recommend the Star Pillow. It\u0027s a firm pillow that will give you good support.",
+                                "Vâng. Đối với người nằm nghiêng, chúng tôi khuyên dùng gối Star Pillow. Đó là loại gối cứng sẽ giúp nâng đỡ tốt cho chị.",
+                                "W: Sounds great. One question, though. What\u0027s inside the pillow? I have an allergy to feathers.",
+                                "Nghe tuyệt đấy. Nhưng cho tôi hỏi một câu. Bên trong gối làm bằng gì vậy? Tôi bị dị ứng với lông vũ.",
+                                "M: This particular model is made with only nonallergenic materials.",
+                                "Riêng mẫu này chỉ được làm từ các chất liệu không gây dị ứng ạ.",
+                                "Tài liệu (Thông tin các loại gối):",
+                                "Moon Pillow: $20 — SOFT (Mềm)",
+                                "Serenity Pillow: $25 — MEDIUM (Vừa)",
+                                "Star Pillow: $30 — FIRM (Cứng)",
+                                "Tranquility Pillow: $45 — EXTRA FIRM (Siêu cứng)",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "65. Why does the woman want to buy a new pillow?",
+                                "(Tại sao người phụ nữ muốn mua một chiếc gối mới?)",
+                                "(A) Her pillow is old. — Gối của cô ấy đã cũ.",
+                                "(B) Her pillow is too small. — Gối của cô ấy quá nhỏ.",
+                                "(C) She heard about a new model. — Cô ấy nghe nói về một mẫu gối mới.",
+                                "(D) She developed a pain in her neck. — Cô ấy bị đau ở cổ.",
+                                "66. Look at the graphic. How much is the pillow that the man recommends?",
+                                "(Nhìn vào hình minh họa. Chiếc gối mà người đàn ông gợi ý có giá bao nhiêu?)",
+                                "(A) $20",
+                                "(B) $25",
+                                "(C) $30",
+                                "(D) $45",
+                                "67. What does the woman ask about?",
+                                "(Người phụ nữ hỏi về điều gì?)",
+                                "(A) A product warranty — Chế độ bảo hành sản phẩm",
+                                "(B) A promotional discount — Chương trình giảm giá khuyến mãi",
+                                "(C) The store\u0027s business hours — Giờ mở cửa của cửa hàng",
+                                "(D) The materials used in a product — Chất liệu được sử dụng trong sản phẩm"
+                            ]
+              },
+    "68-70":  {
+                  "track":  "68-70",
+                  "header":  "Câu 68–70 (W-Br / M-Au — Kèm sơ đồ Sales Process Steps)",
+                  "part":  "3",
+                  "answers":  {
+                                  "68":  "B",
+                                  "69":  "D",
+                                  "70":  "C"
+                              },
+                  "lines":  [
+                                "W: Welcome to the team. I hear you have a lot of experience designing software. We need some new ideas for our business software package we\u0027re developing.",
+                                "Chào mừng bạn gia nhập đội ngũ. Tôi nghe nói bạn có rất nhiều kinh nghiệm thiết kế phần mềm. Chúng tôi đang cần một số ý tưởng mới cho gói phần mềm doanh nghiệp mà chúng tôi đang phát triển.",
+                                "M: Thanks. I also help set up for the sales presentations. I just fixed a problem with the sound equipment in the conference room. By the way, you\u0027re in sales, right? Aren\u0027t you presenting to a new client next week?",
+                                "Cảm ơn bạn. Tôi cũng phụ giúp chuẩn bị cho các buổi thuyết trình bán hàng nữa. Tôi vừa sửa xong sự cố với thiết bị âm thanh trong phòng hội nghị. Nhân tiện, bạn làm bên bộ phận bán hàng đúng không? Tuần tới bạn có buổi thuyết trình với khách hàng mới phải không?",
+                                "W: Yes, I love sales. But I especially like the step where we\u0027re getting a lot of questions from clients. I can address doubts or objections and show them how the software really meets their needs.",
+                                "Đúng rồi, tôi rất yêu thích công việc bán hàng. Nhưng tôi đặc biệt thích bước mà chúng ta nhận được nhiều câu hỏi từ khách hàng. Tôi có thể giải đáp những băn khoăn hay phản đối và cho họ thấy phần mềm thực sự đáp ứng nhu cầu của họ như thế nào.",
+                                "Tài liệu (Các bước quy trình bán hàng — Sales Process Steps):",
+                                "1: Research Clients (Nghiên cứu khách hàng)",
+                                "2: Present Product (Giới thiệu sản phẩm)",
+                                "3: Address Questions (Giải đáp thắc mắc)",
+                                "4: Draft Sales Contracts (Soạn thảo hợp đồng bán hàng)",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "68. What is the man\u0027s area of expertise?",
+                                "(Lĩnh vực chuyên môn của người đàn ông là gì?)",
+                                "(A) Packaging new products — Đóng gói sản phẩm mới",
+                                "(B) Developing software — Phát triển phần mềm",
+                                "(C) Designing fitness equipment — Thiết kế thiết bị thể dục",
+                                "(D) Training employees — Đào tạo nhân viên",
+                                "69. According to the man, what did he recently do?",
+                                "(Theo lời người đàn ông, gần đây anh ấy đã làm gì?)",
+                                "(A) Reserve a conference room — Đặt phòng hội nghị",
+                                "(B) Complete some paperwork — Hoàn thành một số giấy tờ",
+                                "(C) Meet with a supervisor — Gặp người giám sát",
+                                "(D) Fix some equipment — Sửa chữa một số thiết bị",
+                                "70. Look at the graphic. Which step of the sales process does the woman especially enjoy?",
+                                "(Nhìn vào sơ đồ. Người phụ nữ đặc biệt thích bước nào trong quy trình bán hàng?)",
+                                "(A) Step 1",
+                                "(B) Step 2",
+                                "(C) Step 3",
+                                "(D) Step 4"
+                            ]
+              },
+    "71-73":  {
+                  "track":  "71-73",
+                  "header":  "Câu 71–73 (Trích đoạn cuộc họp — W-Am)",
+                  "part":  "4",
+                  "answers":  {
+                                  "71":  "D",
+                                  "72":  "B",
+                                  "73":  "C"
+                              },
+                  "lines":  [
+                                "Thank you for attending Port Jefferson\u0027s city council meeting. We have a lot on our agenda today.",
+                                "Cảm ơn quý vị đã tham dự cuộc họp hội đồng thành phố Port Jefferson. Hôm nay chúng ta có rất nhiều nội dung trong chương trình nghị sự.",
+                                "The first topic up for discussion is a request from the head of the city\u0027s water system. He wants to buy two UAVs—or underwater autonomous vehicles.",
+                                "Chủ đề đầu tiên cần thảo luận là đề xuất từ người đứng đầu hệ thống cấp nước của thành phố. Ông ấy muốn mua hai chiếc UAV—hay còn gọi là thiết bị lặn tự hành dưới nước.",
+                                "These remotely operated vehicles can be used to inspect, maintain, and repair equipment underwater. Now, each UAV costs 30,000 dollars, so this is a big decision for us.",
+                                "Những phương tiện điều khiển từ xa này có thể được dùng để kiểm tra, bảo trì và sửa chữa thiết bị dưới nước. Hiện tại, mỗi chiếc UAV có giá 30.000 đô la, nên đây là một quyết định lớn đối với chúng ta.",
+                                "But for perspective, the city spends more than that every year to hire divers to repair broken equipment. Let\u0027s hear more about it from the chief engineer.",
+                                "Nhưng để dễ hình dung, mỗi năm thành phố chi nhiều hơn số tiền đó để thuê thợ lặn sửa chữa các thiết bị hỏng hóc. Hãy cùng nghe thêm về vấn đề này từ kỹ sư trưởng.",
+                                "He\u0027s going to give us some details about the vehicles.",
+                                "Ông ấy sẽ cung cấp cho chúng ta một số thông tin chi tiết về các thiết bị này.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "71. What most likely is the speaker?",
+                                "(Người nói nhiều khả năng là ai?)",
+                                "(A) A geologist — Một nhà địa chất học",
+                                "(B) A boat captain — Một thuyền trưởng",
+                                "(C) A maintenance supervisor — Một người giám sát bảo trì",
+                                "(D) A city official — Một quan chức thành phố",
+                                "72. What is the speaker mainly discussing?",
+                                "(Người nói chủ yếu đang thảo luận về điều gì?)",
+                                "(A) Conducting a safety inspection — Tiến hành kiểm tra an toàn",
+                                "(B) Buying some new equipment — Mua một số thiết bị mới",
+                                "(C) Building a new facility — Xây dựng một cơ sở mới",
+                                "(D) Recruiting qualified staff — Tuyển dụng nhân viên đủ năng lực",
+                                "73. What will happen next?",
+                                "(Điều gì sẽ xảy ra tiếp theo?)",
+                                "(A) A survey will be administered. — Một cuộc khảo sát sẽ được thực hiện.",
+                                "(B) A video will be shown. — Một đoạn video sẽ được trình chiếu.",
+                                "(C) An expert will speak. — Một chuyên gia sẽ phát biểu.",
+                                "(D) A process will be demonstrated. — Một quy trình sẽ được trình diễn."
+                            ]
+              },
+    "74-76":  {
+                  "track":  "74-76",
+                  "header":  "Câu 74–76 (Lời giới thiệu — M-Cn)",
+                  "part":  "4",
+                  "answers":  {
+                                  "74":  "D",
+                                  "75":  "A",
+                                  "76":  "B"
+                              },
+                  "lines":  [
+                                "Team, I\u0027d like you to meet Alka Raj. She is the new safety and compliance officer for our pharmaceutical lab.",
+                                "Cả nhóm ơi, tôi muốn giới thiệu với mọi người cô Alka Raj. Cô ấy là nhân viên phụ trách an toàn và tuân thủ quy định mới cho phòng thí nghiệm dược phẩm của chúng ta.",
+                                "Alka will primarily review our safety practices and ensure they meet or exceed all current pharmaceutical industry standards. I\u0027m thrilled that she\u0027s here just in time to finish inspections before the due date to file our workplace safety paperwork.",
+                                "Alka sẽ chủ yếu rà soát các quy trình an toàn của chúng ta và đảm bảo chúng đáp ứng hoặc vượt qua mọi tiêu chuẩn hiện hành của ngành dược phẩm. Tôi rất vui mừng vì cô ấy đến đúng lúc để hoàn thành các đợt kiểm tra trước hạn chót nộp hồ sơ an toàn nơi làm việc của chúng ta.",
+                                "This will ensure that all the paperwork is submitted on time.",
+                                "Điều này sẽ đảm bảo toàn bộ giấy tờ được nộp đúng hạn.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "74. What type of industry does the speaker most likely work in?",
+                                "(Người nói nhiều khả năng làm việc trong ngành nào?)",
+                                "(A) Transportation — Vận tải",
+                                "(B) Hospitality — Khách sạn – nhà hàng",
+                                "(C) Construction — Xây dựng",
+                                "(D) Pharmaceutical — Dược phẩm",
+                                "75. What will be Alka Raj\u0027s job responsibility?",
+                                "(Trách nhiệm công việc của Alka Raj sẽ là gì?)",
+                                "(A) Ensuring compliance with safety practices — Đảm bảo tuân thủ các quy trình an toàn",
+                                "(B) Creating product development schedules — Lập lịch trình phát triển sản phẩm",
+                                "(C) Ordering new equipment — Đặt mua thiết bị mới",
+                                "(D) Hiring and training staff — Tuyển dụng và đào tạo nhân viên",
+                                "76. Why does the speaker say he is thrilled?",
+                                "(Tại sao người nói lại bảo anh ấy rất vui mừng?)",
+                                "(A) An employee will be promoted. — Một nhân viên sẽ được thăng chức.",
+                                "(B) Some deadlines will be met. — Một số thời hạn sẽ được đáp ứng.",
+                                "(C) Product sales have increased. — Doanh số sản phẩm đã tăng lên.",
+                                "(D) A trip abroad has been approved. — Một chuyến công tác nước ngoài đã được phê duyệt."
+                            ]
+              },
+    "77-79":  {
+                  "track":  "77-79",
+                  "header":  "Câu 77–79 (Trích đoạn cuộc họp — M-Au)",
+                  "part":  "4",
+                  "answers":  {
+                                  "77":  "B",
+                                  "78":  "B",
+                                  "79":  "D"
+                              },
+                  "lines":  [
+                                "Now, let\u0027s move on to another important topic. I know it\u0027s too cold in your offices right now to work comfortably.",
+                                "Bây giờ, chúng ta hãy chuyển sang một chủ đề quan trọng khác. Tôi biết hiện tại trong văn phòng của các bạn quá lạnh để có thể làm việc thoải mái.",
+                                "Even though we like to keep the conference room open for client meetings, you can work there until Marion adjusts the temperature. I\u0027ve e-mailed her twice, but she hasn\u0027t responded yet.",
+                                "Mặc dù chúng ta thường muốn để trống phòng hội nghị cho các cuộc họp với khách hàng, các bạn vẫn có thể làm việc ở đó cho đến khi Marion điều chỉnh lại nhiệt độ. Tôi đã gửi email cho cô ấy hai lần rồi, nhưng cô ấy vẫn chưa phản hồi.",
+                                "It\u0027s frustrating that we can\u0027t control the temperature in our own offices. That\u0027s Marion\u0027s job.",
+                                "Thật bực mình khi chúng ta không thể tự điều chỉnh nhiệt độ ngay trong văn phòng của mình. Đó là công việc của Marion.",
+                                "In the meantime, let me know if any other building issues have come up, and I\u0027ll report them to her.",
+                                "Trong lúc chờ đợi, hãy báo cho tôi biết nếu có bất kỳ vấn đề nào khác về tòa nhà phát sinh, và tôi sẽ báo cáo lại với cô ấy.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "77. What problem does the speaker mention?",
+                                "(Người nói đề cập đến vấn đề gì?)",
+                                "(A) Some clients are unhappy. — Một số khách hàng không hài lòng.",
+                                "(B) Some offices are too cold. — Một số văn phòng quá lạnh.",
+                                "(C) Some construction is too noisy. — Việc thi công quá ồn ào.",
+                                "(D) Some colleagues are sick. — Một số đồng nghiệp bị ốm.",
+                                "78. What are the listeners temporarily allowed to do?",
+                                "(Người nghe tạm thời được phép làm gì?)",
+                                "(A) Use their personal e-mail accounts — Sử dụng tài khoản email cá nhân",
+                                "(B) Work from a conference room — Làm việc tại phòng hội nghị",
+                                "(C) Go home early — Về nhà sớm",
+                                "(D) Close some windows — Đóng một số cửa sổ",
+                                "79. Who most likely is Marion?",
+                                "(Marion nhiều khả năng là ai?)",
+                                "(A) A cafeteria employee — Một nhân viên căng-tin",
+                                "(B) A parking garage attendant — Một nhân viên trông giữ bãi đỗ xe",
+                                "(C) A product supplier — Một nhà cung cấp sản phẩm",
+                                "(D) A building manager — Một người quản lý tòa nhà"
+                            ]
+              },
+    "80-82":  {
+                  "track":  "80-82",
+                  "header":  "Câu 80–82 (Trích đoạn cuộc họp — W-Am)",
+                  "part":  "4",
+                  "answers":  {
+                                  "80":  "B",
+                                  "81":  "B",
+                                  "82":  "D"
+                              },
+                  "lines":  [
+                                "I just want to have a quick meeting while we have all the nurses from the night shift and day shift here at the same time. First, per our safety policy, jewelry is not allowed when you\u0027re working with patients.",
+                                "Tôi chỉ muốn họp nhanh một chút nhân lúc có đầy đủ tất cả các y tá của ca đêm và ca ngày ở đây cùng lúc. Đầu tiên, theo chính sách an toàn của chúng ta, không được phép đeo trang sức khi đang làm việc với bệnh nhân.",
+                                "This is because rings or bracelets could easily puncture gloves. Also, remember that medical staff are not permitted to bring food or drinks into the clinical areas.",
+                                "Lý do là vì nhẫn hoặc vòng tay có thể dễ dàng làm thủng găng tay. Ngoài ra, hãy nhớ rằng nhân viên y tế không được phép mang đồ ăn hoặc thức uống vào khu vực lâm sàng.",
+                                "Of course, the break room is open 24 hours a day. Please talk to me if you have any questions.",
+                                "Tất nhiên, phòng nghỉ giải lao mở cửa 24 giờ mỗi ngày. Vui lòng trao đổi với tôi nếu các bạn có bất kỳ câu hỏi nào.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "80. Where is the meeting taking place?",
+                                "(Cuộc họp đang diễn ra ở đâu?)",
+                                "(A) At a pharmacy — Tại một hiệu thuốc",
+                                "(B) At a hospital — Tại một bệnh viện",
+                                "(C) At a car dealership — Tại một đại lý ô tô",
+                                "(D) At a jewelry store — Tại một cửa hàng trang sức",
+                                "81. What is the speaker mainly discussing?",
+                                "(Người nói chủ yếu đang thảo luận về điều gì?)",
+                                "(A) Business travel — Chuyến công tác",
+                                "(B) Company policies — Các chính sách của công ty/bệnh viện",
+                                "(C) Parking — Việc đỗ xe",
+                                "(D) Vacation — Kỳ nghỉ",
+                                "82. Why does the speaker say, \"the break room is open 24 hours a day\"?",
+                                "(Tại sao người nói lại nói \"phòng nghỉ giải lao mở cửa 24 giờ mỗi ngày\"?)",
+                                "(A) To disagree with an idea — Để không đồng tình với một ý kiến",
+                                "(B) To ask for assistance — Để nhờ hỗ trợ",
+                                "(C) To explain a schedule — Để giải thích một lịch trình",
+                                "(D) To suggest an alternative — Để gợi ý một lựa chọn thay thế"
+                            ]
+              },
+    "83-85":  {
+                  "track":  "83-85",
+                  "header":  "Câu 83–85 (Quảng cáo — M-Au)",
+                  "part":  "4",
+                  "answers":  {
+                                  "83":  "A",
+                                  "84":  "D",
+                                  "85":  "D"
+                              },
+                  "lines":  [
+                                "Ready to get your customers\u0027 attention? Postela makes high-quality posters that are easy to order and easy to display in your store.",
+                                "Bạn đã sẵn sàng thu hút sự chú ý của khách hàng chưa? Postela sản xuất các tấm áp phích chất lượng cao, dễ đặt hàng và dễ trưng bày trong cửa hàng của bạn.",
+                                "Whether you need just one or 2,000 posters, Postela has you covered. As always, Postela offers great discounts on bulk orders.",
+                                "Dù bạn chỉ cần một tấm hay 2.000 tấm áp phích, Postela đều có thể đáp ứng. Như thường lệ, Postela luôn có mức giảm giá hấp dẫn cho các đơn hàng số lượng lớn.",
+                                "Order 100 or more posters for as low as 80 cents per poster. And what\u0027s really unique, Postela has officially licensed images from your favorite movies, video games, and sports teams that can be easily added to your posters.",
+                                "Đặt từ 100 tấm áp phích trở lên với giá chỉ từ 80 xu mỗi tấm. Và điều thực sự độc đáo là Postela có các hình ảnh được cấp phép chính thức từ những bộ phim, trò chơi điện tử và đội thể thao yêu thích của bạn để dễ dàng thêm vào áp phích.",
+                                "In your order, just make sure to indicate the images and message you\u0027d like included. The crew at Postela will take care of the rest!",
+                                "Trong đơn đặt hàng, bạn chỉ cần ghi rõ hình ảnh và thông điệp bạn muốn đưa vào. Đội ngũ tại Postela sẽ lo liệu phần còn lại!",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "83. Who is the advertisement intended for?",
+                                "(Quảng cáo này hướng đến đối tượng nào?)",
+                                "(A) Store owners — Chủ cửa hàng",
+                                "(B) Tour guides — Hướng dẫn viên du lịch",
+                                "(C) Interior designers — Nhà thiết kế nội thất",
+                                "(D) Paper manufacturers — Nhà sản xuất giấy",
+                                "84. How can the listeners receive a discount?",
+                                "(Người nghe có thể nhận được giảm giá bằng cách nào?)",
+                                "(A) By entering a code — Bằng cách nhập mã",
+                                "(B) By writing a review — Bằng cách viết đánh giá",
+                                "(C) By using a special link — Bằng cách sử dụng liên kết đặc biệt",
+                                "(D) By ordering large quantities — Bằng cách đặt hàng số lượng lớn",
+                                "85. What does the speaker emphasize about a product?",
+                                "(Người nói nhấn mạnh điều gì về một sản phẩm?)",
+                                "(A) Shipping costs are included. — Đã bao gồm phí vận chuyển.",
+                                "(B) It is available in many sizes. — Có nhiều kích cỡ khác nhau.",
+                                "(C) There are several framing options. — Có nhiều tùy chọn đóng khung.",
+                                "(D) Licensed images are available. — Có sẵn các hình ảnh được cấp phép."
+                            ]
+              },
+    "86-88":  {
+                  "track":  "86-88",
+                  "header":  "Câu 86–88 (Thông báo — M-Cn)",
+                  "part":  "4",
+                  "answers":  {
+                                  "86":  "C",
+                                  "87":  "A",
+                                  "88":  "B"
+                              },
+                  "lines":  [
+                                "Hello, and welcome to this West Peak Rail service to Archerville. On our train today, you should take advantage of all the services we have to offer—including our café car, which is fully stocked with refreshments, and the observation car, with its floor-to-ceiling windows.",
+                                "Xin chào và chào mừng quý khách đến với chuyến tàu của hãng West Peak Rail đi Archerville. Trên chuyến tàu của chúng ta hôm nay, quý khách hãy tận hưởng tất cả các dịch vụ mà chúng tôi cung cấp—bao gồm toa cà phê được chuẩn bị đầy đủ đồ ăn nhẹ và thức uống, cùng toa ngắm cảnh với cửa sổ kính suốt từ sàn đến trần.",
+                                "Our wireless Internet service has also been upgraded! You can connect to our complimentary service using the access code printed on your ticket.",
+                                "Dịch vụ Internet không dây của chúng tôi cũng đã được nâng cấp! Quý khách có thể kết nối với dịch vụ miễn phí của chúng tôi bằng mã truy cập được in trên vé của mình.",
+                                "Now, we\u0027re operating on schedule right now, but there\u0027s significant maintenance work on the track ahead. I\u0027ll continue to provide updates throughout our journey.",
+                                "Hiện tại, chúng ta đang chạy đúng lịch trình, nhưng phía trước có công tác bảo trì đường ray khá lớn. Tôi sẽ tiếp tục cập nhật thông tin trong suốt hành trình của chúng ta.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "86. What is the announcement mostly about?",
+                                "(Thông báo chủ yếu nói về điều gì?)",
+                                "(A) A renovated station — Một nhà ga được cải tạo",
+                                "(B) A frequent-traveler program — Một chương trình khách hàng thường xuyên",
+                                "(C) Services on a train — Các dịch vụ trên tàu hỏa",
+                                "(D) Some new train destinations — Một số điểm đến mới của tàu hỏa",
+                                "87. According to the speaker, what can be found on a ticket?",
+                                "(Theo lời người nói, có thể tìm thấy gì trên vé tàu?)",
+                                "(A) An access code — Một mã truy cập",
+                                "(B) A discount coupon — Một phiếu giảm giá",
+                                "(C) An assistance telephone number — Một số điện thoại hỗ trợ",
+                                "(D) A layout of the train — Sơ đồ của đoàn tàu",
+                                "88. What does the speaker mean when he says, \"there\u0027s significant maintenance work on the track ahead\"?",
+                                "(Người nói có ý gì khi nói \"phía trước có công tác bảo trì đường ray khá lớn\"?)",
+                                "(A) The listeners cannot visit a specific station. — Hành khách không thể đến một nhà ga cụ thể.",
+                                "(B) The listeners should anticipate some delays. — Hành khách nên dự liệu trước một số sự chậm trễ.",
+                                "(C) The listeners may need to plan alternate routes. — Hành khách có thể cần lên kế hoạch cho lộ trình thay thế.",
+                                "(D) The listeners will receive a ticket refund. — Hành khách sẽ được hoàn tiền vé."
+                            ]
+              },
+    "89-91":  {
+                  "track":  "89-91",
+                  "header":  "Câu 89–91 (Tin nhắn điện thoại — W-Br)",
+                  "part":  "4",
+                  "answers":  {
+                                  "89":  "B",
+                                  "90":  "A",
+                                  "91":  "C"
+                              },
+                  "lines":  [
+                                "Hi. This is Marina Aljohani.",
+                                "Xin chào. Tôi là Marina Aljohani.",
+                                "I\u0027m the superintendent of the Trenton municipal water department. I\u0027m calling because we need to replace several maintenance hole covers on our city streets.",
+                                "Tôi là giám đốc sở cấp nước thành phố Trenton. Tôi gọi vì chúng tôi cần thay thế một số nắp hố ga bảo trì trên các tuyến đường trong thành phố.",
+                                "These covers are essential for preventing too much debris from entering the water system. I noticed on your Web site that your company casts many different types of metal products, including maintenance hole covers.",
+                                "Những chiếc nắp này rất cần thiết để ngăn quá nhiều rác thải trôi vào hệ thống nước. Tôi thấy trên trang web của quý công ty có đúc nhiều loại sản phẩm kim loại khác nhau, bao gồm cả nắp hố ga bảo trì.",
+                                "I\u0027d like to find out how much it would cost to make 30 new covers. Please call our office at 555-0102.",
+                                "Tôi muốn tìm hiểu xem chi phí để sản xuất 30 chiếc nắp mới là bao nhiêu. Vui lòng gọi cho văn phòng chúng tôi theo số 555-0102.",
+                                "While I\u0027ll be away most of next week, Lihong Hao, the assistant superintendent, will be in the office. She can take your call.",
+                                "Dù tuần tới tôi sẽ đi vắng phần lớn thời gian, nhưng Lihong Hao, phó giám đốc, sẽ có mặt ở văn phòng. Cô ấy có thể nghe điện thoại của bạn.",
+                                "Thank you.",
+                                "Xin cảm ơn.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "89. Who is the speaker?",
+                                "(Người nói là ai?)",
+                                "(A) A plumber — Một thợ sửa ống nước",
+                                "(B) A city employee — Một nhân viên của thành phố",
+                                "(C) A bank supervisor — Một người giám sát ngân hàng",
+                                "(D) A swimming pool cleaner — Một người vệ sinh hồ bơi",
+                                "90. Why is the woman calling?",
+                                "(Tại sao người phụ nữ lại gọi điện?)",
+                                "(A) To request a price quote — Để yêu cầu báo giá",
+                                "(B) To cancel an order — Để hủy đơn hàng",
+                                "(C) To report a malfunction — Để báo cáo sự cố",
+                                "(D) To respond to an inquiry — Để phản hồi một yêu cầu",
+                                "91. What does the speaker say about Lihong Hao?",
+                                "(Người nói cho biết điều gì về Lihong Hao?)",
+                                "(A) She has a professional certification. — Cô ấy có chứng chỉ chuyên môn.",
+                                "(B) She is an environmental expert. — Cô ấy là một chuyên gia môi trường.",
+                                "(C) She will be available next week. — Cô ấy sẽ có mặt vào tuần tới.",
+                                "(D) She has recently been promoted. — Cô ấy mới được thăng chức gần đây."
+                            ]
+              },
+    "92-94":  {
+                  "track":  "92-94",
+                  "header":  "Câu 92–94 (Tin nhắn điện thoại — M-Cn)",
+                  "part":  "4",
+                  "answers":  {
+                                  "92":  "A",
+                                  "93":  "B",
+                                  "94":  "C"
+                              },
+                  "lines":  [
+                                "Hi, Ms. Alvarez. I\u0027m calling to let you know I e-mailed the price estimate you requested for the replacement of your metal roof.",
+                                "Chào cô Alvarez. Tôi gọi để báo cho cô biết tôi đã gửi qua email bảng ước tính chi phí mà cô yêu cầu cho việc thay mái tôn kim loại của cô rồi.",
+                                "I\u0027m sure you\u0027ve received lower estimates from other businesses. But you should know, I only use the highest-quality materials in my work.",
+                                "Tôi chắc chắn rằng cô đã nhận được những báo giá thấp hơn từ các đơn vị khác. Nhưng cô nên biết rằng tôi chỉ sử dụng những vật liệu chất lượng cao nhất trong công việc của mình.",
+                                "Please check out the reviews on my Web site if you have any doubts. I know you hoped that I\u0027d complete the project before you go away on your vacation, but I\u0027m completely booked for the month of March.",
+                                "Xin hãy xem qua các đánh giá trên trang web của tôi nếu cô có bất kỳ băn khoăn nào. Tôi biết cô hy vọng tôi sẽ hoàn thành dự án trước khi cô đi nghỉ mát, nhưng lịch của tôi đã kín hoàn toàn trong tháng Ba rồi.",
+                                "I could start at the beginning of April, though. I look forward to hearing back from you soon.",
+                                "Tuy nhiên, tôi có thể bắt đầu vào đầu tháng Tư. Tôi rất mong sớm nhận được phản hồi từ cô.",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "92. What industry does the speaker most likely work in?",
+                                "(Người nói nhiều khả năng làm việc trong ngành nào?)",
+                                "(A) Construction — Xây dựng",
+                                "(B) Transportation — Vận tải",
+                                "(C) Marketing — Tiếp thị",
+                                "(D) Shipping — Giao nhận vận chuyển",
+                                "93. Why does the speaker say, \"I only use the highest-quality materials in my work\"?",
+                                "(Tại sao người nói lại nói \"Tôi chỉ sử dụng những vật liệu chất lượng cao nhất trong công việc của mình\"?)",
+                                "(A) To recommend a product — Để giới thiệu một sản phẩm",
+                                "(B) To justify a price — Để giải thích/chứng minh cho mức giá",
+                                "(C) To refuse an offer — Để từ chối một lời đề nghị",
+                                "(D) To request a promotion — Để yêu cầu thăng chức",
+                                "94. What does the speaker say could happen in April?",
+                                "(Người nói cho biết điều gì có thể xảy ra vào tháng Tư?)",
+                                "(A) An employee could retire. — Một nhân viên có thể nghỉ hưu.",
+                                "(B) An invoice could arrive. — Một hóa đơn có thể được gửi tới.",
+                                "(C) A project could begin. — Một dự án có thể bắt đầu.",
+                                "(D) A price could increase. — Một mức giá có thể tăng."
+                            ]
+              },
+    "95-97":  {
+                  "track":  "95-97",
+                  "header":  "Câu 95–97 (Bài nói chuyện — M-Au — Kèm bảng Inventory Report)",
+                  "part":  "4",
+                  "answers":  {
+                                  "95":  "D",
+                                  "96":  "C",
+                                  "97":  "A"
+                              },
+                  "lines":  [
+                                "The time is right for Snowville Refrigeration to begin marketing our commercial refrigerators internationally. Due to supply chain problems, many companies that manufacture refrigerators are low on inventory.",
+                                "Đã đến thời điểm thích hợp để Snowville Refrigeration bắt đầu tiếp thị dòng tủ lạnh thương mại của chúng ta ra thị trường quốc tế. Do các vấn đề về chuỗi cung ứng, nhiều công ty sản xuất tủ lạnh đang bị thiếu hụt hàng tồn kho.",
+                                "Their customers are on long wait lists to receive their products. However, our most popular model is in stock—we currently have 380 of them available.",
+                                "Khách hàng của họ phải nằm trong danh sách chờ đợi rất lâu mới nhận được sản phẩm. Tuy nhiên, mẫu bán chạy nhất của chúng ta hiện đang có sẵn trong kho—chúng ta đang có 380 chiếc sẵn sàng giao.",
+                                "Considering this, I\u0027m going to assemble a team to come up with a viable marketing plan.",
+                                "Xét đến điều này, tôi sẽ tập hợp một nhóm để xây dựng một kế hoạch tiếp thị khả thi.",
+                                "Tài liệu (Báo cáo tồn kho — Inventory Report):",
+                                "JH-883: 265",
+                                "JK-966: 400",
+                                "LH-655: 380",
+                                "LK-303: 410",
+                                "Câu hỏi \u0026 Đáp án:",
+                                "95. What is the talk mainly about?",
+                                "(Bài nói chủ yếu đề cập đến vấn đề gì?)",
+                                "(A) Merging with another company — Sáp nhập với một công ty khác",
+                                "(B) Revising an inspection process — Sửa đổi quy trình kiểm tra",
+                                "(C) Building a new manufacturing plant — Xây dựng một nhà máy sản xuất mới",
+                                "(D) Selling products internationally — Bán sản phẩm ra thị trường quốc tế",
+                                "96. Look at the graphic. What is the company\u0027s top-selling refrigerator model?",
+                                "(Nhìn vào bảng báo cáo. Mẫu tủ lạnh bán chạy nhất của công ty là mẫu nào?)",
+                                "(A) JH-883",
+                                "(B) JK-966",
+                                "(C) LH-655",
+                                "(D) LK-303",
+                                "97. What does the speaker say he will do?",
+                                "(Người nói cho biết ông ấy sẽ làm gì?)",
+                                "(A) Put together a team — Tập hợp một nhóm làm việc",
+                                "(B) Visit a business partner — Thăm một đối tác kinh doanh",
+                                "(C) Sign a contract — Ký hợp đồng",
+                                "(D) Prepare a presentation — Chuẩn bị một bài thuyết trình"
+                            ]
+              },
+    "98-100":  {
+                   "track":  "98-100",
+                   "header":  "Câu 98–100 (Tin nhắn ghi âm — W-Br — Kèm lịch trình Wilson Park-Tuesday Tour Schedule)",
+                   "part":  "4",
+                   "answers":  {
+                                   "98":  "C",
+                                   "99":  "C",
+                                   "100":  "A"
+                               },
+                   "lines":  [
+                                 "Thank you for calling the Wilson Park visitor center. Due to the high volume of visitors in the summer, as well as limited parking, we encourage everyone to take the city bus to the park.",
+                                 "Cảm ơn bạn đã gọi đến trung tâm du khách công viên Wilson. Do lượng khách tham quan đông vào mùa hè cũng như chỗ đỗ xe có hạn, chúng tôi khuyến khích mọi người đi xe buýt thành phố đến công viên.",
+                                 "Most of the tours are booked for today, but we still have spots open for the mountain bike tour. And remember, there are plenty of things you can do around the park on your own.",
+                                 "Hầu hết các tour hôm nay đều đã kín chỗ, nhưng chúng tôi vẫn còn chỗ trống cho tour xe đạp địa hình leo núi. Và hãy nhớ rằng, có rất nhiều hoạt động bạn có thể tự mình trải nghiệm quanh công viên.",
+                                 "As you enter the park, brochures are available with maps of all the hiking trails located throughout the park.",
+                                 "Ngay khi bước vào công viên, bạn có thể lấy các tờ rơi có kèm bản đồ của tất cả các đường mòn đi bộ đường dài nằm khắp trong công viên.",
+                                 "Lịch trình (Wilson Park — Tuesday Tour Schedule):",
+                                 "10:00 A.M.: Cave Exploration (Khám phá hang động)",
+                                 "12:30 P.M.: Boat Tour (Tham quan bằng thuyền)",
+                                 "1:45 P.M.: Mountain Bike Ride (Đạp xe địa hình leo núi)",
+                                 "3:30 P.M.: Bird-Watching (Ngắm chim)",
+                                 "Câu hỏi \u0026 Đáp án:",
+                                 "98. What does the speaker encourage the listeners to do?",
+                                 "(Người nói khuyến khích người nghe làm gì?)",
+                                 "(A) Visit a gift shop — Ghé thăm cửa hàng quà tặng",
+                                 "(B) Buy an annual membership — Mua thẻ thành viên năm",
+                                 "(C) Use public transportation — Sử dụng phương tiện giao thông công cộng",
+                                 "(D) Make a reservation online — Đặt chỗ trực tuyến",
+                                 "99. Look at the graphic. When can the listeners book a tour today?",
+                                 "(Nhìn vào lịch trình. Hôm nay người nghe có thể đặt tour vào lúc nào?)",
+                                 "(A) At 10:00 A.M.",
+                                 "(B) At 12:30 P.M.",
+                                 "(C) At 1:45 P.M.",
+                                 "(D) At 3:30 P.M.",
+                                 "100. What does the speaker say about some brochures?",
+                                 "(Người nói cho biết điều gì về các tờ rơi?)",
+                                 "(A) They contain trail maps. — Chúng có chứa bản đồ đường mòn.",
+                                 "(B) They contain discount coupons. — Chúng có chứa phiếu giảm giá.",
+                                 "(C) They list a schedule of holidays. — Chúng liệt kê lịch nghỉ lễ.",
+                                 "(D) They list volunteer opportunities. — Chúng liệt kê các cơ hội tình nguyện."
+                             ]
+               }
+}
