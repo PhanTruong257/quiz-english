@@ -99,6 +99,10 @@ export default function AudioPlayerPanel() {
   const audioSrc = useMemo(() => {
     const localKey = `E26-T${selectedTest}-${currentTrack}.mp3`;
     if (localFiles[localKey]) return localFiles[localKey];
+    const testNum = Number(selectedTest);
+    if (testNum >= 5 && testNum <= 10) {
+      return `/audio/${localKey}`;
+    }
     return `/api/audio?test=${selectedTest}&track=${currentTrack}`;
   }, [selectedTest, currentTrack, localFiles]);
 
