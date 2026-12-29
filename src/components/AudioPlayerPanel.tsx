@@ -73,6 +73,7 @@ export default function AudioPlayerPanel() {
   const [showPanel, setShowPanel] = useState<boolean>(true);
   const [panelTab, setPanelTab] = useState<"script" | "pdf">("script");
   const [revealScript, setRevealScript] = useState<boolean>(true);
+  const [showVi, setShowVi] = useState<boolean>(true);
   const [showAnswers, setShowAnswers] = useState<boolean>(false);
   const [pdfType, setPdfType] = useState<"transcript_vi" | "listening">("transcript_vi");
   const [transcripts, setTranscripts] = useState<Record<string, TrackTranscript>>({});
@@ -561,7 +562,18 @@ export default function AudioPlayerPanel() {
               </div>
 
               {panelTab === "script" ? (
-                <div className="flex items-center gap-1.5">
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setShowVi((v) => !v)}
+                    className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition ${
+                      showVi
+                        ? "bg-indigo-50 text-indigo-700 border-indigo-200"
+                        : "bg-white text-slate-600 border-slate-200 hover:bg-slate-100"
+                    }`}
+                  >
+                    Dịch TV: {showVi ? "Bật" : "Tắt"}
+                  </button>
                   <button
                     type="button"
                     onClick={() => setRevealScript((v) => !v)}
@@ -653,73 +665,215 @@ export default function AudioPlayerPanel() {
                         </button>
                       </div>
                     ) : (
-                      <div className="space-y-1.5 text-[13.5px] leading-relaxed">
+                      <div className="space-y-2.5 text-[13.5px] leading-relaxed">
                         {(() => {
+                          const lines = currentTranscript.lines;
+                          const nodes: React.ReactNode[] = [];
                           let activeQuestion =
                             currentTranscript.part === "1" || currentTranscript.part === "2"
                               ? String(Number(currentTranscript.track))
                               : "";
-                          return currentTranscript.lines.map((line, idx) => {
-                            const qMatch = line.match(/^(\d{1,3})\.\s+/);
-                            if (qMatch) activeQuestion = qMatch[1];
 
+                          for (let i = 0; i < lines.length; i++) {
+                            const line = lines[i];
+                            const nextLine = i + 1 < lines.length ? lines[i + 1] : "";
+
+                            // Section divider for Part 3/4 questions
                             if (line === "Câu hỏi & Đáp án:") {
-                              return (
+                              nodes.push(
                                 <div
-                                  key={idx}
-                                  className="pt-3 mt-3 border-t border-slate-200 text-xs font-bold uppercase tracking-wider text-indigo-600"
+                                  key={`sec-${i}`}
+                                  className="pt-3 mt-3 border-t-2 border-indigo-100 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-indigo-600"
                                 >
-                                  {line}
+                                  <span>{line}</span>
                                 </div>
                               );
+                              continue;
                             }
 
-                            const optMatch = line.match(/^\(([ABCD])\)\s+/);
+                            // Option line (A)/(B)/(C)/(D)
+                            const optMatch = line.match(/^\(([ABCD])\)\s+(.+)$/);
                             if (optMatch) {
                               const letter = optMatch[1];
+                              const body = optMatch[2];
                               const isCorrect =
                                 showAnswers &&
                                 activeQuestion &&
                                 currentTranscript.answers[activeQuestion] === letter;
-                              return (
+
+                              // Check if inline "English — Vietnamese" (Part 2, Part 3/4) or next line is Vietnamese (Part 1)
+                              let enText = body;
+                              let viText = "";
+                              const inlineSplit = body.split(/\s+—\s+/);
+                              if (inlineSplit.length >= 2) {
+                                enText = inlineSplit[0];
+                                viText = inlineSplit.slice(1).join(" — ");
+                              } else if (
+                                nextLine &&
+                                !/^\([ABCD]\)\s+/.test(nextLine) &&
+                                !/^\d{1,3}\.\s+/.test(nextLine) &&
+                                nextLine !== "Câu hỏi & Đáp án:"
+                              ) {
+                                viText = nextLine;
+                                i++; // consume paired Vietnamese line
+                              }
+
+                              nodes.push(
                                 <div
-                                  key={idx}
-                                  className={`px-3 py-1.5 rounded-lg border text-[13px] ${
+                                  key={`opt-${i}`}
+                                  className={`px-3.5 py-2.5 rounded-xl border transition ${
                                     isCorrect
-                                      ? "bg-emerald-50 border-emerald-300 text-emerald-900 font-semibold"
-                                      : "bg-slate-50/70 border-slate-200/70 text-slate-800"
+                                      ? "bg-emerald-50 border-emerald-300 shadow-xs"
+                                      : "bg-slate-50/70 border-slate-200/80"
                                   }`}
                                 >
+                                  <div className="flex items-start gap-2">
+                                    <span
+                                      className={`inline-flex items-center justify-center w-5 h-5 rounded-full text-[11px] font-bold shrink-0 mt-0.5 ${
+                                        isCorrect
+                                          ? "bg-emerald-600 text-white"
+                                          : "bg-slate-200 text-slate-700"
+                                      }`}
+                                    >
+                                      {letter}
+                                    </span>
+                                    <div className="flex-1 min-w-0">
+                                      <div
+                                        className={`font-semibold ${
+                                          isCorrect ? "text-emerald-950" : "text-slate-900"
+                                        }`}
+                                      >
+                                        {enText}
+                                      </div>
+                                      {showVi && viText && (
+                                        <div
+                                          className={`mt-1 text-[12.5px] italic pl-2.5 border-l-2 ${
+                                            isCorrect
+                                              ? "text-emerald-700 border-emerald-300"
+                                              : "text-slate-500 border-slate-300"
+                                          }`}
+                                        >
+                                          {viText}
+                                        </div>
+                                      )}
+                                    </div>
+                                  </div>
+                                </div>
+                              );
+                              continue;
+                            }
+
+                            // Question line in Part 3/4 (e.g. "32. What does...")
+                            const qMatch = line.match(/^(\d{1,3})\.\s+(.+)$/);
+                            if (qMatch) {
+                              activeQuestion = qMatch[1];
+                              const viQ =
+                                nextLine && /^\(.+\)$/.test(nextLine) ? nextLine.slice(1, -1) : "";
+                              if (viQ) i++;
+                              nodes.push(
+                                <div
+                                  key={`q-${i}`}
+                                  className="pt-2.5 mt-1 border-t border-slate-100 first:border-t-0 first:pt-0"
+                                >
+                                  <div className="flex items-start gap-2">
+                                    <span className="px-2 py-0.5 rounded-md bg-indigo-100 text-indigo-700 text-xs font-bold shrink-0 mt-0.5">
+                                      {qMatch[1]}
+                                    </span>
+                                    <div>
+                                      <div className="font-bold text-slate-900">{qMatch[2]}</div>
+                                      {showVi && viQ && (
+                                        <div className="mt-0.5 text-[12.5px] italic text-slate-500">
+                                          {viQ}
+                                        </div>
+                                      )}
+                                    </div>
+                                  </div>
+                                </div>
+                              );
+                              continue;
+                            }
+
+                            // Part 2 Question ("Q: ...") or Part 3/4 Dialogue turn ("W:", "M:", "M1:", "W2:")
+                            const turnMatch = line.match(/^(Q|W\d?|M\d?|Speaker\s*\d?):\s+(.+)$/i);
+                            if (turnMatch) {
+                              const speaker = turnMatch[1];
+                              const enText = turnMatch[2];
+                              const isQ = speaker.toUpperCase() === "Q";
+                              const isWoman = /^W/i.test(speaker);
+                              const viText =
+                                nextLine &&
+                                !/^(Q|W\d?|M\d?|Speaker\s*\d?):/i.test(nextLine) &&
+                                !/^\([ABCD]\)\s+/.test(nextLine) &&
+                                nextLine !== "Câu hỏi & Đáp án:"
+                                  ? nextLine
+                                  : "";
+                              if (viText) i++;
+
+                              nodes.push(
+                                <div
+                                  key={`turn-${i}`}
+                                  className={`p-3 rounded-xl border ${
+                                    isQ
+                                      ? "bg-indigo-50/70 border-indigo-200"
+                                      : "bg-white border-slate-200/80 shadow-2xs"
+                                  }`}
+                                >
+                                  <div className="flex items-start gap-2.5">
+                                    <span
+                                      className={`px-2 py-0.5 rounded-md text-[11px] font-bold shrink-0 mt-0.5 ${
+                                        isQ
+                                          ? "bg-indigo-600 text-white"
+                                          : isWoman
+                                          ? "bg-rose-100 text-rose-700"
+                                          : "bg-sky-100 text-sky-700"
+                                      }`}
+                                    >
+                                      {speaker}
+                                    </span>
+                                    <div className="flex-1 min-w-0">
+                                      <div className="font-semibold text-slate-900">{enText}</div>
+                                      {showVi && viText && (
+                                        <div className="mt-1.5 text-[12.5px] italic text-slate-500 pl-2.5 border-l-2 border-indigo-200">
+                                          {viText}
+                                        </div>
+                                      )}
+                                    </div>
+                                  </div>
+                                </div>
+                              );
+                              continue;
+                            }
+
+                            // Part 4 Monologue / fallback English+Vietnamese pair
+                            const hasNextVi =
+                              nextLine &&
+                              nextLine !== "Câu hỏi & Đáp án:" &&
+                              !/^\([ABCD]\)\s+/.test(nextLine) &&
+                              !/^\d{1,3}\.\s+/.test(nextLine);
+                            if (hasNextVi) {
+                              i++;
+                              nodes.push(
+                                <div
+                                  key={`mono-${i}`}
+                                  className="p-3 rounded-xl border bg-white border-slate-200/80"
+                                >
+                                  <div className="font-semibold text-slate-900">{line}</div>
+                                  {showVi && (
+                                    <div className="mt-1.5 text-[12.5px] italic text-slate-500 pl-2.5 border-l-2 border-indigo-200">
+                                      {nextLine}
+                                    </div>
+                                  )}
+                                </div>
+                              );
+                            } else {
+                              nodes.push(
+                                <div key={`line-${i}`} className="text-slate-600 px-1">
                                   {line}
                                 </div>
                               );
                             }
-
-                            const isEnglishLine =
-                              /^(Q:|W\d?:|M\d?:|\d{1,3}\.\s)/.test(line) ||
-                              (idx > 0 && currentTranscript.lines[idx - 1]?.match(/^\([ABCD]\)\s+/) === null && /^[A-Za-z0-9"'\(\[]/.test(line) && !/^\(/.test(line));
-
-                            if (/^\(/.test(line) && !optMatch) {
-                              return (
-                                <div key={idx} className="text-slate-500 text-[13px] pb-1">
-                                  {line}
-                                </div>
-                              );
-                            }
-
-                            return (
-                              <div
-                                key={idx}
-                                className={
-                                  isEnglishLine
-                                    ? "font-semibold text-slate-900 pt-1.5"
-                                    : "text-slate-600 pb-0.5"
-                                }
-                              >
-                                {line}
-                              </div>
-                            );
-                          });
+                          }
+                          return nodes;
                         })()}
                       </div>
                     )}
