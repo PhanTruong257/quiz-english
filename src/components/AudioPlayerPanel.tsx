@@ -72,7 +72,7 @@ export default function AudioPlayerPanel() {
   const [focusMode, setFocusMode] = useState<boolean>(true);
   const [showPanel, setShowPanel] = useState<boolean>(true);
   const [panelTab, setPanelTab] = useState<"script" | "pdf">("script");
-  const [revealScript, setRevealScript] = useState<boolean>(true);
+  const [showScriptText, setShowScriptText] = useState<boolean>(false);
   const [showVi, setShowVi] = useState<boolean>(true);
   const [showAnswers, setShowAnswers] = useState<boolean>(false);
   const [pdfType, setPdfType] = useState<"transcript_vi" | "listening">("transcript_vi");
@@ -576,15 +576,15 @@ export default function AudioPlayerPanel() {
                   </button>
                   <button
                     type="button"
-                    onClick={() => setRevealScript((v) => !v)}
+                    onClick={() => setShowScriptText((v) => !v)}
                     className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition ${
-                      revealScript
-                        ? "bg-white text-slate-700 border-slate-200 hover:bg-slate-100"
-                        : "bg-amber-50 text-amber-700 border-amber-300"
+                      showScriptText
+                        ? "bg-indigo-600 text-white border-indigo-600"
+                        : "bg-amber-50 text-amber-700 border-amber-300 hover:bg-amber-100"
                     }`}
                   >
-                    {revealScript ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
-                    {revealScript ? "Che chữ" : "Hiện chữ"}
+                    {showScriptText ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
+                    {showScriptText ? "Ẩn Script" : "Hiện Script"}
                   </button>
                   <button
                     type="button"
@@ -650,25 +650,51 @@ export default function AudioPlayerPanel() {
                       )}
                     </div>
 
-                    {!revealScript ? (
+                    {!showScriptText && (currentTranscript.part === "1" || currentTranscript.part === "2") ? (
                       <div className="py-16 text-center space-y-3">
                         <p className="text-sm text-slate-500">
-                          Script đang được che để bạn luyện nghe chủ động.
+                          Script Part {currentTranscript.part} đang ẩn để bạn luyện nghe trước.
                         </p>
                         <button
                           type="button"
-                          onClick={() => setRevealScript(true)}
+                          onClick={() => setShowScriptText(true)}
                           className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold shadow-sm"
                         >
                           <Eye className="w-4 h-4" />
-                          Mở Script xem ngay
+                          Hiện Script xem ngay
                         </button>
                       </div>
                     ) : (
                       <div className="space-y-2.5 text-[13.5px] leading-relaxed">
                         {(() => {
-                          const lines = currentTranscript.lines;
+                          const allLines = currentTranscript.lines;
+                          const qSepIdx = allLines.indexOf("Câu hỏi & Đáp án:");
+                          const isPart34 = currentTranscript.part === "3" || currentTranscript.part === "4";
+                          const lines =
+                            !showScriptText && isPart34 && qSepIdx !== -1
+                              ? allLines.slice(qSepIdx)
+                              : allLines;
+
                           const nodes: React.ReactNode[] = [];
+                          if (!showScriptText && isPart34 && qSepIdx !== -1) {
+                            nodes.push(
+                              <div
+                                key="hidden-script-banner"
+                                className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-amber-50/80 border border-amber-200 text-xs text-amber-800"
+                              >
+                                <span>Đoạn hội thoại / bài nói đang ẩn để bạn luyện nghe với câu hỏi bên dưới.</span>
+                                <button
+                                  type="button"
+                                  onClick={() => setShowScriptText(true)}
+                                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-semibold"
+                                >
+                                  <Eye className="w-3.5 h-3.5" />
+                                  Hiện Script
+                                </button>
+                              </div>
+                            );
+                          }
+
                           let activeQuestion =
                             currentTranscript.part === "1" || currentTranscript.part === "2"
                               ? String(Number(currentTranscript.track))
