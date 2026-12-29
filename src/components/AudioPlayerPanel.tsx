@@ -251,7 +251,7 @@ export default function AudioPlayerPanel() {
   };
 
   return (
-    <div className={`${showPanel ? "max-w-7xl" : "max-w-5xl"} mx-auto p-4 sm:p-5 space-y-4`}>
+    <div className={`${showPanel ? "w-full max-w-[1600px]" : "max-w-5xl"} mx-auto p-3 sm:p-5`}>
       <input
         ref={folderInputRef}
         type="file"
@@ -262,8 +262,8 @@ export default function AudioPlayerPanel() {
         className="hidden"
       />
 
-      <div className={`grid gap-5 ${showPanel ? "grid-cols-1 xl:grid-cols-12 items-start" : "grid-cols-1"}`}>
-        <div className={`space-y-4 ${showPanel ? "xl:col-span-6" : ""}`}>
+      <div className={`grid gap-4 sm:gap-5 ${showPanel ? "grid-cols-1 xl:grid-cols-12 items-stretch" : "grid-cols-1"}`}>
+        <div className={`flex flex-col gap-4 ${showPanel ? "xl:col-span-5 xl:h-[calc(100vh-2.5rem)]" : ""}`}>
 
       {/* Player Card */}
       <div className="bg-white rounded-2xl border border-indigo-200 p-4 sm:p-5 shadow-sm space-y-4">
@@ -478,8 +478,8 @@ export default function AudioPlayerPanel() {
       </div>
 
       {/* Part Filter + Track List */}
-      <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm space-y-4">
-        <div className="flex flex-wrap gap-2">
+      <div className={`bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-col gap-3 ${showPanel ? "flex-1 min-h-0" : ""}`}>
+        <div className="flex flex-wrap gap-1.5 shrink-0">
           {(
             [
               { id: "ALL", label: "Tất cả (54)" },
@@ -504,8 +504,8 @@ export default function AudioPlayerPanel() {
           ))}
         </div>
 
-        <div ref={trackListRef} className="max-h-[300px] overflow-y-auto pr-1 relative">
-          <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-2">
+        <div ref={trackListRef} className={`${showPanel ? "flex-1 min-h-0" : "max-h-[300px]"} overflow-y-auto pr-1 relative`}>
+          <div className={`grid gap-2 ${showPanel ? "grid-cols-2 sm:grid-cols-4 xl:grid-cols-4" : "grid-cols-2 sm:grid-cols-4 md:grid-cols-6"}`}>
             {filteredTracks.map((t) => {
               const active = t.track === currentTrack;
               return (
@@ -533,7 +533,7 @@ export default function AudioPlayerPanel() {
         </div>
 
         {showPanel && (
-          <div className="xl:col-span-6 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden xl:sticky xl:top-4 flex flex-col h-[75vh] xl:h-[calc(100vh-7rem)]">
+          <div className="xl:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col h-[75vh] xl:h-[calc(100vh-2.5rem)]">
             <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 bg-slate-50">
               <div className="flex items-center gap-1.5">
                 <button
