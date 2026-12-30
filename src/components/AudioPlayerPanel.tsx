@@ -266,11 +266,9 @@ export default function AudioPlayerPanel() {
         className="hidden"
       />
 
-      <div className={`grid gap-4 sm:gap-5 ${showPanel ? "grid-cols-1 xl:grid-cols-12 items-stretch" : "grid-cols-1"}`}>
-        <div className={`flex flex-col gap-4 ${showPanel ? "xl:col-span-5 xl:h-[calc(100vh-2.5rem)]" : ""}`}>
-
+      <div className={`grid gap-3 sm:gap-5 ${showPanel ? "grid-cols-1 xl:grid-cols-12 xl:grid-rows-[auto_1fr] xl:h-[calc(100vh-2.5rem)] items-stretch" : "grid-cols-1"}`}>
       {/* Player Card */}
-      <div className="bg-white rounded-2xl border border-indigo-200 p-4 sm:p-5 shadow-sm space-y-4">
+      <div className={`bg-white rounded-2xl border border-indigo-200 p-3.5 sm:p-5 shadow-sm space-y-3 sm:space-y-4 order-1 xl:order-none ${showPanel ? "xl:col-span-5 xl:row-start-1" : ""}`}>
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <span className="inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-700 mb-1">
@@ -300,7 +298,7 @@ export default function AudioPlayerPanel() {
             <button
               type="button"
               onClick={() => folderInputRef.current?.click()}
-              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs font-medium text-slate-700"
+              className="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs font-medium text-slate-700"
               title="Dùng khi mở web online (không chạy server local)"
             >
               <FolderOpen className="w-3.5 h-3.5 text-indigo-600" />
@@ -352,8 +350,8 @@ export default function AudioPlayerPanel() {
           className="w-full"
         />
 
-        <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
-          <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center justify-between gap-2.5 sm:gap-3 pt-1">
+          <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
             <button
               type="button"
               onClick={() => goRelativeTrack(-1)}
@@ -408,8 +406,8 @@ export default function AudioPlayerPanel() {
             </button>
           </div>
 
-          <div className="flex items-center gap-2">
-            <div className="relative group">
+          <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+            <div className="relative group hidden sm:block">
               <button
                 type="button"
                 onClick={() => setFocusMode((v) => !v)}
@@ -482,7 +480,7 @@ export default function AudioPlayerPanel() {
       </div>
 
       {/* Part Filter + Track List */}
-      <div className={`bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-col gap-3 ${showPanel ? "flex-1 min-h-0" : ""}`}>
+      <div className={`bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 shadow-sm flex flex-col gap-3 order-3 xl:order-none ${showPanel ? "xl:col-span-5 xl:col-start-1 xl:row-start-2 xl:min-h-0" : ""}`}>
         <div className="flex flex-wrap gap-1.5 shrink-0">
           {(
             [
@@ -508,7 +506,7 @@ export default function AudioPlayerPanel() {
           ))}
         </div>
 
-        <div ref={trackListRef} className={`${showPanel ? "flex-1 min-h-0" : "max-h-[300px]"} overflow-y-auto pr-1 relative`}>
+        <div ref={trackListRef} className={`${showPanel ? "max-h-[260px] xl:max-h-none xl:flex-1 xl:min-h-0" : "max-h-[300px]"} overflow-y-auto pr-1 relative`}>
           <div className={`grid gap-2 ${showPanel ? "grid-cols-2 sm:grid-cols-4 xl:grid-cols-4" : "grid-cols-2 sm:grid-cols-4 md:grid-cols-6"}`}>
             {filteredTracks.map((t) => {
               const active = t.track === currentTrack;
@@ -534,10 +532,8 @@ export default function AudioPlayerPanel() {
           </div>
         </div>
       </div>
-        </div>
-
         {showPanel && (
-          <div className="xl:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col h-[75vh] xl:h-[calc(100vh-2.5rem)]">
+          <div className="order-2 xl:order-none xl:col-span-7 xl:col-start-6 xl:row-start-1 xl:row-span-2 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col h-[65vh] min-h-[400px] xl:h-full xl:min-h-0">
             <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 bg-slate-50">
               <div className="flex items-center gap-1.5">
                 <button
