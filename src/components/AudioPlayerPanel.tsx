@@ -190,6 +190,11 @@ export default function AudioPlayerPanel() {
         if (idx !== -1 && idx + 1 < filteredTracks.length) {
           handleSelectTrack(filteredTracks[idx + 1].track);
         }
+      } else if (e.code === "KeyO" && !e.ctrlKey && !e.metaKey && !e.altKey && !e.repeat) {
+        e.preventDefault();
+        setShowPanel(true);
+        setPanelTab("script");
+        setShowScriptText((v) => !v);
       }
     };
     window.addEventListener("keydown", handleKeyDown);
@@ -452,6 +457,12 @@ export default function AudioPlayerPanel() {
                       N
                     </kbd>{" "}
                     Bài tiếp
+                  </span>
+                  <span>
+                    <kbd className="px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 font-mono text-[11px]">
+                      O
+                    </kbd>{" "}
+                    Đóng/mở Script
                   </span>
                 </div>
               </div>
