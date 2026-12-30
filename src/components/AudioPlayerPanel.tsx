@@ -198,6 +198,8 @@ export default function AudioPlayerPanel() {
 
   const handleSelectTrack = (track: string) => {
     setCurrentTrack(track);
+    setShowScriptText(false);
+    setShowAnswers(false);
     setIsPlaying(true);
     setTimeout(() => {
       audioRef.current?.play().catch(() => {});
@@ -284,6 +286,8 @@ export default function AudioPlayerPanel() {
               value={selectedTest}
               onChange={(e) => {
                 setSelectedTest(e.target.value);
+                setShowScriptText(false);
+                setShowAnswers(false);
                 setIsPlaying(false);
               }}
               className="px-2.5 py-1.5 rounded-xl border border-slate-200 bg-slate-50 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"
