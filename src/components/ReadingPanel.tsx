@@ -71,7 +71,8 @@ export default function ReadingPanel() {
   const [selectedMap, setSelectedMap] = useState<Record<string, string>>({});
 
   const pdfInputRef = useRef<HTMLInputElement | null>(null);
-  const contentScrollRef = useRef<HTMLDivElement | null>(null);
+  const passageScrollRef = useRef<HTMLDivElement | null>(null);
+  const questionsScrollRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -116,7 +117,8 @@ export default function ReadingPanel() {
     setShowAnswers(false);
     setRevealedMap({});
     setSelectedMap({});
-    contentScrollRef.current?.scrollTo({ top: 0, behavior: "smooth" });
+    passageScrollRef.current?.scrollTo({ top: 0, behavior: "smooth" });
+    questionsScrollRef.current?.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   const goRelativeBlock = (delta: number) => {
@@ -166,9 +168,10 @@ export default function ReadingPanel() {
   };
 
   const currentIdx = filteredBlocks.findIndex((b) => b.id === (currentBlock?.id ?? currentId));
+  const hasPassage = Boolean(currentBlock && currentBlock.passage.length > 0);
 
   return (
-    <div className="w-full max-w-[1600px] mx-auto p-3 sm:p-5">
+    <div className="w-full max-w-[1600px] mx-auto p-3 sm:p-5 flex flex-col gap-3 sm:gap-4 lg:h-[calc(100vh-1rem)]">
       <input
         ref={pdfInputRef}
         type="file"
@@ -177,61 +180,34 @@ export default function ReadingPanel() {
         className="hidden"
       />
 
-      <div className="grid gap-3 sm:gap-5 grid-cols-1 xl:grid-cols-12 xl:grid-rows-[auto_1fr] xl:h-[calc(100vh-2.5rem)] items-stretch">
-        {/* Top Control Card */}
-        <div className="bg-white rounded-2xl border border-indigo-200 p-3.5 sm:p-4 shadow-sm space-y-3 order-1 xl:order-none xl:col-span-4 xl:row-start-1">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div>
-              <span className="inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-700 mb-1">
-                Test {selectedTest} · {currentBlock ? `Part ${currentBlock.part}` : "Reading"}
-              </span>
-              <h2 className="text-sm sm:text-base font-bold text-slate-900">
-                {currentBlock ? `Câu ${currentBlock.id.replace("-", "–")}` : "Luyện Đọc (Part 5–7)"}
-              </h2>
-            </div>
+      {/* Top Navigation & Controls Bar */}
+      <div className="bg-white rounded-2xl border border-indigo-200 p-3 sm:p-4 shadow-sm space-y-2.5 shrink-0">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          {/* Left: Title + Test Select + Part Filter */}
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="inline-block text-xs font-semibold px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-700">
+              Test {selectedTest} · {currentBlock ? `Part ${currentBlock.part}` : "Reading"}
+            </span>
 
-            <div className="flex flex-wrap items-center gap-1.5">
-              <select
-                value={selectedTest}
-                onChange={(e) => setSelectedTest(e.target.value)}
-                className="px-2.5 py-1.5 rounded-xl border border-slate-200 bg-slate-50 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"
-              >
-                {TESTS.map((t) => (
-                  <option key={t} value={t}>
-                    Test {t}
-                  </option>
-                ))}
-              </select>
+            <select
+              value={selectedTest}
+              onChange={(e) => setSelectedTest(e.target.value)}
+              className="px-2.5 py-1.5 rounded-xl border border-slate-200 bg-slate-50 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            >
+              {TESTS.map((t) => (
+                <option key={t} value={t}>
+                  Test {t}
+                </option>
+              ))}
+            </select>
 
-              <button
-                type="button"
-                onClick={() => goRelativeBlock(-1)}
-                disabled={currentIdx <= 0}
-                className="p-1.5 rounded-xl border border-slate-200 hover:bg-slate-100 disabled:opacity-40 text-slate-700"
-                title="Cụm trước (←)"
-              >
-                <ChevronLeft className="w-4 h-4" />
-              </button>
-              <button
-                type="button"
-                onClick={() => goRelativeBlock(1)}
-                disabled={currentIdx === -1 || currentIdx >= filteredBlocks.length - 1}
-                className="p-1.5 rounded-xl border border-slate-200 hover:bg-slate-100 disabled:opacity-40 text-slate-700"
-                title="Cụm tiếp (→ hoặc N)"
-              >
-                <ChevronRight className="w-4 h-4" />
-              </button>
-            </div>
-          </div>
-
-          <div className="flex flex-wrap items-center justify-between gap-2 pt-1 border-t border-slate-100">
-            <div className="flex flex-wrap gap-1.5">
+            <div className="flex flex-wrap gap-1">
               {(
                 [
                   { id: "ALL", label: "Tất cả" },
-                  { id: "5", label: "Part 5 (101–130)" },
-                  { id: "6", label: "Part 6 (131–146)" },
-                  { id: "7", label: "Part 7 (147–200)" },
+                  { id: "5", label: "Part 5" },
+                  { id: "6", label: "Part 6" },
+                  { id: "7", label: "Part 7" },
                 ] as const
               ).map((p) => (
                 <button
@@ -254,31 +230,29 @@ export default function ReadingPanel() {
               ))}
             </div>
           </div>
-        </div>
 
-        {/* Main Reading Panel */}
-        <div className="order-2 xl:order-none xl:col-span-8 xl:col-start-5 xl:row-start-1 xl:row-span-2 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col h-[68vh] min-h-[440px] xl:h-full xl:min-h-0">
-          <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-200 bg-slate-50">
-            <div className="flex items-center gap-1.5">
+          {/* Right: Tabs + Prev/Next + Show Answers */}
+          <div className="flex flex-wrap items-center gap-1.5">
+            <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl">
               <button
                 type="button"
                 onClick={() => setPanelTab("reading")}
-                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
+                className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold transition ${
                   panelTab === "reading"
-                    ? "bg-indigo-600 text-white shadow-sm"
-                    : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
+                    ? "bg-white text-indigo-700 shadow-xs"
+                    : "text-slate-600 hover:text-slate-900"
                 }`}
               >
                 <BookOpen className="w-3.5 h-3.5" />
-                Câu hỏi &amp; Bài đọc
+                Bài đọc
               </button>
               <button
                 type="button"
                 onClick={() => setPanelTab("pdf")}
-                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
+                className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold transition ${
                   panelTab === "pdf"
-                    ? "bg-indigo-600 text-white shadow-sm"
-                    : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
+                    ? "bg-white text-indigo-700 shadow-xs"
+                    : "text-slate-600 hover:text-slate-900"
                 }`}
               >
                 <FileText className="w-3.5 h-3.5" />
@@ -287,33 +261,31 @@ export default function ReadingPanel() {
             </div>
 
             {panelTab === "reading" ? (
-              <div className="flex flex-wrap items-center gap-1.5">
-                <button
-                  type="button"
-                  onClick={() => setShowAnswers((v) => !v)}
-                  className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${
-                    showAnswers
-                      ? "bg-emerald-600 text-white border-emerald-600"
-                      : "bg-amber-50 text-amber-700 border-amber-300 hover:bg-amber-100"
-                  }`}
-                  title="Phím tắt: O"
-                >
-                  {showAnswers ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
-                  {showAnswers ? "Ẩn đáp án & giải thích" : "Hiện đáp án & giải thích"}
-                </button>
-              </div>
+              <button
+                type="button"
+                onClick={() => setShowAnswers((v) => !v)}
+                className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
+                  showAnswers
+                    ? "bg-emerald-600 text-white border-emerald-600"
+                    : "bg-amber-50 text-amber-700 border-amber-300 hover:bg-amber-100"
+                }`}
+                title="Phím tắt: O"
+              >
+                {showAnswers ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
+                {showAnswers ? "Ẩn đáp án" : "Hiện đáp án"}
+              </button>
             ) : (
-              <div className="flex flex-wrap items-center gap-1.5">
+              <>
                 <button
                   type="button"
                   onClick={() => {
                     setLocalPdfUrl("");
                     setPdfType("reading");
                   }}
-                  className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold transition ${
+                  className={`px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition ${
                     !localPdfUrl && pdfType === "reading"
-                      ? "bg-indigo-600 text-white"
-                      : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
+                      ? "bg-indigo-600 text-white border-indigo-600"
+                      : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
                   }`}
                 >
                   Reading.pdf
@@ -324,10 +296,10 @@ export default function ReadingPanel() {
                     setLocalPdfUrl("");
                     setPdfType("reading_vi");
                   }}
-                  className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold transition ${
+                  className={`px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition ${
                     !localPdfUrl && pdfType === "reading_vi"
-                      ? "bg-indigo-600 text-white"
-                      : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
+                      ? "bg-indigo-600 text-white border-indigo-600"
+                      : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
                   }`}
                 >
                   Reading_VI.pdf
@@ -335,197 +307,229 @@ export default function ReadingPanel() {
                 <button
                   type="button"
                   onClick={() => pdfInputRef.current?.click()}
-                  className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-xs font-semibold text-slate-700"
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs font-semibold text-slate-700"
                 >
                   <FolderOpen className="w-3.5 h-3.5 text-indigo-600" />
-                  Mở PDF từ máy
+                  Mở PDF
                 </button>
-              </div>
+              </>
             )}
-          </div>
 
-          {panelTab === "reading" ? (
-            <div ref={contentScrollRef} className="flex-1 overflow-y-auto p-4 sm:p-5 space-y-4">
-              {loading ? (
-                <div className="text-sm text-slate-500 py-10 text-center">
-                  Đang tải dữ liệu Reading Test {selectedTest}...
+            <div className="flex items-center gap-1">
+              <button
+                type="button"
+                onClick={() => goRelativeBlock(-1)}
+                disabled={currentIdx <= 0}
+                className="p-1.5 rounded-xl border border-slate-200 hover:bg-slate-100 disabled:opacity-40 text-slate-700"
+                title="Cụm trước (←)"
+              >
+                <ChevronLeft className="w-4 h-4" />
+              </button>
+              <button
+                type="button"
+                onClick={() => goRelativeBlock(1)}
+                disabled={currentIdx === -1 || currentIdx >= filteredBlocks.length - 1}
+                className="p-1.5 rounded-xl border border-slate-200 hover:bg-slate-100 disabled:opacity-40 text-slate-700"
+                title="Cụm tiếp (→ hoặc N)"
+              >
+                <ChevronRight className="w-4 h-4" />
+              </button>
+            </div>
+          </div>
+        </div>
+
+        {/* Horizontal Strip of Question Blocks */}
+        <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
+          {filteredBlocks.map((b) => {
+            const active = b.id === (currentBlock?.id ?? currentId);
+            return (
+              <button
+                key={b.id}
+                type="button"
+                onClick={() => handleSelectBlock(b.id)}
+                className={`shrink-0 px-2.5 py-1 rounded-lg border text-xs font-semibold transition ${
+                  active
+                    ? "bg-indigo-600 border-indigo-600 text-white shadow-xs"
+                    : "bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100"
+                }`}
+              >
+                {b.id.replace("-", "–")}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Main Content Area */}
+      {panelTab === "pdf" ? (
+        <div className="flex-1 min-h-[70vh] lg:min-h-0 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <iframe
+            key={localPdfUrl || `${selectedTest}-${pdfType}`}
+            src={localPdfUrl || `/api/pdf?test=${selectedTest}&type=${pdfType}`}
+            className="w-full h-full border-0"
+            title={`Test ${selectedTest} ${pdfType}`}
+          />
+        </div>
+      ) : loading ? (
+        <div className="flex-1 bg-white rounded-2xl border border-slate-200 p-10 text-center text-sm text-slate-500">
+          Đang tải dữ liệu Reading Test {selectedTest}...
+        </div>
+      ) : currentBlock ? (
+        <div
+          className={`flex-1 min-h-0 grid gap-3 sm:gap-4 ${
+            hasPassage ? "grid-cols-1 lg:grid-cols-12" : "grid-cols-1"
+          }`}
+        >
+          {/* Left: Passage / Document (Only for Part 6 & Part 7) */}
+          {hasPassage && (
+            <div className="lg:col-span-6 bg-white rounded-2xl border border-slate-200 shadow-sm flex flex-col min-h-0 overflow-hidden">
+              <div className="px-4 py-3 border-b border-slate-100 bg-slate-50 flex items-center justify-between gap-2 shrink-0">
+                <span className="text-xs sm:text-sm font-bold text-indigo-700">
+                  {currentBlock.header}
+                </span>
+                <span className="text-[11px] font-semibold text-slate-500 shrink-0">
+                  Đoạn văn / Tài liệu
+                </span>
+              </div>
+              <div
+                ref={passageScrollRef}
+                className="flex-1 overflow-y-auto p-4 sm:p-5 space-y-3 lg:max-h-none max-h-[45vh]"
+              >
+                {currentBlock.passage.map((line, i) => (
+                  <p key={i} className="text-sm sm:text-[15px] text-slate-800 leading-relaxed whitespace-pre-line">
+                    {maskPart6Blank(line, showAnswers, revealedMap)}
+                  </p>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {/* Right (or Full-Width for Part 5): Questions & Answers */}
+          <div
+            className={`${
+              hasPassage ? "lg:col-span-6" : "max-w-4xl w-full mx-auto"
+            } bg-white rounded-2xl border border-slate-200 shadow-sm flex flex-col min-h-0 overflow-hidden`}
+          >
+            <div className="px-4 py-3 border-b border-slate-100 bg-slate-50 flex flex-wrap items-center justify-between gap-2 shrink-0">
+              <span className="text-xs sm:text-sm font-bold text-slate-800">
+                {hasPassage ? "Câu hỏi & Đáp án" : currentBlock.header}
+              </span>
+              {showAnswers ? (
+                <div className="flex flex-wrap gap-1">
+                  {currentBlock.questions.map((q) => (
+                    <span
+                      key={q.num}
+                      className="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-xs font-bold"
+                    >
+                      {q.num}: ({q.answer})
+                    </span>
+                  ))}
                 </div>
-              ) : currentBlock ? (
-                <>
-                  <div className="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-100">
-                    <div className="text-sm font-bold text-indigo-700">{currentBlock.header}</div>
-                    {showAnswers && (
-                      <div className="flex flex-wrap gap-1.5">
-                        {currentBlock.questions.map((q) => (
-                          <span
-                            key={q.num}
-                            className="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-xs font-bold"
+              ) : (
+                <span className="text-[11px] text-slate-400 hidden sm:inline">
+                  Chọn đáp án hoặc nhấn O để xem giải thích
+                </span>
+              )}
+            </div>
+
+            <div ref={questionsScrollRef} className="flex-1 overflow-y-auto p-4 sm:p-5 space-y-4">
+              {currentBlock.questions.map((q) => {
+                const chosen = selectedMap[q.num];
+                const isRevealed = showAnswers || Boolean(revealedMap[q.num]);
+
+                return (
+                  <div
+                    key={q.num}
+                    className="rounded-xl border border-slate-200 bg-slate-50/40 p-3.5 sm:p-4 space-y-2.5"
+                  >
+                    <div className="flex items-start justify-between gap-2">
+                      <p className="text-sm font-semibold text-slate-900 leading-relaxed">
+                        <span className="inline-block px-1.5 py-0.5 mr-1.5 rounded bg-indigo-100 text-indigo-700 text-xs font-bold">
+                          {q.num}
+                        </span>
+                        {q.prompt}
+                      </p>
+                      {!showAnswers && (
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setRevealedMap((prev) => ({
+                              ...prev,
+                              [q.num]: !prev[q.num],
+                            }))
+                          }
+                          className="shrink-0 px-2.5 py-1 rounded-lg border border-slate-200 bg-white text-xs font-semibold text-slate-600 hover:bg-slate-100"
+                        >
+                          {isRevealed ? "Ẩn" : "Đáp án"}
+                        </button>
+                      )}
+                    </div>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                      {q.options.map((opt, idx) => {
+                        const letter = getOptionLetter(opt, idx);
+                        const isCorrect = letter === q.answer;
+                        const isChosen = chosen === letter;
+
+                        let cls =
+                          "border-slate-200 bg-white text-slate-700 hover:bg-indigo-50/60 hover:border-indigo-200";
+                        if (isRevealed) {
+                          if (isCorrect) {
+                            cls =
+                              "border-emerald-300 bg-emerald-50 text-emerald-900 font-semibold";
+                          } else if (isChosen && !isCorrect) {
+                            cls = "border-rose-300 bg-rose-50 text-rose-800";
+                          } else {
+                            cls = "border-slate-200 bg-white/60 text-slate-500";
+                          }
+                        } else if (isChosen) {
+                          cls = "border-indigo-400 bg-indigo-50 text-indigo-900 font-semibold";
+                        }
+
+                        return (
+                          <button
+                            key={idx}
+                            type="button"
+                            onClick={() =>
+                              setSelectedMap((prev) => ({ ...prev, [q.num]: letter }))
+                            }
+                            className={`px-3 py-2 rounded-lg border text-left text-xs sm:text-sm transition flex items-center justify-between gap-2 ${cls}`}
                           >
-                            {q.num}: ({q.answer})
-                          </span>
-                        ))}
+                            <span>{opt}</span>
+                            {isRevealed && isCorrect && (
+                              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                            )}
+                            {isRevealed && isChosen && !isCorrect && (
+                              <XCircle className="w-4 h-4 text-rose-500 shrink-0" />
+                            )}
+                          </button>
+                        );
+                      })}
+                    </div>
+
+                    {isRevealed && (
+                      <div className="rounded-lg bg-emerald-50/80 border border-emerald-200 px-3 py-2 text-xs sm:text-sm text-emerald-950 space-y-1">
+                        <div className="font-bold text-emerald-800">
+                          Đáp án đúng: ({q.answer})
+                        </div>
+                        {q.explanation && (
+                          <p className="text-slate-700 leading-relaxed whitespace-pre-line">
+                            {q.explanation}
+                          </p>
+                        )}
                       </div>
                     )}
                   </div>
-
-                  {/* Passage for Part 6 & Part 7 */}
-                  {currentBlock.passage.length > 0 && (
-                    <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 sm:p-4 space-y-2.5">
-                      <div className="text-xs font-bold uppercase tracking-wider text-indigo-700">
-                        Đoạn văn / Tài liệu
-                      </div>
-                      {currentBlock.passage.map((line, i) => (
-                        <p key={i} className="text-sm text-slate-800 leading-relaxed whitespace-pre-line">
-                          {maskPart6Blank(line, showAnswers, revealedMap)}
-                        </p>
-                      ))}
-                    </div>
-                  )}
-
-                  {/* Questions List */}
-                  <div className="space-y-4">
-                    {currentBlock.questions.map((q) => {
-                      const chosen = selectedMap[q.num];
-                      const isRevealed = showAnswers || Boolean(revealedMap[q.num]);
-
-                      return (
-                        <div
-                          key={q.num}
-                          className="rounded-xl border border-slate-200 bg-white p-3.5 sm:p-4 space-y-2.5 shadow-xs"
-                        >
-                          <div className="flex items-start justify-between gap-2">
-                            <p className="text-sm font-semibold text-slate-900 leading-relaxed">
-                              <span className="inline-block px-1.5 py-0.5 mr-1.5 rounded bg-indigo-50 text-indigo-700 text-xs font-bold">
-                                {q.num}
-                              </span>
-                              {q.prompt}
-                            </p>
-                            {!showAnswers && (
-                              <button
-                                type="button"
-                                onClick={() =>
-                                  setRevealedMap((prev) => ({
-                                    ...prev,
-                                    [q.num]: !prev[q.num],
-                                  }))
-                                }
-                                className="shrink-0 px-2.5 py-1 rounded-lg border border-slate-200 text-xs font-semibold text-slate-600 hover:bg-slate-50"
-                              >
-                                {isRevealed ? "Ẩn" : "Đáp án"}
-                              </button>
-                            )}
-                          </div>
-
-                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-                            {q.options.map((opt, idx) => {
-                              const letter = getOptionLetter(opt, idx);
-                              const isCorrect = letter === q.answer;
-                              const isChosen = chosen === letter;
-
-                              let cls =
-                                "border-slate-200 bg-slate-50/60 text-slate-700 hover:bg-indigo-50/60 hover:border-indigo-200";
-                              if (isRevealed) {
-                                if (isCorrect) {
-                                  cls =
-                                    "border-emerald-300 bg-emerald-50 text-emerald-900 font-semibold";
-                                } else if (isChosen && !isCorrect) {
-                                  cls = "border-rose-300 bg-rose-50 text-rose-800";
-                                } else {
-                                  cls = "border-slate-200 bg-slate-50/40 text-slate-500";
-                                }
-                              } else if (isChosen) {
-                                cls =
-                                  "border-indigo-400 bg-indigo-50 text-indigo-900 font-semibold";
-                              }
-
-                              return (
-                                <button
-                                  key={idx}
-                                  type="button"
-                                  onClick={() =>
-                                    setSelectedMap((prev) => ({ ...prev, [q.num]: letter }))
-                                  }
-                                  className={`px-3 py-2 rounded-lg border text-left text-xs sm:text-sm transition flex items-center justify-between gap-2 ${cls}`}
-                                >
-                                  <span>{opt}</span>
-                                  {isRevealed && isCorrect && (
-                                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                                  )}
-                                  {isRevealed && isChosen && !isCorrect && (
-                                    <XCircle className="w-4 h-4 text-rose-500 shrink-0" />
-                                  )}
-                                </button>
-                              );
-                            })}
-                          </div>
-
-                          {isRevealed && (
-                            <div className="rounded-lg bg-emerald-50/70 border border-emerald-200 px-3 py-2 text-xs sm:text-sm text-emerald-950 space-y-1">
-                              <div className="font-bold text-emerald-800">
-                                Đáp án đúng: ({q.answer})
-                              </div>
-                              {q.explanation && (
-                                <p className="text-slate-700 leading-relaxed whitespace-pre-line">
-                                  {q.explanation}
-                                </p>
-                              )}
-                            </div>
-                          )}
-                        </div>
-                      );
-                    })}
-                  </div>
-                </>
-              ) : (
-                <div className="text-sm text-slate-500 py-10 text-center">
-                  Không tìm thấy dữ liệu cho Test {selectedTest}.
-                </div>
-              )}
-            </div>
-          ) : (
-            <div className="flex-1 bg-slate-100">
-              <iframe
-                key={localPdfUrl || `${selectedTest}-${pdfType}`}
-                src={localPdfUrl || `/api/pdf?test=${selectedTest}&type=${pdfType}`}
-                className="w-full h-full border-0"
-                title={`Test ${selectedTest} ${pdfType}`}
-              />
-            </div>
-          )}
-        </div>
-
-        {/* Block Selector List */}
-        <div className="bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 shadow-sm flex flex-col gap-3 order-3 xl:order-none xl:col-span-4 xl:col-start-1 xl:row-start-2 xl:min-h-0">
-          <div className="flex items-center justify-between text-xs font-semibold text-slate-500">
-            <span>Danh sách câu / bài đọc ({filteredBlocks.length})</span>
-            <span className="hidden sm:inline text-slate-400">Phím tắt: ← → chuyển · O đáp án</span>
-          </div>
-          <div className="max-h-[240px] xl:max-h-none xl:flex-1 xl:min-h-0 overflow-y-auto pr-1">
-            <div className="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-2 gap-2">
-              {filteredBlocks.map((b) => {
-                const active = b.id === (currentBlock?.id ?? currentId);
-                return (
-                  <button
-                    key={b.id}
-                    type="button"
-                    onClick={() => handleSelectBlock(b.id)}
-                    className={`p-2.5 rounded-xl border text-left transition ${
-                      active
-                        ? "bg-indigo-50 border-indigo-300 text-indigo-700 shadow-sm"
-                        : "bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100"
-                    }`}
-                  >
-                    <div className="text-sm font-bold">Câu {b.id.replace("-", "–")}</div>
-                    <div className="text-[11px] text-slate-500 truncate">
-                      Part {b.part} · {b.questions.length} câu
-                    </div>
-                  </button>
                 );
               })}
             </div>
           </div>
         </div>
-      </div>
+      ) : (
+        <div className="flex-1 bg-white rounded-2xl border border-slate-200 p-10 text-center text-sm text-slate-500">
+          Không tìm thấy dữ liệu cho Test {selectedTest}.
+        </div>
+      )}
     </div>
   );
 }
