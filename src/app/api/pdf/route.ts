@@ -12,8 +12,6 @@ const BASE_DIR = path.resolve(
 const FILE_MAP: Record<string, string> = {
   transcript_vi: "Transcript_VI.pdf",
   listening: "Listening.pdf",
-  reading: "Reading.pdf",
-  reading_vi: "Reading_VI.pdf",
 };
 
 export async function GET(request: NextRequest) {
