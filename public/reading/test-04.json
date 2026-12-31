@@ -1,0 +1,1905 @@
+{
+    "test":  "04",
+    "blocks":  [
+                   {
+                       "id":  "101-105",
+                       "part":  "5",
+                       "header":  "Câu 101–105 — Hoàn thành câu (Part 5)",
+                       "passage":  [
+
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "101",
+                                             "prompt":  "Ms. Chiu recently announced that ------- is planning to retire in September.\nBà Chiu gần đây đã thông báo rằng bà ấy dự định nghỉ hưu vào tháng Chín.",
+                                             "options":  [
+                                                             "(A) her — của cô ấy / cô ấy (tân ngữ)",
+                                                             "(B) hers — cái của cô ấy",
+                                                             "(C) herself — chính cô ấy",
+                                                             "(D) she — cô ấy / bà ấy (chủ ngữ)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "102",
+                                             "prompt":  "Mr. Kashnitz will interview the applicants ------- the holiday.\nÔng Kashnitz sẽ phỏng vấn các ứng viên trước kỳ nghỉ lễ.",
+                                             "options":  [
+                                                             "(A) above — phía trên",
+                                                             "(B) before — trước",
+                                                             "(C) among — giữa (nhiều đối tượng)",
+                                                             "(D) along — dọc theo"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "103",
+                                             "prompt":  "The real estate agent may ------- a buyer with a neighborhood analysis upon request.\nNhân viên môi giới bất động sản có thể cung cấp cho người mua bản phân tích khu vực theo yêu cầu.",
+                                             "options":  [
+                                                             "(A) providing — đang cung cấp",
+                                                             "(B) provide — cung cấp (nguyên mẫu)",
+                                                             "(C) provided — đã cung cấp",
+                                                             "(D) provides — cung cấp (số ít)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "104",
+                                             "prompt":  "The city\u0027s development committee is looking for a ------- to plant a community garden.\nỦy ban phát triển của thành phố đang tìm kiếm một địa điểm để trồng một khu vườn cộng đồng.",
+                                             "options":  [
+                                                             "(A) flower — bông hoa",
+                                                             "(B) topic — chủ đề",
+                                                             "(C) location — địa điểm, vị trí",
+                                                             "(D) show — buổi biểu diễn"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "105",
+                                             "prompt":  "We hope our customer service team has answered your questions in a ------- manner.\nChúng tôi hy vọng đội ngũ chăm sóc khách hàng của chúng tôi đã giải đáp các thắc mắc của bạn một cách thỏa đáng.",
+                                             "options":  [
+                                                             "(A) satisfy — làm hài lòng (động từ)",
+                                                             "(B) satisfactory — thỏa đáng, hài lòng (tính từ)",
+                                                             "(C) satisfaction — sự hài lòng (danh từ)",
+                                                             "(D) satisfactorily — một cách thỏa đáng (trạng từ)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "106-110",
+                       "part":  "5",
+                       "header":  "Câu 106–110 — Hoàn thành câu (Part 5)",
+                       "passage":  [
+
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "106",
+                                             "prompt":  "Mr. Hanley expressed interest in the position ------- held by Ms. Akello.\nÔng Hanley bày tỏ sự quan tâm đến vị trí trước đây do bà Akello nắm giữ.",
+                                             "options":  [
+                                                             "(A) previously — trước đây",
+                                                             "(B) slowly — chậm rãi",
+                                                             "(C) widely — rộng rãi",
+                                                             "(D) loosely — lỏng lẻo"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "107",
+                                             "prompt":  "Once Ms. Jeong ------- the contract, she will sign and return it to Allory Pharmaceuticals.\nNgay khi bà Jeong nhận được hợp đồng, bà ấy sẽ ký và gửi lại cho Công ty Dược phẩm Allory.",
+                                             "options":  [
+                                                             "(A) to receive — để nhận",
+                                                             "(B) receives — nhận được (hiện tại đơn)",
+                                                             "(C) was received — đã được nhận",
+                                                             "(D) receiving — đang nhận"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "108",
+                                             "prompt":  "Ten board members plan to attend, which is just ------- to approve the proposal.\nMười thành viên hội đồng quản trị dự định tham dự, con số này vừa đủ để phê duyệt đề xuất.",
+                                             "options":  [
+                                                             "(A) enough — đủ",
+                                                             "(B) several — một vài",
+                                                             "(C) most — hầu hết",
+                                                             "(D) those — những cái đó"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "109",
+                                             "prompt":  "Mr. Aziz is often alone in the shop while his partner is out making a -------.\nÔng Aziz thường ở một mình trong cửa hàng trong khi cộng sự của ông ấy đi giao hàng bên ngoài.",
+                                             "options":  [
+                                                             "(A) deliver — giao hàng (động từ)",
+                                                             "(B) delivery — sự giao hàng / chuyến giao hàng (danh từ)",
+                                                             "(C) delivered — đã giao hàng",
+                                                             "(D) delivering — đang giao hàng"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "110",
+                                             "prompt":  "The Pacific Coast Sunset Run has been ------- to August 31 because of bad weather.\nGiải chạy Hoàng hôn Bờ biển Thái Bình Dương đã được dời lịch sang ngày 31 tháng Tám do thời tiết xấu.",
+                                             "options":  [
+                                                             "(A) canceled — bị hủy bỏ",
+                                                             "(B) combined — được kết hợp",
+                                                             "(C) rescheduled — được dời lịch, lên lịch lại",
+                                                             "(D) administered — được quản lý"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "111-115",
+                       "part":  "5",
+                       "header":  "Câu 111–115 — Hoàn thành câu (Part 5)",
+                       "passage":  [
+
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "111",
+                                             "prompt":  "Graber hair and nail growth supplements come in ------- pill and liquid form.\nThực phẩm bổ sung mọc tóc và móng Graber có cả dạng viên nén và dạng lỏng.",
+                                             "options":  [
+                                                             "(A) these — những cái này",
+                                                             "(B) both — cả hai",
+                                                             "(C) almost — hầu như",
+                                                             "(D) likely — có khả năng"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "112",
+                                             "prompt":  "The posters must be completed soon ------- they can be put up in advance of the gala.\nCác tấm áp phích phải được hoàn thành sớm để có thể treo lên trước buổi dạ tiệc.",
+                                             "options":  [
+                                                             "(A) so that — để mà",
+                                                             "(B) despite — mặc dù",
+                                                             "(C) whenever — bất cứ khi nào",
+                                                             "(D) as if — như thể"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "113",
+                                             "prompt":  "Mr. Olivero praised the film in his review, even though he ------- disliked its aesthetic style.\nÔng Olivero đã khen ngợi bộ phim trong bài đánh giá của mình, mặc dù cá nhân ông ấy không thích phong cách thẩm mỹ của nó.",
+                                             "options":  [
+                                                             "(A) personal — cá nhân (tính từ)",
+                                                             "(B) personally — về mặt cá nhân (trạng từ)",
+                                                             "(C) personals — mục rao vặt cá nhân",
+                                                             "(D) person — người (danh từ)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "114",
+                                             "prompt":  "weeks of record-setting rain, expect only blue skies this weekend.\nSau nhiều tuần mưa lớn kỷ lục, hãy mong đợi bầu trời trong xanh vào cuối tuần này.",
+                                             "options":  [
+                                                             "(A) After — Sau khi",
+                                                             "(B) Besides — Bên cạnh đó",
+                                                             "(C) Opposite — Đối diện",
+                                                             "(D) Alongside — Cùng với"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "115",
+                                             "prompt":  "The Serenica dining table comes with levelers ------- its stability on uneven surfaces.\nBàn ăn Serenica đi kèm với chân cân bằng để đảm bảo độ ổn định trên các bề mặt không bằng phẳng.",
+                                             "options":  [
+                                                             "(A) ensure — đảm bảo (nguyên mẫu)",
+                                                             "(B) ensures — đảm bảo (số ít)",
+                                                             "(C) to ensure — để đảm bảo",
+                                                             "(D) to be ensured — để được đảm bảo"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "116-120",
+                       "part":  "5",
+                       "header":  "Câu 116–120 — Hoàn thành câu (Part 5)",
+                       "passage":  [
+
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "116",
+                                             "prompt":  "Applicants to any open position at Allcrest Engineering can expect a ------- within three business days.\nỨng viên ứng tuyển vào bất kỳ vị trí tuyển dụng nào tại Allcrest Engineering có thể mong đợi phản hồi trong vòng ba ngày làm việc.",
+                                             "options":  [
+                                                             "(A) degree — bằng cấp",
+                                                             "(B) raise — sự tăng lương",
+                                                             "(C) change — sự thay đổi",
+                                                             "(D) response — phản hồi"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "117",
+                                             "prompt":  "prepares the patient\u0027s medical records is required to maintain confidentiality.\nBất kỳ ai chuẩn bị hồ sơ bệnh án của bệnh nhân đều được yêu cầu phải giữ bí mật thông tin.",
+                                             "options":  [
+                                                             "(A) Whoever — Bất cứ ai",
+                                                             "(B) Who — Ai",
+                                                             "(C) Whose — Của ai",
+                                                             "(D) What — Cái gì"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "118",
+                                             "prompt":  "Because of the high demand for our services, our office was ------- expanded last year.\nDo nhu cầu cao đối với các dịch vụ của chúng tôi, văn phòng của chúng tôi đã được mở rộng đáng kể vào năm ngoái.",
+                                             "options":  [
+                                                             "(A) significantly — đáng kể",
+                                                             "(B) tightly — chặt chẽ",
+                                                             "(C) remotely — từ xa",
+                                                             "(D) identically — giống hệt nhau"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "119",
+                                             "prompt":  "The Terry Hoig Prize for ------- architecture was awarded to Ms. Helblon on Tuesday.\nGiải thưởng Terry Hoig về kiến trúc bền vững đã được trao cho bà Helblon vào thứ Ba.",
+                                             "options":  [
+                                                             "(A) sustain — duy trì (động từ)",
+                                                             "(B) sustainable — bền vững (tính từ)",
+                                                             "(C) sustainer — người duy trì",
+                                                             "(D) sustains — duy trì (số ít)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "120",
+                                             "prompt":  "We have been ------- problems with the thermostat in the western end of the warehouse.\nChúng tôi đang gặp sự cố với bộ điều nhiệt ở phía tây của nhà kho.",
+                                             "options":  [
+                                                             "(A) experiencing — gặp phải, trải qua",
+                                                             "(B) regarding — liên quan đến",
+                                                             "(C) repurposing — tái sử dụng cho mục đích khác",
+                                                             "(D) establishing — thiết lập"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "121-125",
+                       "part":  "5",
+                       "header":  "Câu 121–125 — Hoàn thành câu (Part 5)",
+                       "passage":  [
+
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "121",
+                                             "prompt":  "Two students from Wrisley University worked ------- on the design of the new library in Lorth Park.\nHai sinh viên từ Đại học Wrisley đã hợp tác làm việc cùng nhau trong việc thiết kế thư viện mới ở Công viên Lorth.",
+                                             "options":  [
+                                                             "(A) collaborate — hợp tác (động từ)",
+                                                             "(B) collaborative — mang tính hợp tác (tính từ)",
+                                                             "(C) collaboratively — một cách hợp tác (trạng từ)",
+                                                             "(D) collaborated — đã hợp tác"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "122",
+                                             "prompt":  "The images displayed on our gallery\u0027s Web site may not reflect the ------- colors of the artwork for sale.\nCác hình ảnh hiển thị trên trang web của phòng trưng bày chúng tôi có thể không phản ánh chính xác màu sắc của tác phẩm nghệ thuật đang được bán.",
+                                             "options":  [
+                                                             "(A) loyal — trung thành",
+                                                             "(B) smart — thông minh",
+                                                             "(C) close — gần",
+                                                             "(D) exact — chính xác"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "123",
+                                             "prompt":  "At Beautyvale Cosmetics, our representatives answer customers\u0027 ------- within 24 hours of receipt.\nTại Mỹ phẩm Beautyvale, các nhân viên đại diện của chúng tôi trả lời các thắc mắc của khách hàng trong vòng 24 giờ kể từ khi nhận được.",
+                                             "options":  [
+                                                             "(A) inquirers — người hỏi",
+                                                             "(B) inquired — đã hỏi",
+                                                             "(C) to inquire — để hỏi",
+                                                             "(D) inquiries — các câu hỏi, thắc mắc"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "124",
+                                             "prompt":  "We would like to attend the retreat, but ------- we are unavailable on that date.\nChúng tôi rất muốn tham dự khóa tĩnh tâm, nhưng rất tiếc là chúng tôi không rảnh vào ngày đó.",
+                                             "options":  [
+                                                             "(A) regrettably — đáng tiếc là",
+                                                             "(B) scarcely — hầu như không",
+                                                             "(C) exceptionally — đặc biệt",
+                                                             "(D) annually — hàng năm"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "125",
+                                             "prompt":  "In celebration of Ms. Tseng\u0027s promotion, tea and cookies will be served ------- the meeting.\nĐể chúc mừng việc thăng chức của bà Tseng, trà và bánh quy sẽ được phục vụ sau cuộc họp.",
+                                             "options":  [
+                                                             "(A) later — muộn hơn",
+                                                             "(B) as soon as — ngay khi",
+                                                             "(C) following — sau, tiếp theo sau",
+                                                             "(D) in case of — trong trường hợp"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "126-130",
+                       "part":  "5",
+                       "header":  "Câu 126–130 — Hoàn thành câu (Part 5)",
+                       "passage":  [
+
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "126",
+                                             "prompt":  "Beginning next month, all employees at Sartson Analytics will have the ------- of working from home two days per week.\nBắt đầu từ tháng tới, tất cả nhân viên tại Sartson Analytics sẽ có lựa chọn làm việc tại nhà hai ngày mỗi tuần.",
+                                             "options":  [
+                                                             "(A) place — nơi chốn",
+                                                             "(B) combination — sự kết hợp",
+                                                             "(C) range — phạm vi",
+                                                             "(D) option — lựa chọn, tùy chọn"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "127",
+                                             "prompt":  "The accounting department\u0027s new policy outlines the ------- process for the procurement of office equipment.\nChính sách mới của phòng kế toán nêu rõ quy trình ưu tiên cho việc mua sắm thiết bị văn phòng.",
+                                             "options":  [
+                                                             "(A) preferring — đang ưu tiên",
+                                                             "(B) preferably — tốt hơn hết là",
+                                                             "(C) preferred — được ưu tiên, được ưa chuộng",
+                                                             "(D) preferability — tính ưu tiên"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "128",
+                                             "prompt":  "All documents ------- to the company merger will become available to the public within one year.\nTất cả các tài liệu liên quan đến việc sáp nhập công ty sẽ được công khai trong vòng một năm.",
+                                             "options":  [
+                                                             "(A) assigning — phân công",
+                                                             "(B) facilitating — tạo điều kiện",
+                                                             "(C) pertaining — liên quan (đến)",
+                                                             "(D) embarking — bắt đầu"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "129",
+                                             "prompt":  "Granta Hospital has added several pediatric nurses to its staff as part of its new ------- with the Friel School of Nursing.\nBệnh viện Granta đã bổ sung thêm một số y tá nhi khoa vào đội ngũ nhân viên như một phần trong mối quan hệ liên kết mới với Trường Điều dưỡng Friel.",
+                                             "options":  [
+                                                             "(A) affiliation — sự liên kết, hợp tác",
+                                                             "(B) affiliated — được liên kết",
+                                                             "(C) affiliating — đang liên kết",
+                                                             "(D) affiliates — các chi nhánh / đơn vị liên kết"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "130",
+                                             "prompt":  "During checkout, cashiers must be able to scan purchased items accurately ------- field questions from customers.\nTrong quá trình thanh toán, nhân viên thu ngân phải có khả năng quét các mặt hàng đã mua một cách chính xác cũng như giải đáp các câu hỏi từ khách hàng.",
+                                             "options":  [
+                                                             "(A) but — nhưng",
+                                                             "(B) for instance — ví dụ như",
+                                                             "(C) although — mặc dù",
+                                                             "(D) as well as — cũng như"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "131-134",
+                       "part":  "6",
+                       "header":  "Questions 131–134: Article — New Vietnamese Restaurant Opens",
+                       "passage":  [
+                                       "Bài báo (Article) — English:",
+                                       "New Vietnamese Restaurant Opens",
+                                       "SAN FRANCISCO (November 5)—Celebrity chef Eric Hoang [131] his first restaurant, Ngon Mieng. It opened last week in the North Beach neighborhood. Ngon Mieng serves authentic Vietnamese cuisine and some innovative dishes developed by Chef Hoang. The restaurant took over the space once occupied by the restaurant Plantains, [132] closed last year.",
+                                       "Chef Hoang won first place on the reality television show Best Chefs in the U.S. two years ago. [133]. “After receiving the award, opening a restaurant became my dream,” he said. “I am excited to bring my culinary creations to the North Beach area.”",
+                                       "At the grand opening, diners echoed Chef Hoang’s enthusiasm for the [134]. “Without a doubt, it was some of the best I’ve ever eaten,” said customer Judy Blackburn.",
+                                       "Bản dịch tiếng Việt:",
+                                       "Nhà hàng Việt Nam mới khai trương",
+                                       "SAN FRANCISCO (Ngày 5 tháng 11)—Đầu bếp nổi tiếng Eric Hoang [131] nhà hàng đầu tiên của mình, Ngon Mieng. Nhà hàng đã khai trương vào tuần trước tại khu phố North Beach. Ngon Mieng phục vụ ẩm thực Việt Nam chính thống cùng một số món ăn sáng tạo do Đầu bếp Hoang phát triển. Nhà hàng đã tiếp quản mặt bằng trước đây từng là của nhà hàng Plantains, [132] đã đóng cửa vào năm ngoái.",
+                                       "Đầu bếp Hoang đã giành giải nhất trong chương trình truyền hình thực tế Best Chefs in the U.S. cách đây hai năm. [133]. “Sau khi nhận được giải thưởng, việc mở một nhà hàng đã trở thành ước mơ của tôi,” anh chia sẻ. “Tôi rất hào hứng khi mang những sáng tạo ẩm thực của mình đến với khu vực North Beach.”",
+                                       "Tại buổi khai trương, các thực khách đều đồng tình với sự hào hứng của Đầu bếp Hoang dành cho [134]. “Không còn nghi ngờ gì nữa, đó là một trong những món ngon nhất tôi từng được ăn,” thực khách Judy Blackburn nhận xét.",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "131",
+                                             "prompt":  "Select the best answer for blank [131].\nChọn đáp án đúng nhất cho chỗ trống [131].",
+                                             "options":  [
+                                                             "(A) will launch — sẽ khai trương",
+                                                             "(B) could launch — có thể khai trương",
+                                                             "(C) has launched — đã khai trương",
+                                                             "(D) was launching — đang khai trương"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "132",
+                                             "prompt":  "Select the best answer for blank [132].\nChọn đáp án đúng nhất cho chỗ trống [132].",
+                                             "options":  [
+                                                             "(A) they — họ / chúng",
+                                                             "(B) this — cái này",
+                                                             "(C) where — nơi mà",
+                                                             "(D) which — cái mà (đại từ quan hệ)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "133",
+                                             "prompt":  "Select the best sentence for blank [133].\nChọn câu phù hợp nhất cho chỗ trống [133].",
+                                             "options":  [
+                                                             "(A) San Francisco has many popular Vietnamese restaurants. — San Francisco có nhiều nhà hàng Việt Nam nổi tiếng.",
+                                                             "(B) The restaurant may expand to other California cities next year. — Nhà hàng có thể mở rộng sang các thành phố khác ở California vào năm tới.",
+                                                             "(C) The show is entering its fifth season. — Chương trình đang bước vào mùa thứ năm.",
+                                                             "(D) He was thrilled to win that competition. — Anh ấy đã vô cùng vui mừng khi giành chiến thắng trong cuộc thi đó."
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "134",
+                                             "prompt":  "Select the best answer for blank [134].\nChọn đáp án đúng nhất cho chỗ trống [134].",
+                                             "options":  [
+                                                             "(A) food — đồ ăn, ẩm thực",
+                                                             "(B) event — sự kiện",
+                                                             "(C) area — khu vực",
+                                                             "(D) performance — màn trình diễn"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "135-138",
+                       "part":  "6",
+                       "header":  "Questions 135–138: Notice — Connelly’s Parking Garage",
+                       "passage":  [
+                                       "Thông báo (Notice) — English:",
+                                       "Connelly’s Parking Garage",
+                                       "Parking is $10 per hour unless you get your parking validated at a [135] store. Stores that can validate your parking include Raymond’s Department Store, Lola’s Fine Dining, Monique’s Boutique, and Gretsch Chocolatiers. Just bring your entrance ticket to [136] of these establishments. [137]. You will get your first hour of parking at no charge. [138], the fee will be $5 per hour.",
+                                       "Bản dịch tiếng Việt:",
+                                       "Nhà xe Connelly",
+                                       "Phí đỗ xe là 10 đô la mỗi giờ trừ khi bạn xác nhận vé đỗ xe tại một cửa hàng [135]. Các cửa hàng có thể xác nhận vé đỗ xe của bạn bao gồm Cửa hàng bách hóa Raymond, Nhà hàng Lola’s Fine Dining, Cửa hàng thời trang Monique và Cửa hàng sô cô la Gretsch. Bạn chỉ cần mang vé vào cửa đến [136] trong số những cơ sở này. [137]. Bạn sẽ được miễn phí giờ đỗ xe đầu tiên. [138], mức phí sẽ là 5 đô la mỗi giờ.",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "135",
+                                             "prompt":  "Select the best answer for blank [135].\nChọn đáp án đúng nhất cho chỗ trống [135].",
+                                             "options":  [
+                                                             "(A) participates — tham gia (động từ số ít)",
+                                                             "(B) participated — đã tham gia",
+                                                             "(C) participating — tham gia / liên kết (tính từ)",
+                                                             "(D) participation — sự tham gia (danh từ)"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "136",
+                                             "prompt":  "Select the best answer for blank [136].\nChọn đáp án đúng nhất cho chỗ trống [136].",
+                                             "options":  [
+                                                             "(A) any — bất kỳ",
+                                                             "(B) all — tất cả",
+                                                             "(C) each — mỗi",
+                                                             "(D) either — một trong hai"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "137",
+                                             "prompt":  "Select the best sentence for blank [137].\nChọn câu phù hợp nhất cho chỗ trống [137].",
+                                             "options":  [
+                                                             "(A) Park only in specified spots. — Chỉ đỗ xe tại các vị trí được chỉ định.",
+                                                             "(B) Make sure to lock your vehicle. — Hãy nhớ khóa xe của bạn.",
+                                                             "(C) We cannot accept cash at this time. — Hiện tại chúng tôi không thể nhận tiền mặt.",
+                                                             "(D) A cashier will gladly stamp it for you. — Nhân viên thu ngân sẽ vui lòng đóng dấu vé cho bạn."
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "138",
+                                             "prompt":  "Select the best answer for blank [138].\nChọn đáp án đúng nhất cho chỗ trống [138].",
+                                             "options":  [
+                                                             "(A) If not — Nếu không",
+                                                             "(B) Then — Sau đó",
+                                                             "(C) In that case — Trong trường hợp đó",
+                                                             "(D) Nevertheless — Tuy nhiên"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "139-142",
+                       "part":  "6",
+                       "header":  "Questions 139–142: Announcement — Lost Ocean Theater",
+                       "passage":  [
+                                       "Thông báo (Announcement) — English:",
+                                       "Lost Ocean Theater is thrilled to announce a unique offering coming to its downtown location next week. The talented comedian Maddy Chang [139] a one-person show based on her memoir, That’s All I Wanted. Chang’s book, filled with funny and engaging [140], is brought to life through this performance. Fans will enjoy experiencing Chang’s brilliance in person, while newcomers to her work will receive a [141] introduction to her entertaining world.",
+                                       "Show times are Thursday through Sunday at 7:00 P.M., with an additional matinee on Saturday at 1:00 P.M. [142]. Additional information can be found at www.lostoceantheater.com.",
+                                       "Bản dịch tiếng Việt:",
+                                       "Nhà hát Lost Ocean vui mừng thông báo một chương trình đặc sắc sắp diễn ra tại địa điểm trung tâm thành phố vào tuần tới. Nữ diễn viên hài tài năng Maddy Chang [139] một buổi biểu diễn độc diễn dựa trên cuốn hồi ký của cô, That’s All I Wanted. Cuốn sách của Chang, chứa đầy những [140] hài hước và lôi cuốn, được tái hiện sống động qua màn trình diễn này. Người hâm mộ sẽ thích thú khi được trực tiếp thưởng thức tài năng xuất sắc của Chang, trong khi những khán giả mới biết đến tác phẩm của cô sẽ có được một sự giới thiệu [141] về thế giới giải trí của cô.",
+                                       "Giờ diễn từ thứ Năm đến Chủ nhật lúc 7:00 tối, kèm thêm một suất diễn ban ngày vào thứ Bảy lúc 1:00 chiều. [142]. Thông tin bổ sung có thể được tìm thấy tại www.lostoceantheater.com.",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "139",
+                                             "prompt":  "Select the best answer for blank [139].\nChọn đáp án đúng nhất cho chỗ trống [139].",
+                                             "options":  [
+                                                             "(A) will perform — sẽ biểu diễn",
+                                                             "(B) to perform — để biểu diễn",
+                                                             "(C) performed — đã biểu diễn",
+                                                             "(D) performing — đang biểu diễn"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "140",
+                                             "prompt":  "Select the best answer for blank [140].\nChọn đáp án đúng nhất cho chỗ trống [140].",
+                                             "options":  [
+                                                             "(A) reasons — lý do",
+                                                             "(B) structures — cấu trúc",
+                                                             "(C) characters — nhân vật",
+                                                             "(D) signs — dấu hiệu"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "141",
+                                             "prompt":  "Select the best answer for blank [141].\nChọn đáp án đúng nhất cho chỗ trống [141].",
+                                             "options":  [
+                                                             "(A) delight — niềm vui (danh từ)",
+                                                             "(B) delights — làm vui lòng (động từ)",
+                                                             "(C) delighted — vui mừng (cảm xúc của người)",
+                                                             "(D) delightful — thú vị, đầy sức cuốn hút (tính từ)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "142",
+                                             "prompt":  "Select the best sentence for blank [142].\nChọn câu phù hợp nhất cho chỗ trống [142].",
+                                             "options":  [
+                                                             "(A) The theater will close for renovations. — Nhà hát sẽ đóng cửa để tu sửa.",
+                                                             "(B) Call the theater at 704-555-0138 to reserve tickets. — Hãy gọi cho nhà hát theo số 704-555-0138 để đặt vé.",
+                                                             "(C) Chang’s memoir is available online and at local booksellers. — Hồi ký của Chang có bán trực tuyến và tại các hiệu sách địa phương.",
+                                                             "(D) Chang was raised in Southern California and attended college in Minnesota. — Chang lớn lên ở Nam California và theo học đại học ở Minnesota."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "143-146",
+                       "part":  "6",
+                       "header":  "Questions 143–146: E-mail — Floral arrangement",
+                       "passage":  [
+                                       "Thư điện tử (E-mail) — English:",
+                                       "To: tvargas@sandelleinn.com",
+                                       "From: moira@petalsaplenty.com",
+                                       "Date: November 2",
+                                       "Subject: Floral arrangement",
+                                       "Dear Ms. Vargas,",
+                                       "I left a complimentary floral arrangement with your receptionist today, and she suggested that I contact you directly. I specialize in floral design. I created this bouquet for you, using bold colors that match the inn’s lobby, to give you an idea of how I [143] my work.",
+                                       "I was told that you do not currently have a budget for décor. [144], perhaps we could still partner in some way. I see that you host small events, and your Web site has links to local DJs, caterers, and other service providers that you recommend. Would you consider including my company, Petals Aplenty, on your list of [145]? I would be happy to reciprocate by promoting your inn on my own Web site. [146].",
+                                       "I look forward to hearing from you.",
+                                       "Moira Voss, Owner, Petals Aplenty",
+                                       "Bản dịch tiếng Việt:",
+                                       "Đến: tvargas@sandelleinn.com",
+                                       "Từ: moira@petalsaplenty.com",
+                                       "Ngày: 2 tháng 11",
+                                       "Chủ đề: Cắm hoa trang trí",
+                                       "Kính gửi bà Vargas,",
+                                       "Hôm nay tôi đã gửi lại một lẵng hoa tặng kèm cho nhân viên lễ tân của bà, và cô ấy gợi ý tôi nên liên hệ trực tiếp với bà. Tôi chuyên về thiết kế hoa. Tôi đã tạo bó hoa này cho bà, sử dụng những gam màu nổi bật phù hợp với sảnh của nhà nghỉ, để bà hình dung được cách tôi [143] công việc của mình.",
+                                       "Tôi được biết rằng hiện tại bà không có ngân sách cho việc trang trí. [144], có lẽ chúng ta vẫn có thể hợp tác theo một cách nào đó. Tôi thấy nhà nghỉ của bà có tổ chức các sự kiện nhỏ, và trang web của bà có liên kết tới các DJ địa phương, đơn vị cung cấp dịch vụ ăn uống và các nhà cung cấp dịch vụ khác mà bà giới thiệu. Bà có cân nhắc việc đưa công ty của tôi, Petals Aplenty, vào danh sách [145] của bà không? Tôi rất sẵn lòng đáp lại bằng cách quảng bá nhà nghỉ của bà trên trang web riêng của tôi. [146].",
+                                       "Tôi mong nhận được phản hồi từ bà.",
+                                       "Moira Voss, Chủ sở hữu, Petals Aplenty",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "143",
+                                             "prompt":  "Select the best answer for blank [143].\nChọn đáp án đúng nhất cho chỗ trống [143].",
+                                             "options":  [
+                                                             "(A) document — ghi chép lại",
+                                                             "(B) approach — tiếp cận, thực hiện",
+                                                             "(C) schedule — lên lịch",
+                                                             "(D) verify — xác minh"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "144",
+                                             "prompt":  "Select the best answer for blank [144].\nChọn đáp án đúng nhất cho chỗ trống [144].",
+                                             "options":  [
+                                                             "(A) Even so — Mặc dù vậy",
+                                                             "(B) For example — Ví dụ",
+                                                             "(C) On the contrary — Ngược lại",
+                                                             "(D) As you suggested — Như bà đã gợi ý"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "145",
+                                             "prompt":  "Select the best answer for blank [145].\nChọn đáp án đúng nhất cho chỗ trống [145].",
+                                             "options":  [
+                                                             "(A) refers — giới thiệu (động từ số ít)",
+                                                             "(B) referred — đã giới thiệu",
+                                                             "(C) referrals — đối tác / đơn vị được giới thiệu",
+                                                             "(D) referable — có thể tham khảo"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "146",
+                                             "prompt":  "Select the best sentence for blank [146].\nChọn câu phù hợp nhất cho chỗ trống [146].",
+                                             "options":  [
+                                                             "(A) I want to thank you again for the nomination. — Tôi muốn cảm ơn bà một lần nữa vì đã đề cử.",
+                                                             "(B) I can certainly see the resemblance. — Tôi chắc chắn có thể thấy sự giống nhau.",
+                                                             "(C) I think it was all just a misunderstanding. — Tôi nghĩ tất cả chỉ là một sự hiểu lầm.",
+                                                             "(D) I believe this arrangement can benefit us both. — Tôi tin rằng sự sắp xếp này có thể mang lại lợi ích cho cả hai chúng ta."
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "147-148",
+                       "part":  "7",
+                       "header":  "Questions 147–148: Job Posting — Help Wanted (Zestful Cuisine)",
+                       "passage":  [
+                                       "Tin tuyển dụng (Job Posting) — English:",
+                                       "Help Wanted",
+                                       "Zestful Cuisine is looking for a server to join our restaurant’s team! We specialize in French and Spanish food.",
+                                       "This is a full-time or part-time position. Days and nights are available.",
+                                       "Candidate must have a positive attitude, excellent customer service skills, and the ability to multitask in a fast-paced environment.",
+                                       "Zestful Cuisine offers competitive pay rates based on job experience. All servers receive one meal during each shift. We provide a career path with promotion and increased pay.",
+                                       "Applications are available on our Web site, www.zestfulcuisine.com.",
+                                       "Bản dịch tiếng Việt:",
+                                       "Thông báo tuyển dụng",
+                                       "Nhà hàng Zestful Cuisine đang tìm kiếm nhân viên phục vụ gia nhập đội ngũ của chúng tôi! Chúng tôi chuyên về ẩm thực Pháp và Tây Ban Nha.",
+                                       "Đây là vị trí toàn thời gian hoặc bán thời gian. Có sẵn các ca ngày và ca tối.",
+                                       "Ứng viên phải có thái độ tích cực, kỹ năng chăm sóc khách hàng xuất sắc và khả năng làm nhiều việc cùng lúc trong môi trường nhịp độ nhanh.",
+                                       "Zestful Cuisine đưa ra mức lương cạnh tranh dựa trên kinh nghiệm làm việc. Tất cả nhân viên phục vụ đều được nhận một bữa ăn trong mỗi ca làm. Chúng tôi mang đến lộ trình nghề nghiệp với cơ hội thăng tiến và tăng lương.",
+                                       "Đơn ứng tuyển có sẵn trên trang web của chúng tôi tại www.zestfulcuisine.com.",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "147",
+                                             "prompt":  "What is suggested about Zestful Cuisine?\nĐiều gì được gợi ý về nhà hàng Zestful Cuisine?",
+                                             "options":  [
+                                                             "(A) It offers shift flexibility to employees. — Nhà hàng mang đến sự linh hoạt về ca làm cho nhân viên.",
+                                                             "(B) It pays all employees the same base salary. — Nhà hàng trả cho tất cả nhân viên cùng một mức lương cơ bản.",
+                                                             "(C) It offers promotions after six months. — Nhà hàng xét thăng chức sau sáu tháng.",
+                                                             "(D) It requires staff to attend a training session. — Nhà hàng yêu cầu nhân viên tham gia một buổi đào tạo."
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "148",
+                                             "prompt":  "According to the job posting, what is an essential quality for a candidate?\nTheo tin tuyển dụng, phẩm chất thiết yếu đối với một ứng viên là gì?",
+                                             "options":  [
+                                                             "(A) Knowledge of food safety regulations — Kiến thức về các quy định an toàn thực phẩm",
+                                                             "(B) Fluency in several languages — Thông thạo nhiều ngôn ngữ",
+                                                             "(C) Previous experience at a restaurant — Kinh nghiệm làm việc tại nhà hàng trước đây",
+                                                             "(D) Ability to communicate with customers — Khả năng giao tiếp với khách hàng"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "149-151",
+                       "part":  "7",
+                       "header":  "Questions 149–151: Article — Alita Technology",
+                       "passage":  [
+                                       "Bài báo (Article) — English:",
+                                       "WINNIPEG (10 May)—Manitoba-based satellite manufacturer Alita Technology has been awarded a $9 million grant to develop an airborne sensing instrument to be used in the collection of climate data. The device will be engineered to calculate the density and depth of snowpack throughout Canada.",
+                                       "Alita Technology is collaborating with the Microwave Engineering Lab at the University of Southam on the initiative. Dr. Hugh Jaris, director of the lab’s Remote Sensing Unit, will lead the effort to test one or more prototypes by collecting and analysing data next winter.",
+                                       "Snowpack data is used to measure year-to-year snow trends and fluctuations as well as to help determine how much water from snowmelt will be available in key areas of the country.",
+                                       "Bản dịch tiếng Việt:",
+                                       "WINNIPEG (Ngày 10 tháng 5)—Nhà sản xuất vệ tinh có trụ sở tại Manitoba là Alita Technology đã được trao khoản tài trợ 9 triệu đô la để phát triển một thiết bị cảm biến trên không nhằm phục vụ việc thu thập dữ liệu khí hậu. Thiết bị này sẽ được thiết kế kỹ thuật để tính toán mật độ và độ sâu của lớp tuyết tích tụ trên khắp Canada.",
+                                       "Alita Technology đang hợp tác với Phòng thí nghiệm Kỹ thuật Vi sóng tại Đại học Southam trong sáng kiến (dự án) này. Tiến sĩ Hugh Jaris, giám đốc Bộ phận Viễn thám của phòng thí nghiệm, sẽ dẫn đầu nỗ lực thử nghiệm một hoặc nhiều nguyên mẫu bằng cách thu thập và phân tích dữ liệu vào mùa đông tới.",
+                                       "Dữ liệu về lớp tuyết tích tụ được sử dụng để đo lường các xu hướng và biến động tuyết qua từng năm cũng như giúp xác định lượng nước từ tuyết tan sẽ có sẵn tại các khu vực trọng điểm của đất nước.",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "149",
+                                             "prompt":  "According to the article, who is responsible for engineering the device?\nTheo bài báo, ai chịu trách nhiệm thiết kế chế tạo thiết bị?",
+                                             "options":  [
+                                                             "(A) Dr. Jaris — Tiến sĩ Jaris",
+                                                             "(B) Alita Technology — Công ty Alita Technology",
+                                                             "(C) The University of Southam’s Microwave Engineering Lab — Phòng thí nghiệm Kỹ thuật Vi sóng của Đại học Southam",
+                                                             "(D) The government of Winnipeg — Chính quyền thành phố Winnipeg"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "150",
+                                             "prompt":  "The word “initiative” in paragraph 2, line 3, is closest in meaning to\nTừ “initiative” ở đoạn 2, dòng 3 gần nghĩa nhất với",
+                                             "options":  [
+                                                             "(A) motivation — động lực",
+                                                             "(B) technique — kỹ thuật",
+                                                             "(C) advantage — lợi thế",
+                                                             "(D) project — dự án"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "151",
+                                             "prompt":  "What is indicated about Dr. Jaris?\nĐiều gì được chỉ ra về Tiến sĩ Jaris?",
+                                             "options":  [
+                                                             "(A) He is employed by a university laboratory. — Ông ấy làm việc cho một phòng thí nghiệm của trường đại học.",
+                                                             "(B) He has published a book on device design and development. — Ông ấy đã xuất bản một cuốn sách về thiết kế và phát triển thiết bị.",
+                                                             "(C) He assembles prototypes of sensing instruments. — Ông ấy lắp ráp các nguyên mẫu của thiết bị cảm biến.",
+                                                             "(D) He works as an engineer at Alita Technology. — Ông ấy làm kỹ sư tại Alita Technology."
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "152-153",
+                       "part":  "7",
+                       "header":  "Questions 152–153: Receipt — Stub Master",
+                       "passage":  [
+                                       "Biên lai điện tử (Receipt) — English:",
+                                       "Stub Master—Your Ticket Source for Concerts, Sports, and Theater",
+                                       "Hello, Mr. Sato,",
+                                       "Thanks for your purchase! Your mobile ticket is ready and available in the Stub Master account you created online. All Stub Master tickets contain a unique barcode and may not be printed, copied, or shared. Please use the Stub Master app on your phone to access your ticket so that it can be scanned electronically for entry to the event.",
+                                       "Confirmation #: 9035768",
+                                       "Date: Saturday, June 25",
+                                       "Time: 7 P.M.",
+                                       "Event: Monterrey Medallions at Mayville Dodgers",
+                                       "Venue: Alonso Reyes Stadium",
+                                       "Order: 1 ticket; bleachers – uncovered; regular season baseball",
+                                       "Total: $25 (price includes a $3 building fee)",
+                                       "Notes: Participate in the burger and hot dog buffet for $15 on-site. For corporate ticket purchases, contact service@stubmaster.com.",
+                                       "Bản dịch tiếng Việt:",
+                                       "Stub Master—Nguồn cung cấp vé cho Các buổi hòa nhạc, Thể thao và Sân khấu",
+                                       "Xin chào ông Sato,",
+                                       "Cảm ơn ông đã mua hàng! Vé di động của ông đã sẵn sàng và có trong tài khoản Stub Master mà ông đã tạo trực tuyến. Tất cả vé của Stub Master đều chứa một mã vạch duy nhất và không được phép in, sao chép hoặc chia sẻ. Vui lòng sử dụng ứng dụng Stub Master trên điện thoại để truy cập vé nhằm quét điện tử khi vào cửa sự kiện.",
+                                       "Mã xác nhận: 9035768",
+                                       "Ngày: Thứ Bảy, ngày 25 tháng 6",
+                                       "Thời gian: 7 giờ tối",
+                                       "Sự kiện: Đội Monterrey Medallions thi đấu tại sân nhà đội Mayville Dodgers",
+                                       "Địa điểm: Sân vận động Alonso Reyes",
+                                       "Đơn hàng: 1 vé; khán đài không mái che; bóng chày mùa giải chính thức",
+                                       "Tổng cộng: 25 đô la (giá đã bao gồm phí cơ sở vật chất 3 đô la)",
+                                       "Ghi chú: Tham gia tiệc buffet bánh mì kẹp thịt và xúc xích với giá 15 đô la tại chỗ. Để mua vé cho doanh nghiệp, vui lòng liên hệ service@stubmaster.com.",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "152",
+                                             "prompt":  "What is mentioned about Stub Master tickets?\nĐiều gì được đề cập về vé của Stub Master?",
+                                             "options":  [
+                                                             "(A) They are mailed to customers. — Chúng được gửi qua đường bưu điện cho khách hàng.",
+                                                             "(B) They include parking fees in the price. — Chúng đã bao gồm phí đỗ xe trong giá vé.",
+                                                             "(C) They are discounted for corporate purchases. — Chúng được giảm giá cho các đơn hàng doanh nghiệp.",
+                                                             "(D) They are saved electronically. — Chúng được lưu trữ dưới dạng điện tử."
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "153",
+                                             "prompt":  "What is true about the event Mr. Sato will attend?\nĐiều gì đúng về sự kiện mà ông Sato sẽ tham dự?",
+                                             "options":  [
+                                                             "(A) It will take place on June 7. — Nó sẽ diễn ra vào ngày 7 tháng 6.",
+                                                             "(B) It is a baseball game. — Đó là một trận đấu bóng chày.",
+                                                             "(C) It will take place indoors. — Nó sẽ diễn ra trong nhà.",
+                                                             "(D) It includes a free buffet. — Nó bao gồm một bữa tiệc buffet miễn phí."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "154-156",
+                       "part":  "7",
+                       "header":  "Questions 154–156: Press Release — Gulfbrook Creations",
+                       "passage":  [
+                                       "Thông cáo báo chí (Press Release) — English:",
+                                       "FOR IMMEDIATE RELEASE",
+                                       "Contact: Nadia Khumalo, nadia_khumalo@gulfbrookcreations.co.za",
+                                       "CAPE TOWN (20 August)—Gulfbrook Creations today announced the appointment of Ms. Candace Masondo as the company’s chief design officer (CDO), effective 1 September. — [1] —. Most recently, Ms. Masondo headed the materials development division at Deavora Dynamix, based in Durban. — [2] —. She was the driving force behind that company’s mission to develop accessibility products to enhance independent living in South Africa’s domestic market.",
+                                       "Mr. Jonathan Ngobeni, Gulfbrook’s president, acknowledges Ms. Masondo’s skills and resourcefulness. “In her three-decades-long design career, Ms. Masondo has designed numerous products that reflect inclusiveness and self-sufficiency. Throughout those years, she has emphasized and demonstrated the importance of collaboration between engineers, designers, and consumers. She has won several prestigious awards for her work. Her achievements demonstrate her commitment to colleagues and product users. We are excited that she will be joining our team.” — [3] —.",
+                                       "“It is a tremendous honour and privilege to be appointed Gulfbrook’s CDO,” Ms. Masondo said. “I will do my best to advance the company’s mission and strengthen its industry presence.” — [4] —.",
+                                       "Gulfbrook Creations is headquartered in Johannesburg. For 45 years, the company has been manufacturing equipment that facilitates independent living, including ergonomic furniture, audio- and visual-enhancement devices, and motorized mobility aids. Its products are marketed mainly in Africa.",
+                                       "Bản dịch tiếng Việt:",
+                                       "THÔNG CÁO BÁO CHÍ KHẨN",
+                                       "Liên hệ: Nadia Khumalo, nadia_khumalo@gulfbrookcreations.co.za",
+                                       "CAPE TOWN (Ngày 20 tháng 8)—Hôm nay, Gulfbrook Creations đã công bố việc bổ nhiệm bà Candace Masondo làm Giám đốc Thiết kế (CDO) của công ty, có hiệu lực từ ngày 1 tháng 9. — [1] —. Gần đây nhất, bà Masondo đứng đầu bộ phận phát triển vật liệu tại Deavora Dynamix, có trụ sở tại Durban. — [2] —. Bà là động lực thúc đẩy sứ mệnh của công ty đó nhằm phát triển các sản phẩm hỗ trợ tiếp cận giúp nâng cao cuộc sống tự lập tại thị trường nội địa Nam Phi.",
+                                       "Ông Jonathan Ngobeni, chủ tịch của Gulfbrook, ghi nhận kỹ năng và sự tháo vát của bà Masondo. “Trong sự nghiệp thiết kế kéo dài ba thập kỷ của mình, bà Masondo đã thiết kế nhiều sản phẩm phản ánh tính hòa nhập và tự chủ. Trong suốt những năm đó, bà đã nhấn mạnh và chứng minh tầm quan trọng của sự hợp tác giữa các kỹ sư, nhà thiết kế và người tiêu dùng. Bà đã giành được nhiều giải thưởng danh giá cho công việc của mình. Những thành tựu của bà thể hiện sự tận tâm đối với đồng nghiệp và người sử dụng sản phẩm. Chúng tôi rất phấn khởi khi bà gia nhập đội ngũ của chúng tôi.” — [3] —.",
+                                       "“Thật là một vinh dự và đặc ân to lớn khi được bổ nhiệm làm CDO của Gulfbrook,” bà Masondo phát biểu. “Tôi sẽ nỗ lực hết mình để thúc đẩy sứ mệnh của công ty và củng cố vị thế của công ty trong ngành.” — [4] —.",
+                                       "Gulfbrook Creations có trụ sở chính tại Johannesburg. Trong 45 năm qua, công ty đã sản xuất các thiết bị hỗ trợ cuộc sống tự lập, bao gồm nội thất công thái học, thiết bị tăng cường âm thanh và hình ảnh, cùng các thiết bị hỗ trợ di chuyển gắn động cơ. Sản phẩm của công ty được tiếp thị chủ yếu ở châu Phi.",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "154",
+                                             "prompt":  "What is mentioned about Ms. Masondo?\nĐiều gì được đề cập về bà Masondo?",
+                                             "options":  [
+                                                             "(A) She received some awards in August. — Bà ấy đã nhận một số giải thưởng vào tháng Tám.",
+                                                             "(B) She regularly meets with consumers. — Bà ấy thường xuyên gặp gỡ người tiêu dùng.",
+                                                             "(C) She frequently travels abroad for business. — Bà ấy thường xuyên đi công tác nước ngoài.",
+                                                             "(D) She has been a product designer for 30 years. — Bà ấy đã là nhà thiết kế sản phẩm trong 30 năm."
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "155",
+                                             "prompt":  "What do Gulfbrook Creations and Deavora Dynamix have in common?\nGulfbrook Creations và Deavora Dynamix có điểm gì chung?",
+                                             "options":  [
+                                                             "(A) Their export markets — Thị trường xuất khẩu của họ",
+                                                             "(B) Their types of products — Loại hình sản phẩm của họ",
+                                                             "(C) Their years of operation — Số năm hoạt động của họ",
+                                                             "(D) Their headquarters location — Địa điểm đặt trụ sở chính của họ"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "156",
+                                             "prompt":  "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “She served in that capacity for ten years, having joined Deavora Dynamix two years after it began operations.”\nCâu sau đây phù hợp nhất với vị trí nào được đánh dấu [1], [2], [3] và [4]? “Bà đã đảm nhiệm cương vị đó trong mười năm, sau khi gia nhập Deavora Dynamix hai năm kể từ khi công ty này bắt đầu hoạt động.”",
+                                             "options":  [
+                                                             "(A) [1] — Vị trí [1]",
+                                                             "(B) [2] — Vị trí [2]",
+                                                             "(C) [3] — Vị trí [3]",
+                                                             "(D) [4] — Vị trí [4]"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "157-158",
+                       "part":  "7",
+                       "header":  "Questions 157–158: Text-message Chain — Priya Gao \u0026 Luis Fuentes",
+                       "passage":  [
+                                       "Chuỗi tin nhắn (Text-message Chain) — English:",
+                                       "Priya Gao (7:52 A.M.): Hi, Luis. Are you working in the office today?",
+                                       "Luis Fuentes (7:53 A.M.): I’m leaving the house now.",
+                                       "Priya Gao (7:54 A.M.): Perfect! I’m wondering if you can do me a big favor.",
+                                       "Luis Fuentes (7:55 A.M.): Absolutely! What do you need?",
+                                       "Priya Gao (7:56 A.M.): I’m working from home today and have a call with the regional managers at 9 A.M. But the notes I need for the call are on my desk. They’re in a red folder next to my computer. I was hoping you could scan them and e-mail them to me since you usually get to the office early.",
+                                       "Luis Fuentes (7:58 A.M.): I should be there by 8:30. I’ll do it first thing.",
+                                       "Priya Gao (7:59 A.M.): Thank you so much! I’ll buy you lunch next time we’re in the office together.",
+                                       "Bản dịch tiếng Việt:",
+                                       "Priya Gao (7:52 sáng): Chào Luis. Hôm nay anh có làm việc ở văn phòng không?",
+                                       "Luis Fuentes (7:53 sáng): Tôi đang rời khỏi nhà ngay bây giờ.",
+                                       "Priya Gao (7:54 sáng): Tuyệt vời! Không biết anh có thể giúp tôi một việc lớn được không.",
+                                       "Luis Fuentes (7:55 sáng): Chắc chắn rồi! Chị cần gì?",
+                                       "Priya Gao (7:56 sáng): Hôm nay tôi làm việc tại nhà và có cuộc gọi với các quản lý khu vực lúc 9 giờ sáng. Nhưng các ghi chú tôi cần cho cuộc gọi lại đang để trên bàn làm việc của tôi. Chúng nằm trong một bìa hồ sơ màu đỏ cạnh máy tính của tôi. Tôi hy vọng anh có thể quét (scan) chúng và gửi e-mail cho tôi vì anh thường đến văn phòng sớm.",
+                                       "Luis Fuentes (7:58 sáng): Chắc tôi sẽ đến đó trước 8:30. Tôi sẽ làm việc đó đầu tiên.",
+                                       "Priya Gao (7:59 sáng): Cảm ơn anh nhiều lắm! Lần tới khi chúng ta cùng ở văn phòng tôi sẽ mời anh bữa trưa.",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "157",
+                                             "prompt":  "At 7:53 A.M., what does Mr. Fuentes imply when he writes, “I’m leaving the house now”?\nVào lúc 7:53 sáng, ông Fuentes ngụ ý điều gì khi viết “Tôi đang rời khỏi nhà ngay bây giờ”?",
+                                             "options":  [
+                                                             "(A) He is late for work. — Anh ấy bị muộn làm.",
+                                                             "(B) He will be home in time for lunch. — Anh ấy sẽ về nhà kịp bữa trưa.",
+                                                             "(C) He is on his way to the office. — Anh ấy đang trên đường đến văn phòng.",
+                                                             "(D) He already scanned a document. — Anh ấy đã quét một tài liệu rồi."
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "158",
+                                             "prompt":  "What problem does Ms. Gao have?\nCô Gao đang gặp vấn đề gì?",
+                                             "options":  [
+                                                             "(A) She mislabeled a folder. — Cô ấy đã dán nhãn nhầm một bìa hồ sơ.",
+                                                             "(B) She left important information in her office. — Cô ấy đã để quên thông tin quan trọng ở văn phòng.",
+                                                             "(C) She needs help fixing her computer. — Cô ấy cần giúp đỡ để sửa máy tính.",
+                                                             "(D) She forgot the number for a conference call. — Cô ấy quên số điện thoại cho cuộc gọi hội nghị."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "159-161",
+                       "part":  "7",
+                       "header":  "Questions 159–161: Web Page — Requesting a Building Permit",
+                       "passage":  [
+                                       "Trang web (Web Page) — English:",
+                                       "https://www.morrisville.gov.za/cityplanning/buildingpermits",
+                                       "Requesting a Building Permit",
+                                       "A city-issued building permit may be required before initiating construction work within Morrisville city limits. No city permit is required for work on a building’s interior systems, such as plumbing, electrical, or heating and cooling. A permit will be needed for adding to or expanding the size of a building, for changing the exterior appearance of a building, or for any brand-new construction project. Below are the steps for obtaining a permit and for ensuring full compliance with city policies.",
+                                       "1. Check that the building is appropriately registered. See the Registration and Land Use page for more information.",
+                                       "2. Submit an application for a building permit. Please contact Ronald Abioye at the City Planning Office if you need assistance completing this application.",
+                                       "3. You will receive a letter, and if your application is approved, your official building permit will be enclosed. Work may commence once the permit is received and then posted in an easily visible location at the main entrance of the construction site.",
+                                       "Bản dịch tiếng Việt:",
+                                       "https://www.morrisville.gov.za/cityplanning/buildingpermits",
+                                       "Yêu cầu cấp Giấy phép Xây dựng",
+                                       "Giấy phép xây dựng do thành phố cấp có thể được yêu cầu trước khi bắt đầu công việc xây dựng trong phạm vi địa giới thành phố Morrisville. Không cần giấy phép của thành phố đối với công việc trên các hệ thống bên trong tòa nhà, chẳng hạn như hệ thống ống nước, điện hoặc sưởi ấm và làm mát. Giấy phép sẽ cần thiết để xây thêm hoặc mở rộng quy mô của một tòa nhà, thay đổi diện mạo bên ngoài của một tòa nhà hoặc cho bất kỳ dự án xây dựng hoàn toàn mới nào. Dưới đây là các bước để xin giấy phép và đảm bảo tuân thủ đầy đủ các chính sách của thành phố.",
+                                       "1. Kiểm tra xem tòa nhà đã được đăng ký đúng quy định hay chưa. Xem trang Đăng ký và Sử dụng Đất để biết thêm thông tin.",
+                                       "2. Nộp đơn xin cấp giấy phép xây dựng. Vui lòng liên hệ với Ronald Abioye tại Văn phòng Quy hoạch Thành phố nếu bạn cần hỗ trợ hoàn thành đơn này.",
+                                       "3. Bạn sẽ nhận được một bức thư, và nếu đơn của bạn được chấp thuận, giấy phép xây dựng chính thức của bạn sẽ được đính kèm bên trong. Công việc có thể bắt đầu sau khi nhận được giấy phép và dán nó ở một vị trí dễ nhìn thấy tại lối vào chính của công trường xây dựng.",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "159",
+                                             "prompt":  "What type of project would require a permit?\nLoại dự án nào sẽ cần phải có giấy phép?",
+                                             "options":  [
+                                                             "(A) Improving a building’s plumbing system — Cải thiện hệ thống ống nước của tòa nhà",
+                                                             "(B) Installing an air-conditioning system — Lắp đặt hệ thống điều hòa không khí",
+                                                             "(C) Upgrading the wiring in a residence — Nâng cấp hệ thống dây điện trong nhà ở",
+                                                             "(D) Enlarging an office building — Mở rộng một tòa nhà văn phòng"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "160",
+                                             "prompt":  "According to the Web page, why should someone contact Mr. Abioye?\nTheo trang web, tại sao một người nên liên hệ với ông Abioye?",
+                                             "options":  [
+                                                             "(A) To make changes to a plan — Để thực hiện các thay đổi đối với một kế hoạch",
+                                                             "(B) To schedule building maintenance — Để lên lịch bảo trì tòa nhà",
+                                                             "(C) To receive help when filling out a form — Để nhận được sự trợ giúp khi điền vào mẫu đơn",
+                                                             "(D) To check on the status of an application — Để kiểm tra tình trạng của hồ sơ đăng ký"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "161",
+                                             "prompt":  "What is indicated on the Web page as a step in the preconstruction process?\nĐiều gì được nêu trên trang web như một bước trong quy trình trước khi xây dựng?",
+                                             "options":  [
+                                                             "(A) A document is displayed. — Một tài liệu được niêm yết (trưng bày).",
+                                                             "(B) The worksite is inspected. — Công trường được kiểm tra.",
+                                                             "(C) A plan is signed by an engineer. — Một bản kế hoạch được kỹ sư ký duyệt.",
+                                                             "(D) The building owner receives an e-mail. — Chủ tòa nhà nhận được một e-mail."
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "162-163",
+                       "part":  "7",
+                       "header":  "Questions 162–163: Schedule — Millsberg Summer Festival",
+                       "passage":  [
+                                       "Lịch trình (Schedule) — English:",
+                                       "Millsberg Summer Festival",
+                                       "Millsberg’s annual Summer Festival returns this June for its sixtieth year!",
+                                       "Opening Parade — June 20, 10:00 A.M.",
+                                       "This is the Summer Festival’s oldest and best-known event. The parade marks the official start of the festival and features elaborate floats and marching bands.",
+                                       "Children’s Fun Fair — June 20–26, noon–8:00 P.M.",
+                                       "Carnival rides and entertainment at Millsberg Park",
+                                       "Outdoor Concert Series — June 20–26, 7:00 P.M.",
+                                       "Live music, including folk, jazz, and classical, at Greenrow Park",
+                                       "Wood-fired pizza and other snacks will be available for purchase.",
+                                       "Open-Air Art Studio — June 26, 3:00 P.M.–9:00 P.M.",
+                                       "On the final day of the festival, local painters, photographers, and potters welcome the public to view their works at the park in front of the Riverside Art Complex.",
+                                       "Bản dịch tiếng Việt:",
+                                       "Lễ hội Mùa hè Millsberg",
+                                       "Lễ hội Mùa hè thường niên của Millsberg trở lại vào tháng Sáu năm nay đánh dấu năm thứ sáu mươi!",
+                                       "Diễu hành Khai mạc — Ngày 20 tháng 6, 10:00 sáng",
+                                       "Đây là sự kiện lâu đời và nổi tiếng nhất của Lễ hội Mùa hè. Cuộc diễu hành đánh dấu sự khởi đầu chính thức của lễ hội với những chiếc xe hoa công phu và các ban nhạc diễu hành.",
+                                       "Hội chợ Vui chơi Trẻ em — Ngày 20–26 tháng 6, trưa–8:00 tối",
+                                       "Các trò chơi lễ hội và giải trí tại Công viên Millsberg",
+                                       "Chuỗi Hòa nhạc Ngoài trời — Ngày 20–26 tháng 6, 7:00 tối",
+                                       "Nhạc sống, bao gồm nhạc dân gian, nhạc jazz và nhạc cổ điển, tại Công viên Greenrow",
+                                       "Pizza nướng củi và các món ăn nhẹ khác sẽ được bày bán.",
+                                       "Xưởng Nghệ thuật Ngoài trời — Ngày 26 tháng 6, 3:00 chiều–9:00 tối",
+                                       "Vào ngày cuối cùng của lễ hội, các họa sĩ, nhiếp ảnh gia và nghệ nhân gốm địa phương chào đón công chúng đến thưởng lãm tác phẩm của họ tại công viên phía trước Khu phức hợp Nghệ thuật Riverside.",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "162",
+                                             "prompt":  "What is indicated about the festival?\nĐiều gì được chỉ ra về lễ hội?",
+                                             "options":  [
+                                                             "(A) It takes place several times a year. — Nó diễn ra nhiều lần trong năm.",
+                                                             "(B) It has activities for all ages. — Nó có các hoạt động dành cho mọi lứa tuổi.",
+                                                             "(C) Its events are held indoors. — Các sự kiện của nó được tổ chức trong nhà.",
+                                                             "(D) Its events are held at a single location. — Các sự kiện của nó được tổ chức tại một địa điểm duy nhất."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "163",
+                                             "prompt":  "At what event can visitors purchase food?\nDu khách có thể mua đồ ăn tại sự kiện nào?",
+                                             "options":  [
+                                                             "(A) Opening Parade — Diễu hành Khai mạc",
+                                                             "(B) Children’s Fun Fair — Hội chợ Vui chơi Trẻ em",
+                                                             "(C) Outdoor Concert Series — Chuỗi Hòa nhạc Ngoài trời",
+                                                             "(D) Open-Air Art Studio — Xưởng Nghệ thuật Ngoài trời"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "164-167",
+                       "part":  "7",
+                       "header":  "Questions 164–167: Information — Total Basketball Channel (TBC)",
+                       "passage":  [
+                                       "Thông tin gói dịch vụ (Information) — English:",
+                                       "Watch the game you love for the price that’s right!",
+                                       "Stream exciting, insightful content from the Total Basketball Channel (TBC) on your smartphone, tablet, or smart TV by subscribing to a TBC Plan! Download the TBC app or visit www.totalbasketballchannel.com to sign up for one of the following subscription options.",
+                                       "• TBC Platinum Plan (All live games, commercial-free): Stream all games and commentary | Watch on up to three devices | Includes nationally televised games | $29/month or $149/year",
+                                       "• TBC Gold Plan (Most live games, commercial-free): Stream games for any team | Watch on up to three devices | Excludes nationally televised games | $19/month or $99/year",
+                                       "• TBC Silver Plan (Most live games played by a team of your choice): Stream games played by your favorite TBC team | Watch on up to two devices | Includes commercials | Excludes nationally televised games | $9/month or $49/year",
+                                       "• TBC Copper Plan (TBC game highlights): Weekly replays of game highlights | Watch or download commentary shows | Includes commercials | Watch on one device | $5/month or $29/year",
+                                       "Bản dịch tiếng Việt:",
+                                       "Xem trận đấu bạn yêu thích với mức giá phù hợp!",
+                                       "Phát trực tuyến nội dung hấp dẫn, chuyên sâu từ Kênh Bóng rổ Toàn diện (TBC) trên điện thoại thông minh, máy tính bảng hoặc TV thông minh của bạn bằng cách đăng ký Gói TBC! Tải xuống ứng dụng TBC hoặc truy cập www.totalbasketballchannel.com để đăng ký một trong các tùy chọn gói cước sau đây.",
+                                       "• Gói Bạch kim TBC (Tất cả trận đấu trực tiếp, không quảng cáo): Phát trực tuyến tất cả trận đấu và bình luận | Xem trên tối đa ba thiết bị | Bao gồm các trận đấu phát sóng truyền hình toàn quốc | 29 đô la/tháng hoặc 149 đô la/năm",
+                                       "• Gói Vàng TBC (Hầu hết trận đấu trực tiếp, không quảng cáo): Phát trực tuyến trận đấu của bất kỳ đội nào | Xem trên tối đa ba thiết bị | Không bao gồm các trận đấu phát sóng truyền hình toàn quốc | 19 đô la/tháng hoặc 99 đô la/năm",
+                                       "• Gói Bạc TBC (Hầu hết trận đấu trực tiếp của một đội bạn chọn): Phát trực tuyến các trận đấu của đội TBC yêu thích của bạn | Xem trên tối đa hai thiết bị | Có quảng cáo | Không bao gồm các trận đấu phát sóng truyền hình toàn quốc | 9 đô la/tháng hoặc 49 đô la/năm",
+                                       "• Gói Đồng TBC (Điểm nhấn trận đấu TBC): Phát lại hàng tuần các pha bóng nổi bật | Xem hoặc tải xuống các chương trình bình luận | Có quảng cáo | Xem trên một thiết bị | 5 đô la/tháng hoặc 29 đô la/năm",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "164",
+                                             "prompt":  "Where would the information most likely be found?\nThông tin này có khả năng được tìm thấy ở đâu nhất?",
+                                             "options":  [
+                                                             "(A) In a journal for sports psychologists — Trong một tạp chí dành cho các nhà tâm lý học thể thao",
+                                                             "(B) In a manual of basketball rules — Trong một cuốn sổ tay về luật bóng rổ",
+                                                             "(C) In a sports magazine — Trong một tạp chí thể thao",
+                                                             "(D) In a basketball player’s biography — Trong tiểu sử của một cầu thủ bóng rổ"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "165",
+                                             "prompt":  "What is unique about the TBC Platinum Plan?\nĐiểm độc đáo của Gói Bạch kim TBC là gì?",
+                                             "options":  [
+                                                             "(A) It has no advertisements. — Nó không có quảng cáo.",
+                                                             "(B) It does not have a monthly payment option. — Nó không có tùy chọn thanh toán theo tháng.",
+                                                             "(C) It allows streaming on up to three devices. — Nó cho phép phát trực tuyến trên tối đa ba thiết bị.",
+                                                             "(D) It includes nationally televised games. — Nó bao gồm các trận đấu phát sóng truyền hình toàn quốc."
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "166",
+                                             "prompt":  "What plan is designed for a subscriber who is only interested in a single team?\nGói nào được thiết kế cho người đăng ký chỉ quan tâm đến một đội duy nhất?",
+                                             "options":  [
+                                                             "(A) The TBC Platinum Plan — Gói Bạch kim TBC",
+                                                             "(B) The TBC Gold Plan — Gói Vàng TBC",
+                                                             "(C) The TBC Silver Plan — Gói Bạc TBC",
+                                                             "(D) The TBC Copper Plan — Gói Đồng TBC"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "167",
+                                             "prompt":  "How much is the TBC Gold Plan?\nGiá của Gói Vàng TBC là bao nhiêu?",
+                                             "options":  [
+                                                             "(A) $9 per month — 9 đô la mỗi tháng",
+                                                             "(B) $19 per month — 19 đô la mỗi tháng",
+                                                             "(C) $29 per year — 29 đô la mỗi năm",
+                                                             "(D) $49 per year — 49 đô la mỗi năm"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "168-171",
+                       "part":  "7",
+                       "header":  "Questions 168–171: Blog Post — Regina’s Art World Blog",
+                       "passage":  [
+                                       "Bài đăng Blog (Blog Post) — English:",
+                                       "Regina’s Art World Blog",
+                                       "As regular readers of my blog know, over the past few weeks, I have concentrated on the revitalization of the Brentler Heights waterfront district by developer and former architect David Greeley. — [1] —. By far, the most impressive result of this program is the renovation of a former industrial building on Paxton Street. The building’s first floor now houses a popular coffee shop and bookstore, and its beautifully landscaped gardens include creative metal sculptures. — [2] —. I am pleased to report that the second floor will be occupied by the Brentler Heights Gallery.",
+                                       "The gallery will be run by Francine Skandar, a Brentler Heights artist I met years ago at a jewelry-making workshop. I always admired her work, and I obtained many of her creations to sell at my shop. I was delighted to learn that she will be managing this high-profile gallery. On a media tour, Ms. Skandar highlighted how Mr. Greeley retained nearly all of the Paxton Street building’s original features to give it a vintage character. — [3] —. This makes it an ideal backdrop for all types of art.",
+                                       "The gallery’s inaugural exhibit will showcase Ms. Skandar’s work. — [4] —. The grand opening will occur on June 8 and 9 from 2:00 P.M. to 7:00 P.M. For more information, visit www.brentlerheightsgallery.org.",
+                                       "—Regina Nguyen, May 2",
+                                       "Bản dịch tiếng Việt:",
+                                       "Blog Thế giới Nghệ thuật của Regina",
+                                       "Như những độc giả thường xuyên của blog tôi đều biết, trong vài tuần qua, tôi đã tập trung vào việc hồi sinh khu vực ven sông Brentler Heights do nhà phát triển bất động sản và cựu kiến trúc sư David Greeley thực hiện. — [1] —. Cho đến nay, kết quả ấn tượng nhất của chương trình này là việc cải tạo một tòa nhà công nghiệp cũ trên phố Paxton. Tầng một của tòa nhà hiện là nơi đặt một quán cà phê và hiệu sách nổi tiếng, còn khu vườn được thiết kế cảnh quan tuyệt đẹp của nó có trưng bày những tác phẩm điêu khắc kim loại đầy sáng tạo. — [2] —. Tôi vui mừng thông báo rằng tầng hai sẽ thuộc về Phòng trưng bày Nghệ thuật Brentler Heights.",
+                                       "Phòng trưng bày sẽ do Francine Skandar điều hành, một nghệ sĩ ở Brentler Heights mà tôi đã gặp cách đây nhiều năm tại một buổi hội thảo chế tác trang sức. Tôi luôn ngưỡng mộ tác phẩm của cô ấy và đã lấy nhiều sáng tạo của cô ấy về bán tại cửa hàng của mình. Tôi rất vui khi biết cô ấy sẽ quản lý phòng trưng bày danh tiếng này. Trong một chuyến tham quan dành cho giới truyền thông, cô Skandar đã nhấn mạnh cách ông Greeley giữ lại gần như toàn bộ các nét kiến trúc nguyên bản của tòa nhà trên phố Paxton để mang lại cho nó vẻ cổ điển. — [3] —. Điều này tạo nên một phông nền lý tưởng cho mọi loại hình nghệ thuật.",
+                                       "Triển lãm khai mạc của phòng trưng bày sẽ giới thiệu các tác phẩm của cô Skandar. — [4] —. Lễ khai trương sẽ diễn ra vào ngày 8 và 9 tháng 6 từ 2:00 chiều đến 7:00 tối. Để biết thêm thông tin, hãy truy cập www.brentlerheightsgallery.org.",
+                                       "—Regina Nguyen, ngày 2 tháng 5",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "168",
+                                             "prompt":  "What topic is reported on in the blog post?\nChủ đề nào được tường thuật trong bài đăng blog?",
+                                             "options":  [
+                                                             "(A) The transformation of a city district — Sự chuyển mình của một khu vực trong thành phố",
+                                                             "(B) The new publication released by a local architect — Ấn phẩm mới do một kiến trúc sư địa phương phát hành",
+                                                             "(C) An art class given at the Brentler Heights Gallery — Một lớp học nghệ thuật được tổ chức tại Phòng trưng bày Brentler Heights",
+                                                             "(D) A grant given to Brentler Heights artists — Một khoản tài trợ dành cho các nghệ sĩ ở Brentler Heights"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "169",
+                                             "prompt":  "What is indicated about Ms. Skandar?\nĐiều gì được chỉ ra về cô Skandar?",
+                                             "options":  [
+                                                             "(A) She teaches jewelry-making classes at a university. — Cô ấy dạy các lớp chế tác trang sức tại một trường đại học.",
+                                                             "(B) She was a supplier for Ms. Nguyen’s business. — Cô ấy từng là nhà cung cấp cho cửa hàng kinh doanh của cô Nguyen.",
+                                                             "(C) She has lived in Brentler Heights for most of her life. — Cô ấy đã sống ở Brentler Heights phần lớn cuộc đời mình.",
+                                                             "(D) She creates large metal sculptures for gardens. — Cô ấy sáng tác các tác phẩm điêu khắc kim loại lớn cho các khu vườn."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "170",
+                                             "prompt":  "What is true about the Brentler Heights Gallery?\nĐiều gì đúng về Phòng trưng bày Brentler Heights?",
+                                             "options":  [
+                                                             "(A) It opened five years ago in another location. — Nó đã mở cửa năm năm trước ở một địa điểm khác.",
+                                                             "(B) It is located in an older, refurbished space. — Nó nằm trong một không gian cũ được tân trang lại.",
+                                                             "(C) It occupies two floors of a building. — Nó chiếm hai tầng của một tòa nhà.",
+                                                             "(D) It will be managed by Mr. Greeley. — Nó sẽ do ông Greeley quản lý."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "171",
+                                             "prompt":  "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “In the future, Ms. Skandar plans to feature collections from other local artists.”\nCâu sau đây phù hợp nhất với vị trí nào được đánh dấu [1], [2], [3] và [4]? “Trong tương lai, cô Skandar dự định trưng bày các bộ sưu tập của những nghệ sĩ địa phương khác.”",
+                                             "options":  [
+                                                             "(A) [1] — Vị trí [1]",
+                                                             "(B) [2] — Vị trí [2]",
+                                                             "(C) [3] — Vị trí [3]",
+                                                             "(D) [4] — Vị trí [4]"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "172-175",
+                       "part":  "7",
+                       "header":  "Questions 172–175: Online Chat Discussion — Stenmex Stationery",
+                       "passage":  [
+                                       "Thảo luận trực tuyến (Online Chat Discussion) — English:",
+                                       "Liz Yuen (8:58 A.M.): Hi, all. Thank you for your prompt feedback on the Web site content I sent out in the group e-mail. Everyone agrees that the photos and the accompanying content do not seem to market the calendars strongly enough.",
+                                       "Helen Black (8:59 A.M.): Right. But, to confirm that we’re looking at the same material—there are several photos showing our desktop calendar each with the caption “The promise of a new year with a calendar from Stenmex Stationery.”",
+                                       "Liz Yuen (9:01 A.M.): That’s correct. But the main problem is that the photos and the content that accompanies them need to be more engaging and interactive.",
+                                       "Jeff Spina (9:02 A.M.): I agree. What if we ask customers to send us their written comments on how they use our calendars to help them organize their home offices? They could also send us a picture of their home office with our calendar in the image.",
+                                       "Helen Black (9:04 A.M.): I’d be happy to share a photo of my own setup—from one of the days that I’m working from home. And I could write an explanation of how using the calendar helps me keep track of things. We could use that as an example for customers to follow.",
+                                       "Liz Yuen (9:05 A.M.): Great idea. And what about the problems with the functionality of the Web site?",
+                                       "Jeff Spina (9:06 A.M.): That would be great, Helen.",
+                                       "Helen Black (9:07 A.M.): I saw those.",
+                                       "Jeff Spina (9:08 A.M.): I’ll speak with Ryeo Jee about that. Her team should be able to get the pop-up window and social media links working again soon.",
+                                       "Liz Yuen (9:09 A.M.): Thanks, Jeff. Once the site is functional and we have our content finalized, her team can update the home page with what we have decided.",
+                                       "Bản dịch tiếng Việt:",
+                                       "Liz Yuen (8:58 sáng): Chào mọi người. Cảm ơn phản hồi nhanh chóng của các bạn về nội dung trang web mà tôi đã gửi trong e-mail nhóm. Mọi người đều đồng ý rằng hình ảnh và nội dung đi kèm dường như chưa quảng bá đủ mạnh cho các cuốn lịch.",
+                                       "Helen Black (8:59 sáng): Đúng vậy. Nhưng để xác nhận rằng chúng ta đang xem cùng một tài liệu—có một vài bức ảnh chụp cuốn lịch để bàn của chúng ta, mỗi ảnh đều có chú thích “Lời hứa cho một năm mới với cuốn lịch từ Văn phòng phẩm Stenmex.”",
+                                       "Liz Yuen (9:01 sáng): Chính xác rồi. Nhưng vấn đề chính là hình ảnh và nội dung đi kèm cần phải thu hút và có tính tương tác hơn.",
+                                       "Jeff Spina (9:02 sáng): Tôi đồng ý. Sẽ thế nào nếu chúng ta đề nghị khách hàng gửi nhận xét bằng văn bản về cách họ sử dụng lịch của chúng ta để giúp sắp xếp văn phòng tại nhà? Họ cũng có thể gửi cho chúng ta một bức ảnh chụp văn phòng tại nhà của họ có cuốn lịch của chúng ta trong ảnh.",
+                                       "Helen Black (9:04 sáng): Tôi rất sẵn lòng chia sẻ một bức ảnh về bàn làm việc của riêng tôi—vào một trong những ngày tôi làm việc tại nhà. Và tôi có thể viết lời giải thích về cách sử dụng lịch giúp tôi theo dõi công việc. Chúng ta có thể dùng điều đó làm ví dụ để khách hàng làm theo.",
+                                       "Liz Yuen (9:05 sáng): Ý tưởng hay đấy. Thế còn các vấn đề về chức năng của trang web thì sao?",
+                                       "Jeff Spina (9:06 sáng): Như vậy sẽ tuyệt lắm, Helen.",
+                                       "Helen Black (9:07 sáng): Tôi có thấy những lỗi đó rồi.",
+                                       "Jeff Spina (9:08 sáng): Tôi sẽ trao đổi với Ryeo Jee về việc đó. Nhóm của cô ấy chắc sẽ sớm khắc phục được cửa sổ bật lên (pop-up) và các liên kết mạng xã hội hoạt động trở lại.",
+                                       "Liz Yuen (9:09 sáng): Cảm ơn Jeff. Một khi trang web hoạt động bình thường và chúng ta chốt xong nội dung, nhóm của cô ấy có thể cập nhật trang chủ với những gì chúng ta đã quyết định.",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "172",
+                                             "prompt":  "What are the chat participants discussing?\nNhững người tham gia trò chuyện đang thảo luận về vấn đề gì?",
+                                             "options":  [
+                                                             "(A) Changes to a Web site — Những thay đổi đối với một trang web",
+                                                             "(B) Feedback from customers — Phản hồi từ khách hàng",
+                                                             "(C) How to order new stationery — Cách đặt mua văn phòng phẩm mới",
+                                                             "(D) What marketing firm to select — Nên chọn công ty tiếp thị nào"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "173",
+                                             "prompt":  "What is indicated about Ms. Black?\nĐiều gì được chỉ ra về cô Black?",
+                                             "options":  [
+                                                             "(A) She is a freelance photographer. — Cô ấy là một nhiếp ảnh gia tự do.",
+                                                             "(B) She sometimes works from home. — Cô ấy thỉnh thoảng làm việc tại nhà.",
+                                                             "(C) She designed a popular office calendar. — Cô ấy đã thiết kế một cuốn lịch văn phòng được ưa chuộng.",
+                                                             "(D) She bought new office furniture recently. — Cô ấy mới mua đồ nội thất văn phòng gần đây."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "174",
+                                             "prompt":  "At 9:07 A.M., what does Ms. Black imply when she writes, “I saw those”?\nVào lúc 9:07 sáng, cô Black ngụ ý điều gì khi viết “Tôi có thấy những cái đó rồi”?",
+                                             "options":  [
+                                                             "(A) She has selected some photographs. — Cô ấy đã chọn một số bức ảnh.",
+                                                             "(B) She accepted Ms. Yuen’s meeting request. — Cô ấy đã chấp nhận lời mời họp của cô Yuen.",
+                                                             "(C) She received several e-mails from Mr. Spina. — Cô ấy đã nhận được vài e-mail từ ông Spina.",
+                                                             "(D) She knows that a Web site is not working correctly. — Cô ấy biết rằng một trang web đang không hoạt động bình thường."
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "175",
+                                             "prompt":  "What does Ms. Yuen thank Mr. Spina for?\nCô Yuen cảm ơn ông Spina vì điều gì?",
+                                             "options":  [
+                                                             "(A) Offering to contact a colleague — Đề nghị liên hệ với một đồng nghiệp",
+                                                             "(B) Finalizing an employee contract — Hoàn tất hợp đồng nhân viên",
+                                                             "(C) Reviewing Ms. Jee’s performance — Đánh giá hiệu suất làm việc của cô Jee",
+                                                             "(D) Taking photographs of a workspace — Chụp ảnh một không gian làm việc"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "176-180",
+                       "part":  "7",
+                       "header":  "Questions 176–180: Article \u0026 E-mail — Hillside House",
+                       "passage":  [
+                                       "Tài liệu 1: Bài báo (Article) — Hillside House Is Ready for Business — English:",
+                                       "Hillside House Is Ready for Business",
+                                       "AUCKLAND (2 April)—Hillside House, Auckland’s newest and most spectacular event space, is now open. This unique venue is a secluded haven only minutes away from the city centre. Its glass walls give guests an enchanted view of green gardens and bright flowers, while multiple windows in the ceiling make the sky part of the interior decoration.",
+                                       "Hillside House is the perfect setting for weddings and other social gatherings, as well as corporate events. The kitchen is under the direction of Chef Bashu Malik, a two-time Franklin Heard Foundation winner. Chef Malik oversees Hillside House’s menus, whether the event hosts choose eclectic small plates, a family-style dinner, or a buffet brunch.",
+                                       "“Choosing the right venue is the key to success,” says Hillside House Managing Director Russell Isley. “We offer everything—a beautiful setting, an experienced staff, and great food. Our events coordinator will work with you to make your wedding or corporate function an occasion to remember.”",
+                                       "Bản dịch tiếng Việt:",
+                                       "Hillside House Đã Sẵn Sàng Hoạt Động",
+                                       "AUCKLAND (Ngày 2 tháng 4)—Hillside House, không gian tổ chức sự kiện mới nhất và ngoạn mục nhất của Auckland, hiện đã mở cửa. Địa điểm độc đáo này là một chốn yên bình biệt lập chỉ cách trung tâm thành phố vài phút. Những bức tường kính mang đến cho khách mời tầm nhìn thơ mộng ra những khu vườn xanh mát và hoa tươi rực rỡ, trong khi nhiều cửa sổ trên trần nhà biến bầu trời thành một phần của trang trí nội thất.",
+                                       "Hillside House là bối cảnh hoàn hảo cho tiệc cưới và các buổi họp mặt xã giao khác, cũng như các sự kiện doanh nghiệp. Khu bếp do Bếp trưởng Bashu Malik điều hành, người từng hai lần đoạt giải thưởng của Quỹ Franklin Heard. Bếp trưởng Malik giám sát thực đơn của Hillside House, dù chủ sự kiện chọn các món nhỏ đa dạng, bữa tối kiểu gia đình hay bữa trưa muộn tự chọn (buffet brunch).",
+                                       "“Chọn đúng địa điểm là chìa khóa dẫn đến thành công,” Giám đốc Điều hành của Hillside House, ông Russell Isley cho biết. “Chúng tôi mang đến mọi thứ—một khung cảnh tuyệt đẹp, đội ngũ nhân viên giàu kinh nghiệm và đồ ăn tuyệt hảo. Điều phối viên sự kiện của chúng tôi sẽ làm việc cùng bạn để biến đám cưới hoặc buổi tiệc công ty của bạn thành một dịp đáng nhớ.”",
+                                       "Tài liệu 2: Thư điện tử (E-mail) — Information — English:",
+                                       "To: Hayley Colling \u003chcolling@kitchendesigns.co.nz\u003e",
+                                       "From: Reka Taimona \u003crtaimona@hillsidehouse.co.nz\u003e",
+                                       "Date: 10 May",
+                                       "Subject: Information",
+                                       "Attachment: Hillside House options",
+                                       "Dear Ms. Colling:",
+                                       "Thank you for reaching out to Hillside House about your upcoming product launch! Yes, 16 June is available; your Kitchen Designs corporate celebration is now on our schedule.",
+                                       "In preparation for the event, please note that we offer several unique branding opportunities. For example, we can display your company’s logo in neon lights and hang up banners. Chef Malik and his staff can also work with you to include logos on food items or a cake. I am attaching information about the menu options and pricing. We have a state-of-the-art sound system and audiovisual equipment for speeches and presentations. If you would like entertainment for your event, I can also supply you with a list of bands and musicians.",
+                                       "Please let me know if you have any other questions. We at Hillside House look forward to hosting your event.",
+                                       "Sincerely,",
+                                       "Reka Taimona, Events Coordinator",
+                                       "Hillside House",
+                                       "Bản dịch tiếng Việt:",
+                                       "Đến: Hayley Colling \u003chcolling@kitchendesigns.co.nz\u003e",
+                                       "Từ: Reka Taimona \u003crtaimona@hillsidehouse.co.nz\u003e",
+                                       "Ngày: 10 tháng 5",
+                                       "Chủ đề: Thông tin",
+                                       "Đính kèm: Các tùy chọn tại Hillside House",
+                                       "Kính gửi bà Colling:",
+                                       "Cảm ơn bà đã liên hệ với Hillside House về buổi ra mắt sản phẩm sắp tới của bà! Vâng, ngày 16 tháng 6 hiện còn trống; buổi tiệc kỷ niệm doanh nghiệp của Kitchen Designs hiện đã được đưa vào lịch trình của chúng tôi.",
+                                       "Để chuẩn bị cho sự kiện, xin lưu ý rằng chúng tôi cung cấp một số cơ hội quảng bá thương hiệu độc đáo. Ví dụ, chúng tôi có thể hiển thị logo công ty của bà bằng đèn neon và treo biểu ngữ. Bếp trưởng Malik và đội ngũ của ông cũng có thể phối hợp với bà để đưa logo lên các món ăn hoặc bánh kem. Tôi xin đính kèm thông tin về các tùy chọn thực đơn và bảng giá. Chúng tôi có hệ thống âm thanh hiện đại bậc nhất và thiết bị nghe nhìn cho các bài phát biểu và thuyết trình. Nếu bà muốn có chương trình giải trí cho sự kiện, tôi cũng có thể cung cấp cho bà danh sách các ban nhạc và nhạc công.",
+                                       "Vui lòng cho tôi biết nếu bà có bất kỳ câu hỏi nào khác. Chúng tôi tại Hillside House rất mong được đón tiếp sự kiện của bà.",
+                                       "Trân trọng,",
+                                       "Reka Taimona, Điều phối viên Sự kiện",
+                                       "Hillside House",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "176",
+                                             "prompt":  "What is indicated in the article about Hillside House?\nĐiều gì được chỉ ra trong bài báo về Hillside House?",
+                                             "options":  [
+                                                             "(A) It is far from downtown Auckland. — Nó nằm cách xa trung tâm thành phố Auckland.",
+                                                             "(B) It is located in a recently renovated building. — Nó nằm trong một tòa nhà mới được cải tạo gần đây.",
+                                                             "(C) It features a view of the outdoors. — Nó có tầm nhìn ra không gian ngoài trời.",
+                                                             "(D) It will be purchased by Mr. Isley. — Nó sẽ được ông Isley mua lại."
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "177",
+                                             "prompt":  "In the article, the word “function” in paragraph 3, line 7, is closest in meaning to\nTrong bài báo, từ “function” ở đoạn 3, dòng 7 gần nghĩa nhất với",
+                                             "options":  [
+                                                             "(A) occupation — nghề nghiệp",
+                                                             "(B) use — công dụng",
+                                                             "(C) organization — tổ chức",
+                                                             "(D) gathering — buổi họp mặt, sự kiện"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "178",
+                                             "prompt":  "What is one purpose of the e-mail?\nMột trong những mục đích của bức e-mail là gì?",
+                                             "options":  [
+                                                             "(A) To offer a discount on a service — Để đề xuất giảm giá cho một dịch vụ",
+                                                             "(B) To request feedback on a menu — Để yêu cầu phản hồi về thực đơn",
+                                                             "(C) To provide a reminder about a deadline — Để nhắc nhở về một thời hạn",
+                                                             "(D) To confirm a reservation for a party — Để xác nhận việc đặt chỗ cho một bữa tiệc"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "179",
+                                             "prompt":  "What did Ms. Taimona send with the e-mail?\nBà Taimona đã gửi kèm gì cùng với bức e-mail?",
+                                             "options":  [
+                                                             "(A) Images of decorations — Hình ảnh các đồ trang trí",
+                                                             "(B) A list of musicians — Danh sách các nhạc công",
+                                                             "(C) Details about food and costs — Thông tin chi tiết về đồ ăn và chi phí",
+                                                             "(D) Designs for a corporate logo — Các bản thiết kế logo công ty"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "180",
+                                             "prompt":  "What can be concluded about Ms. Colling’s corporate event?\nCó thể kết luận điều gì về sự kiện doanh nghiệp của bà Colling?",
+                                             "options":  [
+                                                             "(A) It will feature food prepared by an award-winning chef. — Sự kiện sẽ có đồ ăn được chế biến bởi một đầu bếp từng đoạt giải thưởng.",
+                                                             "(B) It will be attended by more than 100 people. — Sự kiện sẽ có hơn 100 người tham dự.",
+                                                             "(C) It will conclude with a presentation of awards to Kitchen Designs staff. — Sự kiện sẽ kết thúc bằng lễ trao giải thưởng cho nhân viên của Kitchen Designs.",
+                                                             "(D) It will include music performed by a live band. — Sự kiện sẽ bao gồm âm nhạc do một ban nhạc biểu diễn trực tiếp."
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "181-185",
+                       "part":  "7",
+                       "header":  "Questions 181–185: Two E-mails — Order 13783 (Takem Boot Company)",
+                       "passage":  [
+                                       "Tài liệu 1: Thư điện tử (E-mail) — Order 13783 — English:",
+                                       "To: Customer Service \u003ccustomerservice@takembootcompany.com\u003e",
+                                       "From: Bella Meyers \u003cb.meyers@leadmail.com\u003e",
+                                       "Date: 15 August",
+                                       "Subject: Order 13783",
+                                       "Hello,",
+                                       "I recently ordered a pair of your Western boots in style Erin, size 40, in the chocolate colour. The boots arrived yesterday, but unfortunately, their actual colour is different from the colour pictured on your Web site. I had been hoping to wear the boots to a special event next month, but they are much darker than expected and do not match my planned outfit.",
+                                       "I would like to exchange the boots for another pair of the same style and size but in the terracotta colour. Please let me know how to proceed. I have purchased several pairs of boots from your company in the past and have always been pleased with their durability and comfort.",
+                                       "Bella Meyers",
+                                       "Bản dịch tiếng Việt:",
+                                       "Đến: Customer Service \u003ccustomerservice@takembootcompany.com\u003e",
+                                       "Từ: Bella Meyers \u003cb.meyers@leadmail.com\u003e",
+                                       "Ngày: 15 tháng 8",
+                                       "Chủ đề: Đơn hàng 13783",
+                                       "Xin chào,",
+                                       "Gần đây tôi có đặt mua một đôi bốt cao bồi (Western boots) kiểu Erin, cỡ 40, màu nâu sô cô la của quý công ty. Đôi bốt đã được giao đến vào hôm qua, nhưng thật không may, màu sắc thực tế của chúng khác với màu được chụp trên trang web của quý công ty. Tôi đã hy vọng sẽ mang đôi bốt này đến một sự kiện đặc biệt vào tháng tới, nhưng chúng tối màu hơn nhiều so với dự kiến và không hợp với bộ trang phục tôi đã lên kế hoạch.",
+                                       "Tôi muốn đổi đôi bốt này lấy một đôi khác cùng kiểu và cùng cỡ nhưng có màu đất nung (terracotta). Xin hãy cho tôi biết cách thức thực hiện. Tôi đã từng mua nhiều đôi bốt từ công ty của quý vị trong quá khứ và luôn hài lòng với độ bền cũng như sự thoải mái của chúng.",
+                                       "Bella Meyers",
+                                       "Tài liệu 2: Thư điện tử (E-mail) — RE: Order 13783 — English:",
+                                       "To: Bella Meyers \u003cb.meyers@leadmail.com\u003e",
+                                       "From: Customer Service \u003ccustomerservice@takembootcompany.com\u003e",
+                                       "Date: 16 August",
+                                       "Subject: RE: Order 13783",
+                                       "Dear Ms. Meyers,",
+                                       "Thank you for your e-mail. I am sorry you were disappointed with your order. We are happy to arrange an exchange as long as the boots you wish to return have not been worn.",
+                                       "At the moment, boots in the size, style, and colour you are requesting are out of stock. Because we are a small company, our inventory is not always fully available. Other than what you have purchased, we currently have the Erin boots of your size in the following colours: sand and forest. Since you are interested in a paler colour, I recommend sand. It is a warm shade and very versatile. Additionally, we have other styles available in your preferred colour, including Viola boots, our most popular style.",
+                                       "Please let me know if you would like to exchange your boots for any of the above options. If so, I can send you a postage-paid return label via e-mail for you to print at home.",
+                                       "Thank you for your business. If you have not signed up for our newsletter yet, I suggest you do. We offer discounts on discontinued styles.",
+                                       "Sincerely,",
+                                       "Brendan Stephens, Customer Service Representative",
+                                       "Takem Boot Company",
+                                       "Bản dịch tiếng Việt:",
+                                       "Đến: Bella Meyers \u003cb.meyers@leadmail.com\u003e",
+                                       "Từ: Customer Service \u003ccustomerservice@takembootcompany.com\u003e",
+                                       "Ngày: 16 tháng 8",
+                                       "Chủ đề: Phản hồi: Đơn hàng 13783",
+                                       "Kính gửi cô Meyers,",
+                                       "Cảm ơn e-mail của cô. Tôi rất tiếc vì cô đã không hài lòng với đơn hàng của mình. Chúng tôi rất vui lòng thu xếp việc đổi hàng miễn là đôi bốt cô muốn trả lại chưa qua sử dụng.",
+                                       "Hiện tại, đôi bốt đúng cỡ, kiểu dáng và màu sắc mà cô đang yêu cầu đã hết hàng. Vì chúng tôi là một công ty nhỏ nên hàng tồn kho của chúng tôi không phải lúc nào cũng có sẵn đầy đủ. Ngoài màu cô đã mua, chúng tôi hiện có bốt kiểu Erin đúng cỡ của cô với các màu sau: màu cát (sand) và màu xanh rừng (forest). Vì cô quan tâm đến một gam màu nhạt hơn, tôi gợi ý màu cát. Đó là một sắc thái ấm áp và rất dễ phối đồ. Ngoài ra, chúng tôi có các kiểu dáng khác với màu sắc cô ưa thích, bao gồm bốt kiểu Viola, mẫu bán chạy nhất của chúng tôi.",
+                                       "Vui lòng cho tôi biết nếu cô muốn đổi đôi bốt của mình sang bất kỳ lựa chọn nào ở trên. Nếu có, tôi có thể gửi cho cô nhãn hoàn trả đã trả trước cước phí qua e-mail để cô tự in tại nhà.",
+                                       "Cảm ơn cô đã ủng hộ. Nếu cô chưa đăng ký nhận bản tin của chúng tôi, tôi khuyên cô nên đăng ký. Chúng tôi thường có ưu đãi giảm giá cho các mẫu ngừng sản xuất.",
+                                       "Trân trọng,",
+                                       "Brendan Stephens, Đại diện Chăm sóc Khách hàng",
+                                       "Công ty Giày bốt Takem",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "181",
+                                             "prompt":  "What problem is explained in the first e-mail?\nVấn đề nào được giải thích trong bức e-mail đầu tiên?",
+                                             "options":  [
+                                                             "(A) An order was received later than expected. — Một đơn hàng được giao muộn hơn dự kiến.",
+                                                             "(B) A product’s color on a Web site is inaccurate. — Màu sắc của một sản phẩm trên trang web không chính xác.",
+                                                             "(C) Some boots were not as comfortable as previous pairs were. — Một số đôi bốt không thoải mái như những đôi trước đây.",
+                                                             "(D) An item was accidentally ordered in the wrong size. — Một món hàng đã vô tình bị đặt nhầm kích cỡ."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "182",
+                                             "prompt":  "What does Ms. Meyers indicate?\nCô Meyers cho biết điều gì?",
+                                             "options":  [
+                                                             "(A) She has been a frequent customer of Takem Boot Company. — Cô ấy là khách hàng thường xuyên của Công ty Giày bốt Takem.",
+                                                             "(B) She still needs to buy an outfit for an event. — Cô ấy vẫn cần mua một bộ trang phục cho một sự kiện.",
+                                                             "(C) She had difficulty navigating a Web site. — Cô ấy gặp khó khăn khi thao tác trên một trang web.",
+                                                             "(D) She prefers dark-colored boots. — Cô ấy thích những đôi bốt tối màu hơn."
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "183",
+                                             "prompt":  "What color is currently NOT available for boots in the Erin style?\nMàu sắc nào hiện KHÔNG có sẵn cho mẫu bốt kiểu Erin?",
+                                             "options":  [
+                                                             "(A) Sand — Màu cát",
+                                                             "(B) Forest — Màu xanh rừng",
+                                                             "(C) Chocolate — Màu nâu sô cô la",
+                                                             "(D) Terracotta — Màu đất nung"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "184",
+                                             "prompt":  "What does the second e-mail suggest about Takem Boot Company?\nBức e-mail thứ hai gợi ý điều gì về Công ty Giày bốt Takem?",
+                                             "options":  [
+                                                             "(A) It has stores in several locations. — Công ty có cửa hàng ở nhiều địa điểm.",
+                                                             "(B) It charges a shipping fee for returns. — Công ty tính phí vận chuyển cho việc trả hàng.",
+                                                             "(C) It sells a lot of Viola boots. — Công ty bán được rất nhiều bốt kiểu Viola.",
+                                                             "(D) It is the most popular boot company in the region. — Đây là công ty giày bốt nổi tiếng nhất trong khu vực."
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "185",
+                                             "prompt":  "What does Mr. Stephens offer to do?\nÔng Stephens đề nghị làm gì?",
+                                             "options":  [
+                                                             "(A) Print a document — In một tài liệu",
+                                                             "(B) E-mail a shipping label — Gửi e-mail một nhãn vận chuyển",
+                                                             "(C) Send a product catalog — Gửi một danh mục sản phẩm",
+                                                             "(D) Give a discount on new-style boots — Giảm giá cho các mẫu bốt kiểu mới"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "186-190",
+                       "part":  "7",
+                       "header":  "Questions 186–190: E-mail, Article \u0026 Web Page — Hale City Parks Department",
+                       "passage":  [
+                                       "Tài liệu 1: Thư điện tử (E-mail) — Community comments — English:",
+                                       "To: Jessica Marpone \u003cjmarpone@halecityca.gov\u003e",
+                                       "From: Greg Tanner \u003cgtanner@halecitynews.com\u003e",
+                                       "Date: July 1",
+                                       "Subject: Community comments",
+                                       "Dear Ms. Marpone,",
+                                       "My last article about East Core Park attracted quite a few online comments. The comments were from residents complaining about overgrown weeds and fallen branches on the Blue Trail. They say the Red Trail is in good condition, but maintenance issues have persisted on the Blue Trail for quite some time.",
+                                       "As the newest member of the city council, you might not have heard many complaints yet. However, if you do get briefings regarding the situation, I would be grateful for any updates you can pass along. I reached out to parks commissioner Oscar Lunes for comments about this, but he hasn’t responded. Someone mentioned he might be busy preparing for retirement.",
+                                       "Sincerely,",
+                                       "Greg Tanner",
+                                       "Hale City News",
+                                       "Bản dịch tiếng Việt:",
+                                       "Đến: Jessica Marpone \u003cjmarpone@halecityca.gov\u003e",
+                                       "Từ: Greg Tanner \u003cgtanner@halecitynews.com\u003e",
+                                       "Ngày: 1 tháng 7",
+                                       "Chủ đề: Ý kiến cộng đồng",
+                                       "Kính gửi bà Marpone,",
+                                       "Bài báo gần đây của tôi về Công viên East Core đã thu hút khá nhiều bình luận trực tuyến. Các bình luận là từ những cư dân phàn nàn về cỏ dại mọc um tùm và cành cây gãy đổ trên Đường mòn Xanh (Blue Trail). Họ nói rằng Đường mòn Đỏ (Red Trail) đang ở trong tình trạng tốt, nhưng các vấn đề bảo trì trên Đường mòn Xanh đã kéo dài khá lâu rồi.",
+                                       "Là thành viên mới nhất của hội đồng thành phố, có thể bà chưa nghe thấy nhiều lời phàn nàn. Tuy nhiên, nếu bà nhận được các báo cáo tóm tắt về tình hình này, tôi sẽ rất biết ơn nếu bà có thể chuyển lại bất kỳ thông tin cập nhật nào. Tôi đã liên hệ với ủy viên công viên Oscar Lunes để xin bình luận về vấn đề này, nhưng ông ấy chưa phản hồi. Có người nhắc rằng có lẽ ông ấy đang bận chuẩn bị nghỉ hưu.",
+                                       "Trân trọng,",
+                                       "Greg Tanner",
+                                       "Hale City News",
+                                       "Tài liệu 2: Bài báo (Article) — City Parks Department Launches Volunteer Initiative — English:",
+                                       "City Parks Department Launches Volunteer Initiative",
+                                       "By Greg Tanner",
+                                       "Hale City (July 12)—In response to residents’ concerns about conditions on the hiking paths at East Core Park, the Hale City Parks Department offers an explanation and an outline of its plans for trail upkeep.",
+                                       "“Trail maintenance is transitioning from being performed by city employees to an all-volunteer model,” said newly appointed parks commissioner Helen Yancey. “Before my predecessor stepped down after twenty years of service to the city, he began this shift. The result was a temporary suspension of maintenance on the Blue Trail.”",
+                                       "Ms. Yancey added that the volunteer model will save money and allow residents greater involvement with the park system. Accordingly, the Hale City Parks Department has scheduled its first volunteer cleanup event, Trail Cleanup Day, on August 12, from 9:00 A.M. to 2:00 P.M. Those interested in volunteering may register online at www.halecityparks.org/events.",
+                                       "Bản dịch tiếng Việt:",
+                                       "Sở Công viên Thành phố Phát động Sáng kiến Tình nguyện",
+                                       "Tác giả: Greg Tanner",
+                                       "Hale City (Ngày 12 tháng 7)—Nhằm phản hồi những lo ngại của cư dân về tình trạng các lối đi bộ đường dài tại Công viên East Core, Sở Công viên Thành phố Hale đưa ra lời giải thích và phác thảo kế hoạch bảo trì đường mòn.",
+                                       "“Công tác bảo trì đường mòn đang chuyển đổi từ việc do nhân viên thành phố thực hiện sang mô hình hoàn toàn bằng tình nguyện viên,” tân ủy viên công viên Helen Yancey cho biết. “Trước khi người tiền nhiệm của tôi từ nhiệm sau hai mươi năm phục vụ thành phố, ông ấy đã bắt đầu quá trình chuyển đổi này. Kết quả là việc bảo trì trên Đường mòn Xanh bị tạm dừng.”",
+                                       "Bà Yancey nói thêm rằng mô hình tình nguyện sẽ tiết kiệm chi phí và cho phép cư dân tham gia sâu rộng hơn vào hệ thống công viên. Theo đó, Sở Công viên Thành phố Hale đã lên lịch cho sự kiện dọn dẹp tình nguyện đầu tiên, Ngày Dọn dẹp Đường mòn (Trail Cleanup Day), vào ngày 12 tháng 8, từ 9:00 sáng đến 2:00 chiều. Những người quan tâm đến việc tham gia tình nguyện có thể đăng ký trực tuyến tại www.halecityparks.org/events.",
+                                       "Tài liệu 3: Trang web (Web Page) — Hale City Parks Department (August Announcements) — English:",
+                                       "Hale City Parks Department — August Announcements",
+                                       "The Hale City Parks Department’s inaugural Trail Cleanup Day, held on August 8, was a great success. An enthusiastic group of volunteers cleared debris and weeds from the Blue Trail at East Core Park and had the path clean and usable just before noon on the bright, warm day.",
+                                       "Special thanks go to the following participants:",
+                                       "• Amy Harris, for coordinating volunteer efforts and bringing beverages",
+                                       "• Jason Skoda, resident of the adjacent East Heights neighborhood, for lending his power trimmer, pruning shears, and rakes to our crew of volunteers",
+                                       "We encourage residents to visit this page often to learn about upcoming volunteer events.",
+                                       "Bản dịch tiếng Việt:",
+                                       "Sở Công viên Thành phố Hale — Thông báo Tháng Tám",
+                                       "Ngày Dọn dẹp Đường mòn đầu tiên của Sở Công viên Thành phố Hale, được tổ chức vào ngày 8 tháng 8, đã thành công rực rỡ. Một nhóm tình nguyện viên nhiệt huyết đã dọn sạch rác và cỏ dại khỏi Đường mòn Xanh tại Công viên East Core và giúp lối đi trở nên sạch sẽ, sử dụng được ngay trước buổi trưa vào một ngày nắng ấm.",
+                                       "Xin gửi lời cảm ơn đặc biệt đến những người tham gia sau đây:",
+                                       "• Amy Harris, vì đã điều phối các hoạt động tình nguyện và mang theo đồ uống",
+                                       "• Jason Skoda, cư dân khu phố East Heights liền kề, vì đã cho đội ngũ tình nguyện viên của chúng tôi mượn máy cắt cỏ chạy điện, kéo tỉa cành và cào đất",
+                                       "Chúng tôi khuyến khích cư dân thường xuyên truy cập trang này để biết về các sự kiện tình nguyện sắp tới.",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "186",
+                                             "prompt":  "Why did Mr. Tanner write the e-mail?\nTại sao ông Tanner lại viết bức e-mail?",
+                                             "options":  [
+                                                             "(A) To inform his supervisor of an upcoming event — Để thông báo cho cấp trên về một sự kiện sắp tới",
+                                                             "(B) To ask for information about trail maintenance — Để hỏi thông tin về việc bảo trì đường mòn",
+                                                             "(C) To discuss enlarging a city park — Để thảo luận về việc mở rộng một công viên thành phố",
+                                                             "(D) To congratulate a new city council member — Để chúc mừng một thành viên mới của hội đồng thành phố"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "187",
+                                             "prompt":  "What is suggested about Ms. Yancey?\nĐiều gì được gợi ý về bà Yancey?",
+                                             "options":  [
+                                                             "(A) She is a replacement for Mr. Lunes. — Bà ấy là người thay thế cho ông Lunes.",
+                                                             "(B) She lives near East Core Park. — Bà ấy sống gần Công viên East Core.",
+                                                             "(C) She trains new park volunteers. — Bà ấy đào tạo các tình nguyện viên công viên mới.",
+                                                             "(D) She is a fund-raising specialist. — Bà ấy là một chuyên gia gây quỹ."
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "188",
+                                             "prompt":  "What interrupted the maintenance of the Blue Trail?\nĐiều gì đã làm gián đoạn việc bảo trì Đường mòn Xanh?",
+                                             "options":  [
+                                                             "(A) An expansion of the Red Trail — Việc mở rộng Đường mòn Đỏ",
+                                                             "(B) A departmental policy change — Một sự thay đổi chính sách của sở",
+                                                             "(C) A large gathering held at a park — Một buổi tụ họp lớn được tổ chức tại công viên",
+                                                             "(D) An extended period of wet weather — Một đợt thời tiết ẩm ướt kéo dài"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "189",
+                                             "prompt":  "What most likely is true about Trail Cleanup Day?\nĐiều gì có khả năng đúng nhất về Ngày Dọn dẹp Đường mòn?",
+                                             "options":  [
+                                                             "(A) Mr. Tanner initially planned it. — Ông Tanner là người lên kế hoạch ban đầu.",
+                                                             "(B) The work took two days to complete. — Công việc mất hai ngày để hoàn thành.",
+                                                             "(C) Volunteers attended a training session before the event. — Các tình nguyện viên đã tham gia một buổi tập huấn trước sự kiện.",
+                                                             "(D) The date of the trail cleanup was changed. — Ngày tổ chức dọn dẹp đường mòn đã được thay đổi."
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "190",
+                                             "prompt":  "According to the Web page, what did one nearby resident provide volunteers with?\nTheo trang web, một cư dân sống gần đó đã cung cấp gì cho các tình nguyện viên?",
+                                             "options":  [
+                                                             "(A) Breakfast foods — Đồ ăn sáng",
+                                                             "(B) Advice on hiking for health — Lời khuyên về việc đi bộ đường dài vì sức khỏe",
+                                                             "(C) Landscaping tools — Các dụng cụ làm vườn / cảnh quan",
+                                                             "(D) Transportation to a park — Phương tiện di chuyển đến công viên"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "191-195",
+                       "part":  "7",
+                       "header":  "Questions 191–195: Two E-mails \u0026 Chart — Ogunsanya and Bolden Art Auction",
+                       "passage":  [
+                                       "Tài liệu 1: Thư điện tử (E-mail) — Art auction — English:",
+                                       "To: All Staff",
+                                       "From: Miranda Noonan",
+                                       "Date: June 26",
+                                       "Subject: Art auction",
+                                       "Attachment: Donations",
+                                       "Dear Employees,",
+                                       "Ogunsanya and Bolden Law Firm is hosting our annual art auction, with all proceeds going to building a community garden. Many local artists plan to donate pieces for our auction, and as always, we encourage all amateur artists in our firm to donate work as well. Get out those paintbrushes and pencils and unleash your creativity. It is always a treat to see our colleagues’ art hanging alongside pieces by professional artists!",
+                                       "This year’s auction will be at Seven Gates Hotel and Restaurant on Friday, July 27, at 7:00 P.M. Our event will be held in the hotel restaurant, which has excellent lighting for our purposes.",
+                                       "I have attached a chart listing the professional art that has been donated so far. If you are interested in contributing this year, please e-mail me the details about your submission. Keep in mind that photographs, paintings, and drawings are the most popular mediums. However, one local artist donated a large sculpture, which will be the auction’s centerpiece. Apart from that piece, we will only accept sculptures under 50 centimeters tall.",
+                                       "Best regards,",
+                                       "Miranda Noonan, Auction Chairperson",
+                                       "Bản dịch tiếng Việt:",
+                                       "Đến: Toàn thể Nhân viên",
+                                       "Từ: Miranda Noonan",
+                                       "Ngày: 26 tháng 6",
+                                       "Chủ đề: Đấu giá nghệ thuật",
+                                       "Đính kèm: Danh sách tác phẩm quyên góp",
+                                       "Kính gửi các Nhân viên,",
+                                       "Công ty Luật Ogunsanya và Bolden sẽ tổ chức buổi đấu giá nghệ thuật thường niên, với toàn bộ số tiền thu được dành cho việc xây dựng một khu vườn cộng đồng. Nhiều nghệ sĩ địa phương dự định quyên góp các tác phẩm cho buổi đấu giá của chúng ta, và như mọi khi, chúng tôi khuyến khích tất cả các nghệ sĩ nghiệp dư trong công ty cũng đóng góp tác phẩm. Hãy lấy cọ vẽ và bút chì ra và thỏa sức sáng tạo. Thật thú vị khi thấy tác phẩm của đồng nghiệp chúng ta được treo bên cạnh tác phẩm của các nghệ sĩ chuyên nghiệp!",
+                                       "Buổi đấu giá năm nay sẽ diễn ra tại Khách sạn và Nhà hàng Seven Gates vào thứ Sáu, ngày 27 tháng 7, lúc 7:00 tối. Sự kiện của chúng ta sẽ được tổ chức tại nhà hàng của khách sạn, nơi có hệ thống ánh sáng tuyệt vời cho mục đích của chúng ta.",
+                                       "Tôi đã đính kèm một bảng liệt kê các tác phẩm nghệ thuật chuyên nghiệp đã được quyên góp cho đến nay. Nếu bạn quan tâm đến việc đóng góp năm nay, vui lòng gửi e-mail cho tôi thông tin chi tiết về tác phẩm dự kiến của bạn. Hãy lưu ý rằng nhiếp ảnh, hội họa và tranh vẽ là những thể loại phổ biến nhất. Tuy nhiên, một nghệ sĩ địa phương đã quyên góp một tác phẩm điêu khắc lớn, tác phẩm này sẽ là tâm điểm của buổi đấu giá. Ngoài tác phẩm đó ra, chúng tôi chỉ tiếp nhận các tác phẩm điêu khắc cao dưới 50 cm.",
+                                       "Trân trọng,",
+                                       "Miranda Noonan, Trưởng ban Tổ chức Đấu giá",
+                                       "Tài liệu 2: Bảng biểu (Chart) — Ogunsanya and Bolden Art Auction: Local Artist Donations — English:",
+                                       "Ogunsanya and Bolden Art Auction: Local Artist Donations",
+                                       "• Brian Healey | Surface of the Moon (photograph) | 45 cm x 76 cm",
+                                       "• Michaela Green | Streetlight (sculpture) | 90 cm",
+                                       "• Shinji Hasegawa | Shuki—Artist’s Dog (drawing) | 30 cm x 45 cm",
+                                       "• Kim Cheung | Cornfield Sunrise (painting) | 40 cm x 70 cm",
+                                       "Bản dịch tiếng Việt:",
+                                       "Đấu giá Nghệ thuật Ogunsanya và Bolden: Đóng góp của Nghệ sĩ Địa phương",
+                                       "• Brian Healey | Bề mặt Mặt Trăng (ảnh chụp) | 45 cm x 76 cm",
+                                       "• Michaela Green | Đèn đường (điêu khắc) | 90 cm",
+                                       "• Shinji Hasegawa | Shuki—Chú chó của Nghệ sĩ (tranh vẽ) | 30 cm x 45 cm",
+                                       "• Kim Cheung | Bình minh trên Cánh đồng Ngô (tranh sơn) | 40 cm x 70 cm",
+                                       "Tài liệu 3: Thư điện tử (E-mail) — Re: Art auction — English:",
+                                       "To: Miranda Noonan",
+                                       "From: Omonuwa Orou",
+                                       "Date: June 29",
+                                       "Subject: Re: Art auction",
+                                       "Hello, Ms. Noonan,",
+                                       "I am planning to contribute a piece of art again this year, but I’ve noticed its subject is very similar to that of another piece listed in your e-mail attachment. I’ve painted an orchard near my parents’ house as it looks just when the sun is rising above it. Could I ask that my painting be placed away from the similar artwork?",
+                                       "Thanks,",
+                                       "Omonuwa Orou",
+                                       "Bản dịch tiếng Việt:",
+                                       "Đến: Miranda Noonan",
+                                       "Từ: Omonuwa Orou",
+                                       "Ngày: 29 tháng 6",
+                                       "Chủ đề: Phản hồi: Đấu giá nghệ thuật",
+                                       "Xin chào bà Noonan,",
+                                       "Tôi dự định sẽ tiếp tục đóng góp một tác phẩm nghệ thuật trong năm nay, nhưng tôi nhận thấy chủ đề của nó rất giống với một tác phẩm khác được liệt kê trong tệp đính kèm e-mail của bà. Tôi đã vẽ một vườn cây ăn quả gần nhà bố mẹ tôi vào đúng khoảnh khắc mặt trời mọc phía trên. Tôi có thể xin phép đặt bức tranh của mình cách xa tác phẩm tương tự kia được không?",
+                                       "Cảm ơn,",
+                                       "Omonuwa Orou",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "191",
+                                             "prompt":  "What is the purpose of the first e-mail?\nMục đích của bức e-mail đầu tiên là gì?",
+                                             "options":  [
+                                                             "(A) To commission a work of art — Để đặt hàng sáng tác một tác phẩm nghệ thuật",
+                                                             "(B) To stress the importance of community gardens — Để nhấn mạnh tầm quan trọng của các khu vườn cộng đồng",
+                                                             "(C) To inform employees about an upcoming event — Để thông báo cho nhân viên về một sự kiện sắp tới",
+                                                             "(D) To share information about local artists — Để chia sẻ thông tin về các nghệ sĩ địa phương"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "192",
+                                             "prompt":  "Why does Ms. Noonan comment on the event venue?\nTại sao bà Noonan lại nhận xét về địa điểm tổ chức sự kiện?",
+                                             "options":  [
+                                                             "(A) To reassure employees that the space will not be too crowded — Để trấn an nhân viên rằng không gian sẽ không quá đông đúc",
+                                                             "(B) To explain why the location is appropriate for the event — Để giải thích lý do tại sao địa điểm này phù hợp cho sự kiện",
+                                                             "(C) To ensure guests dress accordingly — Để đảm bảo khách mời ăn mặc phù hợp",
+                                                             "(D) To explain why the firm is donating money — Để giải thích lý do tại sao công ty quyên góp tiền"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "193",
+                                             "prompt":  "What artist donated the centerpiece of the auction?\nNghệ sĩ nào đã quyên góp tác phẩm tâm điểm của buổi đấu giá?",
+                                             "options":  [
+                                                             "(A) Brian Healey — Brian Healey",
+                                                             "(B) Michaela Green — Michaela Green",
+                                                             "(C) Shinji Hasegawa — Shinji Hasegawa",
+                                                             "(D) Kim Cheung — Kim Cheung"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "194",
+                                             "prompt":  "What is indicated about Mr. Orou?\nĐiều gì được chỉ ra về ông Orou?",
+                                             "options":  [
+                                                             "(A) He has donated art in the past. — Ông ấy đã từng quyên góp tác phẩm nghệ thuật trong quá khứ.",
+                                                             "(B) He wants his art to be hung near the entrance. — Ông ấy muốn tác phẩm của mình được treo gần lối vào.",
+                                                             "(C) He usually paints every morning. — Ông ấy thường vẽ tranh vào mỗi buổi sáng.",
+                                                             "(D) He has invited his parents to the event. — Ông ấy đã mời bố mẹ mình đến dự sự kiện."
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "195",
+                                             "prompt":  "What piece of art is similar in subject to Mr. Orou’s painting?\nTác phẩm nghệ thuật nào có chủ đề tương tự với bức tranh của ông Orou?",
+                                             "options":  [
+                                                             "(A) Surface of the Moon — Bề mặt Mặt Trăng",
+                                                             "(B) Streetlight — Đèn đường",
+                                                             "(C) Shuki—Artist’s Dog — Shuki—Chú chó của Nghệ sĩ",
+                                                             "(D) Cornfield Sunrise — Bình minh trên Cánh đồng Ngô"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "196-200",
+                       "part":  "7",
+                       "header":  "Questions 196–200: Two E-mails \u0026 Sign — Franta Exports",
+                       "passage":  [
+                                       "Tài liệu 1: Thư điện tử (E-mail) — Job 3723 — English:",
+                                       "To: Haruka Maeda \u003chmaeda@frantaexports.co.uk\u003e",
+                                       "From: Jerome Lennox \u003cj.lennox@silkmail.co.uk\u003e",
+                                       "Date: 7 May",
+                                       "Subject: Job 3723",
+                                       "Attachment: lennox_résumé",
+                                       "Dear Ms. Maeda,",
+                                       "I am writing regarding the open office manager position (job 3723) at Franta Exports here in my hometown of Liverpool. With eight years of experience in office management and administration, I am confident that I have the skills and expertise required to excel in this role. In my current position as office manager at Wyler International, I am responsible for managing all aspects of office operations, including budgeting, scheduling, and staff management. My résumé is attached.",
+                                       "I am excited about the possibility of bringing my skills and experience to Franta Exports. I look forward to hearing from you soon.",
+                                       "Sincerely,",
+                                       "Jerome Lennox",
+                                       "Bản dịch tiếng Việt:",
+                                       "Đến: Haruka Maeda \u003chmaeda@frantaexports.co.uk\u003e",
+                                       "Từ: Jerome Lennox \u003cj.lennox@silkmail.co.uk\u003e",
+                                       "Ngày: 7 tháng 5",
+                                       "Chủ đề: Công việc 3723",
+                                       "Đính kèm: lennox_résumé",
+                                       "Kính gửi bà Maeda,",
+                                       "Tôi viết thư này liên quan đến vị trí quản lý văn phòng đang tuyển dụng (mã công việc 3723) tại Franta Exports ngay tại quê nhà Liverpool của tôi. Với tám năm kinh nghiệm trong lĩnh vực quản lý và hành chính văn phòng, tôi tin rằng mình có đầy đủ kỹ năng và chuyên môn cần thiết để hoàn thành xuất sắc vai trò này. Ở vị trí hiện tại là quản lý văn phòng tại Wyler International, tôi chịu trách nhiệm điều hành mọi khía cạnh hoạt động của văn phòng, bao gồm lập ngân sách, lên lịch trình và quản lý nhân sự. Sơ yếu lý lịch của tôi được đính kèm theo đây.",
+                                       "Tôi rất hào hứng trước cơ hội được mang kỹ năng và kinh nghiệm của mình đến với Franta Exports. Tôi mong sớm nhận được phản hồi từ bà.",
+                                       "Trân trọng,",
+                                       "Jerome Lennox",
+                                       "Tài liệu 2: Thư điện tử (E-mail) — Upcoming interview — English:",
+                                       "To: Jerome Lennox \u003cj.lennox@silkmail.co.uk\u003e",
+                                       "From: Haruka Maeda \u003chmaeda@frantaexports.co.uk\u003e",
+                                       "Date: 23 May",
+                                       "Subject: Upcoming interview",
+                                       "Dear Mr. Lennox,",
+                                       "Please respond to this e-mail to verify your intention to participate in a telephone interview with Franta Exports. You are scheduled for an interview with Alisha Scott at 11 A.M. on 28 May for the office manager position.",
+                                       "Your initial interview is scheduled as an online telephone appointment. You may call from a smartphone or a computer. However, please ensure that you have a stable Internet connection. We will send you a text message 30 minutes before your scheduled interview with further instructions.",
+                                       "Within two days following your online interview, we will inform you whether we would like to schedule a follow-up in-person appointment at our headquarters in Portsmouth.",
+                                       "Sincerely,",
+                                       "Haruka Maeda, Human Resources Associate",
+                                       "Bản dịch tiếng Việt:",
+                                       "Đến: Jerome Lennox \u003cj.lennox@silkmail.co.uk\u003e",
+                                       "Từ: Haruka Maeda \u003chmaeda@frantaexports.co.uk\u003e",
+                                       "Ngày: 23 tháng 5",
+                                       "Chủ đề: Buổi phỏng vấn sắp tới",
+                                       "Kính gửi ông Lennox,",
+                                       "Vui lòng phản hồi e-mail này để xác nhận ý định tham gia buổi phỏng vấn qua điện thoại với Franta Exports của ông. Ông được lên lịch phỏng vấn với bà Alisha Scott vào lúc 11 giờ sáng ngày 28 tháng 5 cho vị trí quản lý văn phòng.",
+                                       "Buổi phỏng vấn đầu tiên của ông được sắp xếp dưới dạng cuộc hẹn điện thoại trực tuyến. Ông có thể gọi từ điện thoại thông minh hoặc máy tính. Tuy nhiên, vui lòng đảm bảo rằng ông có kết nối Internet ổn định. Chúng tôi sẽ gửi cho ông một tin nhắn văn bản 30 phút trước giờ phỏng vấn dự kiến kèm theo các hướng dẫn chi tiết hơn.",
+                                       "Trong vòng hai ngày sau buổi phỏng vấn trực tuyến, chúng tôi sẽ thông báo cho ông biết liệu chúng tôi có muốn lên lịch một cuộc hẹn trực tiếp tiếp theo tại trụ sở chính của chúng tôi ở Portsmouth hay không.",
+                                       "Trân trọng,",
+                                       "Haruka Maeda, Chuyên viên Nhân sự",
+                                       "Tài liệu 3: Biển hiệu (Sign) — Welcome to the Franta Exports Liverpool Office! — English:",
+                                       "Welcome to the Franta Exports Liverpool Office!",
+                                       "Office hours: Monday to Saturday from 8 A.M. to 4 P.M.",
+                                       "Office manager: Jerome Lennox",
+                                       "Franta Exports has eighteen offices worldwide, including five in the United Kingdom at the following convenient locations.",
+                                       "• 732 Park Avenue, Portsmouth PO5 3QQ (U.K. Headquarters)",
+                                       "• 10 Donegal Lane, Belfast BT1 3JF",
+                                       "• 660 Richmond Avenue, Cardiff CF24 2PX",
+                                       "• 42 Church Road, Edinburgh EH4 6DU",
+                                       "• 9233 Victoria Street, Liverpool CH44 6PX",
+                                       "Bản dịch tiếng Việt:",
+                                       "Chào mừng đến với Văn phòng Franta Exports Liverpool!",
+                                       "Giờ làm việc: Thứ Hai đến Thứ Bảy từ 8 giờ sáng đến 4 giờ chiều.",
+                                       "Quản lý văn phòng: Jerome Lennox",
+                                       "Franta Exports có mười tám văn phòng trên toàn thế giới, bao gồm năm văn phòng tại Vương quốc Anh ở các địa điểm thuận tiện sau:",
+                                       "• 732 Park Avenue, Portsmouth PO5 3QQ (Trụ sở chính tại Vương quốc Anh)",
+                                       "• 10 Donegal Lane, Belfast BT1 3JF",
+                                       "• 660 Richmond Avenue, Cardiff CF24 2PX",
+                                       "• 42 Church Road, Edinburgh EH4 6DU",
+                                       "• 9233 Victoria Street, Liverpool CH44 6PX",
+                                       "Câu hỏi \u0026 Đáp án:"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "196",
+                                             "prompt":  "What is the purpose of the first e-mail?\nMục đích của bức e-mail đầu tiên là gì?",
+                                             "options":  [
+                                                             "(A) To express interest in an open position — Để bày tỏ sự quan tâm đến một vị trí đang tuyển dụng",
+                                                             "(B) To answer a question about an office job — Để trả lời một câu hỏi về công việc văn phòng",
+                                                             "(C) To provide notice of a planned meeting — Để thông báo về một cuộc họp đã được lên kế hoạch",
+                                                             "(D) To request a transfer to another office — Để yêu cầu chuyển sang một văn phòng khác"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "197",
+                                             "prompt":  "In the second e-mail, what does Ms. Maeda request of Mr. Lennox?\nTrong bức e-mail thứ hai, bà Maeda yêu cầu ông Lennox làm gì?",
+                                             "options":  [
+                                                             "(A) That he travel to Ms. Scott’s office — Ông ấy đến văn phòng của bà Scott",
+                                                             "(B) That he reschedule a telephone conference call — Ông ấy dời lịch cuộc gọi hội nghị qua điện thoại",
+                                                             "(C) That he complete an online survey — Ông ấy hoàn thành một cuộc khảo sát trực tuyến",
+                                                             "(D) That he confirm an interview appointment — Ông ấy xác nhận lịch hẹn phỏng vấn"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "198",
+                                             "prompt":  "What is indicated on the sign?\nĐiều gì được chỉ ra trên biển hiệu?",
+                                             "options":  [
+                                                             "(A) The Franta Exports Liverpool office is open on Sundays until 4 P.M. — Văn phòng Franta Exports Liverpool mở cửa vào Chủ nhật đến 4 giờ chiều.",
+                                                             "(B) Franta Exports is currently hiring an office manager. — Franta Exports hiện đang tuyển dụng một quản lý văn phòng.",
+                                                             "(C) Franta Exports has offices in multiple countries. — Franta Exports có văn phòng ở nhiều quốc gia.",
+                                                             "(D) Franta Exports has eighteen offices in the United Kingdom. — Franta Exports có mười tám văn phòng tại Vương quốc Anh."
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "199",
+                                             "prompt":  "What can be concluded about Mr. Lennox?\nCó thể kết luận điều gì về ông Lennox?",
+                                             "options":  [
+                                                             "(A) He interviewed for a managerial position in Cardiff. — Ông ấy đã phỏng vấn cho một vị trí quản lý ở Cardiff.",
+                                                             "(B) He was hired to work at an office in his hometown. — Ông ấy đã được tuyển dụng để làm việc tại một văn phòng ở quê nhà của mình.",
+                                                             "(C) He is required to travel throughout the United Kingdom. — Ông ấy được yêu cầu phải đi công tác khắp Vương quốc Anh.",
+                                                             "(D) He works at the same location as Ms. Scott does. — Ông ấy làm việc tại cùng một địa điểm với bà Scott."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  ""
+                                         },
+                                         {
+                                             "num":  "200",
+                                             "prompt":  "Where was Mr. Lennox’s follow-up meeting held?\nBuổi gặp mặt tiếp theo của ông Lennox được tổ chức ở đâu?",
+                                             "options":  [
+                                                             "(A) At 732 Park Avenue — Tại số 732 Park Avenue",
+                                                             "(B) At 10 Donegal Lane — Tại số 10 Donegal Lane",
+                                                             "(C) At 660 Richmond Avenue — Tại số 660 Richmond Avenue",
+                                                             "(D) At 42 Church Road — Tại số 42 Church Road"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  ""
+                                         }
+                                     ]
+                   }
+               ]
+}

@@ -1,0 +1,1520 @@
+{
+    "test":  "10",
+    "blocks":  [
+                   {
+                       "id":  "101-105",
+                       "part":  "5",
+                       "header":  "Câu 101–105 — Hoàn thành câu (Part 5)",
+                       "passage":  [
+
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "101",
+                                             "prompt":  "Sophia Hollinger đã được khen ngợi vì công việc ------- của cô ấy trong dự án khách hàng Kala.",
+                                             "options":  [
+                                                             "(A) her (của cô ấy)",
+                                                             "(B) she (cô ấy)",
+                                                             "(C) hers (cái của cô ấy)",
+                                                             "(D) herself (chính cô ấy)"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Cần tính từ sở hữu đứng trước danh từ \"work\". \"Her\" là tính từ sở hữu phù hợp."
+                                         },
+                                         {
+                                             "num":  "102",
+                                             "prompt":  "Mùa hè năm ngoái, nghệ sĩ nhạc jazz Jay Deswani đã ------- trên sân khấu hòa nhạc chính tại Công viên Waterfront.",
+                                             "options":  [
+                                                             "(A) located (đặt tại)",
+                                                             "(B) requested (yêu cầu)",
+                                                             "(C) supplied (cung cấp)",
+                                                             "(D) performed (biểu diễn)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Nghệ sĩ nhạc jazz \"biểu diễn\" (performed) trên sân khấu hòa nhạc."
+                                         },
+                                         {
+                                             "num":  "103",
+                                             "prompt":  "Bộ phận mua hàng đã đặt sáu thùng mực in -------.",
+                                             "options":  [
+                                                             "(A) add (v: thêm)",
+                                                             "(B) additional (adj: bổ sung/thêm)",
+                                                             "(C) additionally (adv: thêm vào đó)",
+                                                             "(D) adding (V-ing)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Cần tính từ \"additional\" để bổ nghĩa cho danh từ \"cases\" (thùng)."
+                                         },
+                                         {
+                                             "num":  "104",
+                                             "prompt":  "Vui lòng hoàn thành bảng câu hỏi để giúp đội ngũ của chúng tôi hiểu ------- hơn về các dịch vụ tài chính mà bạn quan tâm.",
+                                             "options":  [
+                                                             "(A) better (tốt hơn)",
+                                                             "(B) more (nhiều hơn)",
+                                                             "(C) very (rất)",
+                                                             "(D) surely (chắc chắn)"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Cụm từ cố định \"better understand\" (hiểu rõ hơn / tốt hơn)."
+                                         },
+                                         {
+                                             "num":  "105",
+                                             "prompt":  "Việc ------- hàng may mặc sẽ bắt đầu hai tuần sau khi hợp đồng được ký kết.",
+                                             "options":  [
+                                                             "(A) Product (sản phẩm)",
+                                                             "(B) Produce (v: sản xuất / n: nông sản)",
+                                                             "(C) Produced (V-ed)",
+                                                             "(D) Production (việc sản xuất)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Cần danh từ làm chủ ngữ chỉ hoạt động đi với \"of the garments\": \"Production\" (việc sản xuất)."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "106-110",
+                       "part":  "5",
+                       "header":  "Câu 106–110 — Hoàn thành câu (Part 5)",
+                       "passage":  [
+
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "106",
+                                             "prompt":  "Biên bản cuộc họp hội đồng quản trị tuần trước chỉ có ba lỗi -------.",
+                                             "options":  [
+                                                             "(A) junior (cấp dưới/nhỏ tuổi)",
+                                                             "(B) minor (nhỏ/không đáng kể)",
+                                                             "(C) soft (mềm/nhẹ)",
+                                                             "(D) light (nhẹ)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Cụm từ tự nhiên \"minor errors\" (lỗi nhỏ, lỗi không đáng kể)."
+                                         },
+                                         {
+                                             "num":  "107",
+                                             "prompt":  "Khán giả được yêu cầu tắt chuông điện thoại ------- buổi biểu diễn bắt đầu.",
+                                             "options":  [
+                                                             "(A) when (khi)",
+                                                             "(B) which (cái mà)",
+                                                             "(C) what (cái gì)",
+                                                             "(D) why (tại sao)"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Cần liên từ chỉ thời gian nối hai mệnh đề: \"when\" (khi buổi biểu diễn bắt đầu)."
+                                         },
+                                         {
+                                             "num":  "108",
+                                             "prompt":  "Phần lớn nhân viên của công ty đi làm ------- tàu hỏa.",
+                                             "options":  [
+                                                             "(A) on",
+                                                             "(B) by",
+                                                             "(C) in",
+                                                             "(D) from"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Cấu trúc chỉ phương tiện đi lại không có mạo từ: \"by + phương tiện\" (by train)."
+                                         },
+                                         {
+                                             "num":  "109",
+                                             "prompt":  "Tuyến 73 là tuyến xe buýt hoạt động ------- lâu đời nhất trong lịch sử thành phố Raymo.",
+                                             "options":  [
+                                                             "(A) continues (V-s)",
+                                                             "(B) continued (V-ed)",
+                                                             "(C) continuous (adj: liên tục)",
+                                                             "(D) continuously (adv: một cách liên tục)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Cần trạng từ \"continuously\" để bổ nghĩa cho phân từ tính từ \"operating\" (hoạt động liên tục)."
+                                         },
+                                         {
+                                             "num":  "110",
+                                             "prompt":  "Tin nhắn này là một ------- để bạn đến nhận bưu kiện tại bưu điện địa phương càng sớm càng tốt.",
+                                             "options":  [
+                                                             "(A) promotion (khuyến mãi)",
+                                                             "(B) reminder (lời nhắc nhở)",
+                                                             "(C) process (quy trình)",
+                                                             "(D) report (báo cáo)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Danh từ \"reminder\" (lời nhắc nhở) phù hợp với ngữ cảnh nhắc đến nhận bưu kiện."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "111-115",
+                       "part":  "5",
+                       "header":  "Câu 111–115 — Hoàn thành câu (Part 5)",
+                       "passage":  [
+
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "111",
+                                             "prompt":  "Khách hàng của Pet Orbit ------- muốn nhận biên lai qua e-mail có thể đăng ký dịch vụ này.",
+                                             "options":  [
+                                                             "(A) whose (của người mà)",
+                                                             "(B) who (người mà)",
+                                                             "(C) those (những người đó)",
+                                                             "(D) whoever (bất kỳ ai)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Cần đại từ quan hệ làm chủ ngữ thay cho danh từ chỉ người \"customers\": \"who\"."
+                                         },
+                                         {
+                                             "num":  "112",
+                                             "prompt":  "Ông Takajian có thể là một nhân viên mới vào nghề, ------- ông ấy không ngần ngại chủ động trong công việc.",
+                                             "options":  [
+                                                             "(A) but (nhưng)",
+                                                             "(B) or (hoặc)",
+                                                             "(C) equally (ngang bằng)",
+                                                             "(D) accordingly (theo đó)"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Hai mệnh đề mang ý nghĩa tương phản (mới vào nghề \u003e\u003c chủ động), dùng liên từ \"but\"."
+                                         },
+                                         {
+                                             "num":  "113",
+                                             "prompt":  "Cửa hàng bách hóa Carter cho phép khách hàng ------- giữ hàng trong tối đa 24 giờ.",
+                                             "options":  [
+                                                             "(A) place (V nguyên mẫu)",
+                                                             "(B) to place (to-V)",
+                                                             "(C) placing (V-ing)",
+                                                             "(D) to be placed (to be V3)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Cấu trúc \"allow + O + to-V\" (cho phép ai làm gì): \"to place\"."
+                                         },
+                                         {
+                                             "num":  "114",
+                                             "prompt":  "Sử dụng màu sắc và phong cách độc đáo, các chuyên gia trang trí tại Mamie\u0027s Interiors mang lại một diện mạo ------- cho các ngôi nhà.",
+                                             "options":  [
+                                                             "(A) brief (ngắn gọn)",
+                                                             "(B) dependent (phụ thuộc)",
+                                                             "(C) motivational (truyền cảm hứng)",
+                                                             "(D) fashionable (hợp thời trang/sành điệu)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Tính từ \"fashionable\" (hợp thời trang) phù hợp để mô tả diện mạo ngôi nhà (a fashionable look)."
+                                         },
+                                         {
+                                             "num":  "115",
+                                             "prompt":  "------- việc quản lý dự án hiệu quả, phần mềm mới nhất của Sparksware đã được phát hành đúng hạn.",
+                                             "options":  [
+                                                             "(A) Along with (cùng với)",
+                                                             "(B) Regarding (liên quan đến)",
+                                                             "(C) Because of (nhờ vào / bởi vì)",
+                                                             "(D) Subsequent (tiếp theo - thiếu \u0027to\u0027)"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "\"Because of + cụm danh từ\" diễn tả nguyên nhân dẫn đến kết quả phát hành đúng hạn."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "116-120",
+                       "part":  "5",
+                       "header":  "Câu 116–120 — Hoàn thành câu (Part 5)",
+                       "passage":  [
+
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "116",
+                                             "prompt":  "Dòng nội thất ngoài trời mùa hè sẽ có mặt ------- các cửa hàng chọn lọc sớm nhất từ tháng Hai.",
+                                             "options":  [
+                                                             "(A) until (cho đến khi)",
+                                                             "(B) at (tại)",
+                                                             "(C) over (trên/qua)",
+                                                             "(D) before (trước)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Giới từ \"at\" đi với địa điểm cụ thể: \"available at select stores\" (có bán tại các cửa hàng chọn lọc)."
+                                         },
+                                         {
+                                             "num":  "117",
+                                             "prompt":  "Đã có một sự sụt giảm ------- trong các yêu cầu hỗ trợ khách hàng trong quý này.",
+                                             "options":  [
+                                                             "(A) notice (n/v: thông báo/chú ý)",
+                                                             "(B) noticing (V-ing)",
+                                                             "(C) noticeable (adj: đáng kể/rõ rệt)",
+                                                             "(D) noticeably (adv: đáng kể)"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Cần tính từ đứng sau mạo từ \"a\" và trước danh từ \"decrease\": \"noticeable\" (đáng kể)."
+                                         },
+                                         {
+                                             "num":  "118",
+                                             "prompt":  "Bina Dal luôn muốn trở thành một nhà ngoại giao, ------- cô ấy đã học ngành quan hệ quốc tế tại trường đại học.",
+                                             "options":  [
+                                                             "(A) so (vì vậy)",
+                                                             "(B) once (một khi)",
+                                                             "(C) overall (nhìn chung)",
+                                                             "(D) whereas (trong khi)"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Quan hệ nguyên nhân – kết quả giữa hai mệnh đề: muốn làm nhà ngoại giao -\u003e vì vậy đã học quan hệ quốc tế (\"so\")."
+                                         },
+                                         {
+                                             "num":  "119",
+                                             "prompt":  "Cảm ơn bạn đã phản hồi ------- kèm theo thông tin về máy in và máy quét T-Max 400.",
+                                             "options":  [
+                                                             "(A) prompt (adj/v: nhanh chóng/thúc đẩy)",
+                                                             "(B) promptly (adv: một cách nhanh chóng)",
+                                                             "(C) prompted (V-ed)",
+                                                             "(D) prompts (V-s)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Cần trạng từ \"promptly\" bổ nghĩa cho động từ \"responding\"."
+                                         },
+                                         {
+                                             "num":  "120",
+                                             "prompt":  "Do thời tiết, chúng tôi cần ------- lịch hẹn dịch vụ chặt cây của bạn.",
+                                             "options":  [
+                                                             "(A) reschedule (dời lịch/lên lịch lại)",
+                                                             "(B) borrow (mượn)",
+                                                             "(C) contain (chứa đựng)",
+                                                             "(D) reconstruct (tái thiết)"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Động từ \"reschedule\" (dời lịch hẹn) phù hợp với tân ngữ \"your appointment\"."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "121-125",
+                       "part":  "5",
+                       "header":  "Câu 121–125 — Hoàn thành câu (Part 5)",
+                       "passage":  [
+
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "121",
+                                             "prompt":  "Sẽ cần một nỗ lực ------- giữa hai quốc gia để hoàn thành tuyến đường sắt.",
+                                             "options":  [
+                                                             "(A) coordinate (v: phối hợp)",
+                                                             "(B) coordinates (V-s/n)",
+                                                             "(C) coordinated (adj: có sự phối hợp)",
+                                                             "(D) coordination (n: sự phối hợp)"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Cần tính từ \"coordinated\" bổ nghĩa cho danh từ \"effort\" (nỗ lực phối hợp)."
+                                         },
+                                         {
+                                             "num":  "122",
+                                             "prompt":  "Theo ------- của nhà hàng, thực khách phải đợi nhân viên tiếp tân dẫn vào chỗ ngồi.",
+                                             "options":  [
+                                                             "(A) offerings (các món cung cấp)",
+                                                             "(B) funds (ngân quỹ)",
+                                                             "(C) bill (hóa đơn)",
+                                                             "(D) policy (chính sách/quy định)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Danh từ \"policy\" (quy định/chính sách của nhà hàng) hợp nghĩa nhất."
+                                         },
+                                         {
+                                             "num":  "123",
+                                             "prompt":  "Vé cho trận bóng bầu dục thứ Bảy đã bán hết vào thứ Năm, sớm hơn nhiều so với những gì ban tổ chức -------.",
+                                             "options":  [
+                                                             "(A) will anticipate (sẽ dự đoán)",
+                                                             "(B) had anticipated (đã dự đoán trước đó)",
+                                                             "(C) anticipating (V-ing)",
+                                                             "(D) to anticipate (to-V)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Hành động dự đoán xảy ra trước hành động bán hết vé trong quá khứ (sold out), nên dùng thì quá khứ hoàn thành \"had anticipated\"."
+                                         },
+                                         {
+                                             "num":  "124",
+                                             "prompt":  "Gia hạn đăng ký xe trực tuyến ------- đến văn phòng đăng kiểm xe cơ giới sẽ giúp bạn tiết kiệm thời gian.",
+                                             "options":  [
+                                                             "(A) just (chỉ)",
+                                                             "(B) neither (cũng không)",
+                                                             "(C) at any rate (dù sao đi nữa)",
+                                                             "(D) rather than (thay vì)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "\"Rather than\" (thay vì) dùng để đối chiếu hai lựa chọn: gia hạn trực tuyến thay vì đến trực tiếp văn phòng."
+                                         },
+                                         {
+                                             "num":  "125",
+                                             "prompt":  "------- danh tiếng vững chắc của Latoya Model Management, các người mẫu đầy triển vọng có thể kỳ vọng vào một sự nghiệp phát đạt.",
+                                             "options":  [
+                                                             "(A) Given (Xét đến / Với)",
+                                                             "(B) Ahead of (Trước)",
+                                                             "(C) Preferably (Tốt hơn là)",
+                                                             "(D) Provided that (Miễn là + mệnh đề)"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "\"Given + cụm danh từ\" mang nghĩa \"xét đến / dựa trên\" danh tiếng vững chắc."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "126-130",
+                       "part":  "5",
+                       "header":  "Câu 126–130 — Hoàn thành câu (Part 5)",
+                       "passage":  [
+
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "126",
+                                             "prompt":  "Nhân viên được yêu cầu cập nhật thông tin liên hệ của họ ------- danh bạ nhân sự có thể được hoàn thiện.",
+                                             "options":  [
+                                                             "(A) so that (để mà)",
+                                                             "(B) as though (như thể)",
+                                                             "(C) namely (cụ thể là)",
+                                                             "(D) likewise (tương tự)"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Cần liên từ chỉ mục đích nối hai mệnh đề: \"so that\" (để mà danh bạ có thể hoàn thiện)."
+                                         },
+                                         {
+                                             "num":  "127",
+                                             "prompt":  "Glistonford Manufacturing cảnh báo người tiêu dùng không mua các sản phẩm ------- kém chất lượng của mẫu bàn điều chỉnh độ cao của hãng.",
+                                             "options":  [
+                                                             "(A) imitates (V-s)",
+                                                             "(B) imitative (adj: bắt chước)",
+                                                             "(C) imitated (V-ed)",
+                                                             "(D) imitations (n: hàng nhái/bắt chước)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Cần danh từ số nhiều làm tân ngữ sau tính từ \"inferior\": \"imitations\" (những sản phẩm nhái)."
+                                         },
+                                         {
+                                             "num":  "128",
+                                             "prompt":  "------- thực tế là việc sử dụng mạng xã hội rất phổ biến, nhiều người vẫn dựa vào báo giấy để tìm thông tin đã được kiểm chứng.",
+                                             "options":  [
+                                                             "(A) Opposite (đối diện)",
+                                                             "(B) Without (không có)",
+                                                             "(C) Unlike (không giống như)",
+                                                             "(D) Despite (mặc dù)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Cụm cố định \"Despite the fact that...\" (Mặc dù thực tế là...)."
+                                         },
+                                         {
+                                             "num":  "129",
+                                             "prompt":  "Trích dẫn hiệu quả năng lượng và giảm chi phí, người thuyết trình đã đưa ra nhiều lập luận ------- cho việc lắp đặt các tấm pin mặt trời.",
+                                             "options":  [
+                                                             "(A) absent (vắng mặt)",
+                                                             "(B) affordable (phải chăng)",
+                                                             "(C) convincing (thuyết phục)",
+                                                             "(D) intrigued (bị cuốn hút)"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Cụm từ \"convincing arguments\" (những lập luận thuyết phục)."
+                                         },
+                                         {
+                                             "num":  "130",
+                                             "prompt":  "Sau khi rời vị trí chính thức trong chính phủ, Tiến sĩ Beasly đã được ------- làm Giám đốc Chương trình Nông nghiệp Thanh niên Nanboro.",
+                                             "options":  [
+                                                             "(A) hired (được thuê)",
+                                                             "(B) named (được bổ nhiệm)",
+                                                             "(C) admitted (được nhận vào)",
+                                                             "(D) established (được thành lập)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Cấu trúc \"be named + chức danh\" (được bổ nhiệm làm Giám đốc...)."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "131-134",
+                       "part":  "6",
+                       "header":  "Câu 131–134: Bản ghi nhớ nội bộ (Memo) — Thùng chứa mới sắp về",
+                       "passage":  [
+                                       "Tóm tắt \u0026 Bản dịch đoạn văn — Gửi: Toàn thể nhân viên kho | Từ: Paul Wandayi, Quản lý kho | Ngày: 15 tháng 3 | V/v: Thùng hàng mới sắp về",
+                                       "Bắt đầu từ ngày 1 tháng 4, Windquest Farms sẽ sử dụng thùng Flexmerge để vận chuyển trái cây và rau củ. Những chiếc thùng chứa (131) này sẽ đơn giản hóa công việc và giảm chi phí vận hành.",
+                                       "Thùng Flexmerge có thể gấp gọn, nghĩa là chúng dễ xếp chồng và tiết kiệm không gian. Theo đó, có thể chất được nhiều thùng hơn lên xe tải khi chúng trống rỗng (132). Chúng cũng có độ bền cao. Đặc điểm này giúp giảm thiểu nhu cầu đối với (133) việc thay thế thùng thường xuyên. Cuối cùng, chúng được thiết kế với các tính năng công thái học, qua đó làm giảm (134) nguy cơ chấn thương. An toàn là ưu tiên hàng đầu của chúng tôi tại Windquest Farms."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "131",
+                                             "prompt":  "Những chiếc ------- này sẽ đơn giản hóa công việc và giảm chi phí vận hành.",
+                                             "options":  [
+                                                             "(A) bàn làm việc (desks)",
+                                                             "(B) chương trình (programs)",
+                                                             "(C) cơ quan (agencies)",
+                                                             "(D) thùng chứa (containers)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "\"containers\" (thùng chứa) thay thế cho \"crates\" (thùng hàng) ở câu trước."
+                                         },
+                                         {
+                                             "num":  "132",
+                                             "prompt":  "Chọn câu phù hợp điền vào chỗ trống [132]:",
+                                             "options":  [
+                                                             "(A) Chúng tôi sẽ cần nhiều thùng hơn trong những tháng tới.",
+                                                             "(B) Nhiều thùng trong số đó đã được nông dân và nhà bán buôn mua.",
+                                                             "(C) Theo đó, có thể chất được nhiều thùng hơn lên xe tải khi chúng trống rỗng.",
+                                                             "(D) Chẳng bao lâu nữa sẽ có nhiều thùng hơn trên trang web của chúng tôi."
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Câu trước nói thùng có thể gấp gọn và tiết kiệm không gian, nên câu (C) nối tiếp hợp lý về việc chất được nhiều thùng hơn lên xe tải khi trống."
+                                         },
+                                         {
+                                             "num":  "133",
+                                             "prompt":  "Đặc điểm này giúp giảm thiểu nhu cầu ------- việc thay thế thùng thường xuyên.",
+                                             "options":  [
+                                                             "(A) to",
+                                                             "(B) for",
+                                                             "(C) among",
+                                                             "(D) besides"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Cụm danh từ cố định \"the need for + N\" (nhu cầu đối với cái gì)."
+                                         },
+                                         {
+                                             "num":  "134",
+                                             "prompt":  "Cuối cùng, chúng được thiết kế với các tính năng công thái học, qua đó ------- nguy cơ chấn thương.",
+                                             "options":  [
+                                                             "(A) reducing (V-ing)",
+                                                             "(B) reduces (V-s)",
+                                                             "(C) reduced (V-ed)",
+                                                             "(D) reducer (danh từ)"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Sau trạng từ \"thereby\" dùng V-ing (\"reducing\") để chỉ kết quả của mệnh đề trước."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "135-138",
+                       "part":  "6",
+                       "header":  "Câu 135–138: Bài báo (Article) — Chương trình truyền hình ăn khách trở lại mùa thứ ba",
+                       "passage":  [
+                                       "Tóm tắt \u0026 Bản dịch đoạn văn — Chương trình truyền hình nổi tiếng trở lại cho mùa thứ ba",
+                                       "Chủ Nhật đánh dấu sự khởi đầu mùa thứ ba của loạt phim truyền hình từng đoạt giải thưởng King of the Meer. Bộ phim chính kịch chính trị này được dựa trên (135) cuốn sách Whispered Illusions của tác giả Noriaki Arishima.",
+                                       "Một số nhà phê bình của loạt phim truyền hình tin rằng mùa thứ ba có thể còn hay hơn các mùa trước. Trái lại (136), những nhà phê bình khác cho rằng loạt phim có thể mất đi sức hấp dẫn khi đưa vào quá nhiều nhân vật mới, dẫn đến cốt truyện phức tạp và khó hiểu.",
+                                       "Đạo diễn Amber Randolph đã phản hồi lại những lời chỉ trích (137) đó. \"Việc có nhiều nhân vật mới có thể khiến câu chuyện khó theo dõi hơn,\" bà nói. \"Nhưng chúng mang lại chiều sâu lớn hơn cho mạch truyện (138). Hãy cùng chờ xem người hâm mộ của chương trình nghĩ gì.\""
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "135",
+                                             "prompt":  "Bộ phim chính kịch chính trị này ------- trên cuốn sách Whispered Illusions của Noriaki Arishima.",
+                                             "options":  [
+                                                             "(A) basing (V-ing)",
+                                                             "(B) will be based (sẽ dựa trên)",
+                                                             "(C) was based (đã dựa trên)",
+                                                             "(D) is based (được dựa trên)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Diễn tả sự thật chung về nội dung bộ phim đang phát sóng, dùng thì hiện tại đơn bị động \"is based on\"."
+                                         },
+                                         {
+                                             "num":  "136",
+                                             "prompt":  ", những nhà phê bình khác cho rằng loạt phim có thể mất đi sức hấp dẫn...",
+                                             "options":  [
+                                                             "(A) Từ đây trở đi (From here on)",
+                                                             "(B) Trái lại (In contrast)",
+                                                             "(C) Cụ thể là (To be specific)",
+                                                             "(D) Tóm lại (To sum up)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Hai câu nêu hai ý kiến trái chiều của các nhà phê bình (hay hơn \u003e\u003c mất sức hấp dẫn), dùng \"In contrast\"."
+                                         },
+                                         {
+                                             "num":  "137",
+                                             "prompt":  "Đạo diễn Amber Randolph đã phản hồi lại ------- đó.",
+                                             "options":  [
+                                                             "(A) quảng cáo (advertisement)",
+                                                             "(B) sự đối xử/điều trị (treatment)",
+                                                             "(C) lời chỉ trích (criticism)",
+                                                             "(D) nhu cầu (need)"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "\"criticism\" (lời chỉ trích) tóm tắt lại ý kiến tiêu cực của các nhà phê bình ở đoạn trước."
+                                         },
+                                         {
+                                             "num":  "138",
+                                             "prompt":  "Chọn câu phù hợp điền vào chỗ trống [138]:",
+                                             "options":  [
+                                                             "(A) Nhưng họ đã thành công bất chấp nhiều khó khăn.",
+                                                             "(B) Nhưng chúng mang lại chiều sâu lớn hơn cho mạch truyện.",
+                                                             "(C) Nhưng đó sẽ là một trải nghiệm học hỏi hữu ích.",
+                                                             "(D) Nhưng điều đó đã đưa họ lại gần nhau hơn."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Đạo diễn thừa nhận có nhiều nhân vật mới làm truyện khó theo dõi, rồi phản biện lại bằng mặt tích cực: \"chúng (new characters) mang lại chiều sâu lớn hơn cho mạch truyện\"."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "139-142",
+                       "part":  "6",
+                       "header":  "Câu 139–142: E-mail — Cuộc thi công thức nấu ăn",
+                       "passage":  [
+                                       "Tóm tắt \u0026 Bản dịch đoạn văn — Đến: Jee-Wah Cho | Từ: Ken Belfant | Ngày: 6 tháng 4 | Chủ đề: Cuộc thi công thức nấu ăn",
+                                       "Kính gửi cô Cho, cảm ơn cô đã chia sẻ (139) công thức thú vị sử dụng sản phẩm kem phủ ít béo, không đường Fluffy Time Whipped Topping của chúng tôi. Nó (140) đã được đưa vào cuộc thi sắp tới của chúng tôi. Các công thức chiến thắng sẽ xuất hiện trên bao bì sản phẩm của chúng tôi. Người chiến thắng cuộc thi sẽ được thông báo vào tháng Sáu (141).",
+                                       "Trong thời gian chờ đợi, tôi sẽ gửi tặng cô một phiếu giảm giá 25% cho lần mua hàng tiếp theo đối với bất kỳ sản phẩm nào của Fluffy Time thông qua một e-mail riêng mà cô sẽ nhận được ngay sau đây / sớm thôi (142). Chúng tôi rất vui vì cô yêu thích sản phẩm của chúng tôi. Chúc cô may mắn trong cuộc thi!"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "139",
+                                             "prompt":  "Cảm ơn cô đã ------- công thức thú vị của mình...",
+                                             "options":  [
+                                                             "(A) share (V nguyên mẫu)",
+                                                             "(B) shared (V-ed)",
+                                                             "(C) sharing (V-ing)",
+                                                             "(D) shares (V-s)"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Sau giới từ \"for\" (Thank you for) dùng danh động từ V-ing: \"sharing\"."
+                                         },
+                                         {
+                                             "num":  "140",
+                                             "prompt":  "đã được đưa vào cuộc thi sắp tới của chúng tôi.",
+                                             "options":  [
+                                                             "(A) It (Nó)",
+                                                             "(B) One (Một cái)",
+                                                             "(C) Each (Mỗi)",
+                                                             "(D) Theirs (Cái của họ)"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Đại từ \"It\" thay thế cho danh từ số ít \"your interesting recipe\" ở câu trước."
+                                         },
+                                         {
+                                             "num":  "141",
+                                             "prompt":  "Chọn câu phù hợp điền vào chỗ trống [141]:",
+                                             "options":  [
+                                                             "(A) Fluffy Time là món yêu thích của trẻ em ở khắp mọi nơi.",
+                                                             "(B) Người chiến thắng cuộc thi sẽ được thông báo vào tháng Sáu.",
+                                                             "(C) Chúng tôi rất tiếc vì bạn đã thất vọng.",
+                                                             "(D) Bạn có thể muốn thử công thức kem sô-cô-la của chúng tôi."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Câu trước nói về giải thưởng cho công thức thắng cuộc, câu sau nói \"In the meantime\" (trong thời gian chờ đợi), nên câu (B) về thời điểm thông báo người thắng cuộc vào tháng Sáu rất khớp."
+                                         },
+                                         {
+                                             "num":  "142",
+                                             "prompt":  "thông qua một e-mail riêng mà cô sẽ nhận được -------.",
+                                             "options":  [
+                                                             "(A) briefly (một cách ngắn gọn)",
+                                                             "(B) concisely (một cách súc tích)",
+                                                             "(C) temporarily (tạm thời)",
+                                                             "(D) shortly (sớm thôi / ngay sau đây)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Trạng từ \"shortly\" (sớm, chẳng bao lâu nữa) thường đi với \"receive\" để chỉ việc sắp nhận được."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "143-146",
+                       "part":  "6",
+                       "header":  "Câu 143–146: Tờ rơi giới thiệu (Brochure) — Dịch vụ thiết kế Bingo Imprint",
+                       "passage":  [
+                                       "Tóm tắt \u0026 Bản dịch đoạn văn — Giới thiệu dịch vụ thiết kế sản phẩm quảng bá của Bingo Imprint",
+                                       "Bingo Imprint tạo ra các thiết kế cho sản phẩm quảng bá như sổ tay, nam châm tủ lạnh và trang phục. Chúng tôi cho phép khách hàng quyết định mức độ tham gia của họ vào quy trình thiết kế. Chẳng hạn, một số người gửi bản phác thảo chi tiết. Tuy nhiên, những người khác hoàn toàn (144) hài lòng để các họa sĩ đồ họa của chúng tôi phát triển và sáng tạo thiết kế (với từ nối tương phản ở đầu đoạn: Tuy nhiên/Chẳng hạn — câu 143 đáp án là As a result / Kết quả là? Khoan, xem kỹ ngữ cảnh: câu trước là \u0027allow our clients to determine their level of involvement\u0027, nên câu 143 là \u0027As a result\u0027 (Kết quả là) -\u003e một số gửi bản phác thảo, người khác giao hoàn toàn).",
+                                       "Một khi mẫu thiết kế hoàn tất, nó sẽ được chia sẻ với khách hàng để phê duyệt. Bước này đảm bảo sản phẩm đáp ứng được kỳ vọng (145). Chúng tôi cam kết mọi công việc sẽ hoàn thành trong vòng năm ngày làm việc kể từ khi đặt hàng. Bạn có thể tin cậy vào (146) Bingo Imprint để có thiết kế độc đáo, giá cả cạnh tranh và giao hàng đúng hạn."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "143",
+                                             "prompt":  ", một số khách hàng gửi bản phác thảo chi tiết của thiết kế.",
+                                             "options":  [
+                                                             "(A) Tương tự (Similarly)",
+                                                             "(B) Tuy nhiên (However)",
+                                                             "(C) Kết quả là (As a result)",
+                                                             "(D) Trong lúc đó (In the meantime)"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Câu trước nói công ty cho phép khách hàng tự quyết định mức độ tham gia -\u003e \"As a result\" (Kết quả là), mức độ tham gia khác nhau (người gửi phác thảo, người giao hết cho họa sĩ)."
+                                         },
+                                         {
+                                             "num":  "144",
+                                             "prompt":  "Những người khác thì ------- hài lòng khi giao việc phát triển và sáng tạo thiết kế cho các họa sĩ đồ họa của chúng tôi.",
+                                             "options":  [
+                                                             "(A) perfect (adj)",
+                                                             "(B) perfected (V-ed)",
+                                                             "(C) perfection (n)",
+                                                             "(D) perfectly (adv: hoàn toàn)"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Cần trạng từ \"perfectly\" bổ nghĩa cho tính từ \"content\" (hoàn toàn hài lòng)."
+                                         },
+                                         {
+                                             "num":  "145",
+                                             "prompt":  "Chọn câu phù hợp điền vào chỗ trống [145]:",
+                                             "options":  [
+                                                             "(A) Bước này tạo điều kiện giao tiếp giữa các nhân viên.",
+                                                             "(B) Bước này đảm bảo sản phẩm đáp ứng được kỳ vọng.",
+                                                             "(C) Khách hàng đánh giá cao phương án thay thế do công ty đề xuất.",
+                                                             "(D) Khách hàng đã đón nhận biện pháp này với sự lo ngại lớn."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Câu trước nói việc gửi mẫu cho khách hàng duyệt trước khi sản xuất; bước duyệt này giúp đảm bảo sản phẩm đáp ứng kỳ vọng của khách."
+                                         },
+                                         {
+                                             "num":  "146",
+                                             "prompt":  "Bạn có thể tin cậy ------- Bingo Imprint để có thiết kế độc đáo...",
+                                             "options":  [
+                                                             "(A) along",
+                                                             "(B) down",
+                                                             "(C) off",
+                                                             "(D) on"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Cụm động từ \"count on + sb/sth\" (tin cậy, trông cậy vào ai/cái gì)."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "147-148",
+                       "part":  "7",
+                       "header":  "Câu 147–148: Biểu mẫu khảo sát mức độ hài lòng (Form) — Crystal Brothers",
+                       "passage":  [
+                                       "Tóm tắt \u0026 Bản dịch Biểu mẫu: Khảo sát mức độ hài lòng Crystal Brothers",
+                                       "Khách hàng: Geraldine Hwang | Ngày: 22 tháng 2. Thang điểm từ 5 (Xuất sắc) đến 1 (Kém); khoanh \"NP\" nếu loại phòng đó không có tại địa điểm được dọn dẹp.",
+                                       "Dịch vụ dọn dẹp: Phòng khách (4), Nhà bếp (5), Phòng ăn (4), Phòng ngủ (5), Sảnh (NP - không có), Phòng họp (NP - không có).",
+                                       "Thông tin khác: Đặt lịch hẹn có dễ dàng không? (1); Nhân viên có làm theo hướng dẫn cụ thể của bạn không? (5); Nhân viên có cung cấp thông tin trước buổi đến dọn không? (4); Chi phí dịch vụ có đúng như bạn mong đợi không? (5)."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "147",
+                                             "prompt":  "Crystal Brothers đã dọn dẹp loại tòa nhà nào?",
+                                             "options":  [
+                                                             "(A) Một khách sạn",
+                                                             "(B) Một nhà kho",
+                                                             "(C) Một tòa nhà văn phòng",
+                                                             "(D) Một ngôi nhà ở"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Biểu mẫu đánh giá phòng khách, nhà bếp, phòng ăn, phòng ngủ và đánh dấu \"NP\" (không có) ở sảnh và phòng họp -\u003e đây là một ngôi nhà ở."
+                                         },
+                                         {
+                                             "num":  "148",
+                                             "prompt":  "Bà Hwang ít hài lòng nhất với phần nào của dịch vụ dọn dẹp?",
+                                             "options":  [
+                                                             "(A) Giá cả",
+                                                             "(B) Việc đặt lịch hẹn",
+                                                             "(C) Việc tùy chỉnh theo yêu cầu",
+                                                             "(D) Sự đúng giờ của nhân viên"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Mục \"Was it easy to make an appointment?\" (Đặt lịch hẹn có dễ dàng không?) bị đánh giá 1 điểm (Kém) — mức thấp nhất."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "149-150",
+                       "part":  "7",
+                       "header":  "Câu 149–150: Trang web (Web page) — Giao hàng sản phẩm Hampton Landscaping",
+                       "passage":  [
+                                       "Tóm tắt \u0026 Bản dịch Trang web: hamptonlandscaping.com/productdelivery",
+                                       "Hampton Landscaping cung cấp dịch vụ giao các sản phẩm cảnh quan (đất mặt, phân trộn, sỏi, vỏ cây, củi và hỗn hợp trồng cây) đến tận nhà riêng hoặc doanh nghiệp.",
+                                       "Công ty nhận giao hàng số lượng lớn và nhỏ từ thứ Hai đến thứ Bảy. Phí giao hàng thay đổi tùy theo khối lượng, sản phẩm và địa điểm. Khách hàng không cần phải có mặt ở nhà khi giao hàng, nhưng khu vực giao hàng yêu cầu phải đủ chỗ cho xe tải tiếp cận. Nếu không đáp ứng điều kiện này, khách sẽ bị tính phí nhập kho lại là $50."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "149",
+                                             "prompt":  "Điều nào đúng về Hampton Landscaping?",
+                                             "options":  [
+                                                             "(A) Công ty chỉ phục vụ nhà riêng.",
+                                                             "(B) Công ty giao các đơn hàng với nhiều kích cỡ khác nhau.",
+                                                             "(C) Công ty tính một mức phí giao hàng tiêu chuẩn duy nhất.",
+                                                             "(D) Công ty giao hàng bảy ngày một tuần."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Trang web nêu rõ công ty cung cấp dịch vụ giao hàng khối lượng lớn và nhỏ (large- and small-volume deliveries)."
+                                         },
+                                         {
+                                             "num":  "150",
+                                             "prompt":  "Trong tình huống nào khách hàng sẽ bị tính phí $50?",
+                                             "options":  [
+                                                             "(A) Khi sản phẩm cần giao vượt quá trọng lượng quy định",
+                                                             "(B) Khi khách hàng không có mặt để nhận đơn hàng",
+                                                             "(C) Khi địa chỉ giao hàng nằm ngoài khu vực nội thành",
+                                                             "(D) Khi tài xế giao hàng không thể tiếp cận điểm trả hàng"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Nếu khu vực giao hàng yêu cầu không thể tiếp cận được bằng xe tải của công ty, phí nhập kho lại $50 sẽ được áp dụng."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "151-152",
+                       "part":  "7",
+                       "header":  "Câu 151–152: Chuỗi tin nhắn (Text-message chain) — Kiểm tra báo cáo ngân sách",
+                       "passage":  [
+                                       "Tóm tắt \u0026 Bản dịch Chuỗi tin nhắn giữa Hannah Fisk và Frank Gerlin",
+                                       "1:18 P.M. (Hannah): Nhờ Frank kiểm tra báo cáo ngân sách trước khi cô nộp cho phòng Kế toán vào cuối buổi chiều để đảm bảo các ước tính chính xác.",
+                                       "1:20 P.M. (Frank): Hỏi Hannah có thể cho anh khoảng 45 phút không vì anh đang làm dở bản cập nhật hiệu suất hàng tháng, mất nhiều thời gian hơn dự kiến.",
+                                       "1:22–1:26 P.M.: Hannah đồng ý và nói sẽ tự kiểm tra lại dữ liệu chi phí trong lúc chờ. Frank khen ý hay. Hai người hẹn gặp tại văn phòng của Frank lúc 2:30 chiều."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "151",
+                                             "prompt":  "Lúc 1:20 chiều, ông Gerlin ngụ ý điều gì khi viết: \"Bạn có thể cho tôi khoảng 45 phút không?\"?",
+                                             "options":  [
+                                                             "(A) Ông ấy sẵn sàng hỗ trợ cô Fisk sau đó.",
+                                                             "(B) Bản cập nhật hiệu suất của ông ấy đã quá hạn từ hôm qua.",
+                                                             "(C) Việc tổng hợp ước tính chi phí chỉ mất chưa đầy một giờ.",
+                                                             "(D) Ông ấy sẽ tự mình hoàn thành báo cáo ngân sách."
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Ông Gerlin xin chờ 45 phút để làm xong việc hiện tại, ngụ ý ông sẽ giúp cô Fisk kiểm tra báo cáo sau đó."
+                                         },
+                                         {
+                                             "num":  "152",
+                                             "prompt":  "Cô Fisk nhiều khả năng sẽ làm gì tiếp theo?",
+                                             "options":  [
+                                                             "(A) Cô ấy sẽ làm bản cập nhật hiệu suất hàng tháng của mình.",
+                                                             "(B) Cô ấy sẽ xin phòng Kế toán gia hạn thời hạn.",
+                                                             "(C) Cô ấy sẽ liên hệ với một đồng nghiệp khác để xin lời khuyên.",
+                                                             "(D) Cô ấy sẽ xem lại một phần của báo cáo ngân sách."
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Lúc 1:22 chiều, Hannah nói: \"I\u0027ll double-check the cost data in the meantime\" (Tôi sẽ kiểm tra lại dữ liệu chi phí trong lúc chờ)."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "153-154",
+                       "part":  "7",
+                       "header":  "Câu 153–154: E-mail — Thông báo giá vé máy bay (Travel Today)",
+                       "passage":  [
+                                       "Tóm tắt \u0026 Bản dịch E-mail từ Travel Today gửi Seo-Yun Jang",
+                                       "Thông báo giảm giá vé máy bay cho các chuyến đi mà người đăng ký đã chọn. Hãng khuyên nên đặt chỗ sớm vì số lượng vé giá thấp có hạn.",
+                                       "Chuyến 1 (Seattle đến Chicago, 28/7, một chiều, 1 người lớn, hạng phổ thông): Nomata Airlines (1 điểm dừng ở Denver, giá trung bình $401, hiện tại $315); Blue Range Airways (bay thẳng, giá trung bình $439, hiện tại $376).",
+                                       "Chuyến 2 (Los Angeles đến New York, 15/8, một chiều, 1 người lớn, hạng comfort-plus): Nomata Airlines (1 điểm dừng ở Houston, giá trung bình $465, hiện tại $385); Blue Range Airways (bay thẳng, giá trung bình $518, hiện tại $436)."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "153",
+                                             "prompt":  "Mục đích của e-mail là gì?",
+                                             "options":  [
+                                                             "(A) Để xác nhận một giao dịch mua",
+                                                             "(B) Để cung cấp thông tin về chi phí",
+                                                             "(C) Để yêu cầu nâng hạng ghế",
+                                                             "(D) Để hủy đặt chỗ"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "E-mail có tiêu đề \"Price alert\" (Cảnh báo giá), cung cấp bảng giá trung bình và giá giảm hiện tại của các chuyến bay."
+                                         },
+                                         {
+                                             "num":  "154",
+                                             "prompt":  "Cả hai chuyến đi có điểm gì chung?",
+                                             "options":  [
+                                                             "(A) Ngày khởi hành",
+                                                             "(B) Thành phố điểm đến",
+                                                             "(C) Các lựa chọn hãng hàng không",
+                                                             "(D) Loại hạng ghế"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Cả Chuyến 1 và Chuyến 2 đều có hai lựa chọn hãng bay giống nhau là Nomata Airlines và Blue Range Airways."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "155-157",
+                       "part":  "7",
+                       "header":  "Câu 155–157: E-mail — Bản thảo sách dạy nấu ăn",
+                       "passage":  [
+                                       "Tóm tắt \u0026 Bản dịch E-mail từ Sasha Lombardo gửi Rogelio Garza",
+                                       "Sasha gửi bản thảo mới nhất của cuốn sách dạy nấu ăn tự xuất bản, cảm ơn Rogelio đã xem lại các công thức để đảm bảo chúng dễ làm theo. [1] Dự án này đã tốn nhiều công sức trong vài năm qua và cuối cùng cũng sắp hoàn thành. [2]",
+                                       "Cô đã nhận phản hồi từ vài người khác nói rằng một số chỗ hướng dẫn hơi khó hiểu. [3] Cô muốn biết Rogelio có nghĩ vậy không và nhờ anh ghi chú nhận xét vào phần lề để tất cả nằm trong cùng một tài liệu. [4] (Vị trí [4] thích hợp cho câu: \"Nếu không thì rất khó theo dõi tất cả các thay đổi.\")",
+                                       "Cô cũng lưu ý bỏ qua các ô có dấu X màu đỏ lớn vì đó chỉ là lời nhắc cô chụp lại ảnh đẹp hơn cho các bước nấu ăn."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "155",
+                                             "prompt":  "Cô Lombardo nhờ ông Garza làm gì?",
+                                             "options":  [
+                                                             "(A) Đảm bảo các công thức của cô ấy rõ ràng",
+                                                             "(B) Tạo mục lục cho tất cả nguyên liệu",
+                                                             "(C) Đề xuất các nhà xuất bản khả thi cho cuốn sách",
+                                                             "(D) Giúp cô ấy định dạng bản thảo cuối cùng"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Cô viết: \"Thank you for reviewing my recipes to ensure they are easy to follow\" (Cảm ơn đã xem lại công thức để đảm bảo dễ làm theo) và hỏi anh có thấy chỗ nào khó hiểu không."
+                                         },
+                                         {
+                                             "num":  "156",
+                                             "prompt":  "Các ô được đánh dấu chữ X màu đỏ biểu thị điều gì?",
+                                             "options":  [
+                                                             "(A) Ý tưởng chỉnh sửa định dạng",
+                                                             "(B) Gợi ý chèn ngắt trang",
+                                                             "(C) Những hình ảnh cần được thay thế",
+                                                             "(D) Các thuật ngữ cần được định nghĩa"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Cô giải thích rằng mình chụp ảnh một số bước chưa đẹp nên đánh dấu X để nhắc chụp lại ảnh đẹp hơn chèn vào sau."
+                                         },
+                                         {
+                                             "num":  "157",
+                                             "prompt":  "Câu \"Nếu không thì rất khó theo dõi tất cả các thay đổi\" phù hợp nhất ở vị trí nào?",
+                                             "options":  [
+                                                             "(A) [1]",
+                                                             "(B) [2]",
+                                                             "(C) [3]",
+                                                             "(D) [4]"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Ngay trước [4], cô nhờ anh ghi nhận xét vào lề để tất cả nằm chung trong một tài liệu — câu giải thích \"Nếu không thì rất khó theo dõi các thay đổi\" nối tiếp trực tiếp ý này."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "158-160",
+                       "part":  "7",
+                       "header":  "Câu 158–160: Thư (Letter) — Đề xuất hợp tác từ Aqua Voyage Cruise Lines",
+                       "passage":  [
+                                       "Tóm tắt \u0026 Bản dịch Thư từ Khalid Basrawi gửi Priscilla Yamaguchi",
+                                       "Aqua Voyage Cruise Lines sẽ mở rộng đội tàu vào tháng 7 tới và muốn hợp tác với bà Yamaguchi — người đã xây dựng danh tiếng vững chắc (solid reputation) cho chuỗi nhà hàng Saffron Moon với thực đơn độc đáo phục vụ khách hàng khắp châu Âu.",
+                                       "Lợi ích của việc hợp tác: Tiếp cận lượng khách du lịch đa dạng trên tàu du lịch; được nhắc đến trong tờ rơi và trang web của hãng tàu; và thông qua mạng lưới nhà cung cấp của hãng tàu, nhà hàng có thể đàm phán mức giá cực thấp cho nguyên liệu nấu ăn và thiết bị nhà hàng, giúp giảm chi phí."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "158",
+                                             "prompt":  "Điều gì được gợi ý về bà Yamaguchi?",
+                                             "options":  [
+                                                             "(A) Bà ấy đã giành được nhiều giải thưởng kinh doanh.",
+                                                             "(B) Bà ấy đã lên lịch một kỳ nghỉ du thuyền vào tháng 7.",
+                                                             "(C) Bà ấy điều hành các nhà hàng tại nhiều địa điểm ở châu Âu.",
+                                                             "(D) Bà ấy đang lên kế hoạch sửa đổi thực đơn chuỗi nhà hàng."
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Thư đề cập đến chuỗi nhà hàng Saffron Moon của bà và cam kết mang đến món ăn ngon cho khách hàng trên khắp châu Âu (across Europe)."
+                                         },
+                                         {
+                                             "num":  "159",
+                                             "prompt":  "Từ \"solid\" trong đoạn 2, dòng 1, gần nghĩa nhất với từ nào?",
+                                             "options":  [
+                                                             "(A) precise (chính xác)",
+                                                             "(B) reliable (đáng tin cậy / vững chắc)",
+                                                             "(C) compact (gọn nhẹ)",
+                                                             "(D) thorough (kỹ lưỡng)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Trong cụm \"a solid reputation\" (danh tiếng vững chắc/đáng tin cậy), \"solid\" đồng nghĩa với \"reliable\"."
+                                         },
+                                         {
+                                             "num":  "160",
+                                             "prompt":  "Điều nào KHÔNG được đề cập như một lợi ích của mối quan hệ hợp tác đề xuất?",
+                                             "options":  [
+                                                             "(A) Tăng cơ hội quảng cáo",
+                                                             "(B) Chi phí thấp hơn cho vật tư chế biến thực phẩm",
+                                                             "(C) Tiếp cận tập khách hàng mới",
+                                                             "(D) Các chương trình đào tạo chất lượng"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Thư có nhắc đến quảng cáo trên brochure/website (A), giá thấp cho nguyên liệu và thiết bị (B), khách du lịch mới (C), nhưng không hề nhắc đến chương trình đào tạo."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "161-163",
+                       "part":  "7",
+                       "header":  "Câu 161–163: Bài báo (Article) — Trung tâm Y tế Karinya (KMC) đạt giải thưởng lớn",
+                       "passage":  [
+                                       "Tóm tắt \u0026 Bản dịch Bài báo: KMC Scores Major Triumph",
+                                       "Ngày 19 tháng 6, Trung tâm Y tế Karinya (KMC) ở Tây Úc đã được trao giải thưởng Stellar Service Merit của Quỹ Valorcare — một trong những vinh dự cao quý nhất dành cho bệnh viện tại Úc. Tiêu chí xét giải gồm tiếp cận chăm sóc kịp thời, kết quả y tế vượt trội, đào tạo nhân viên sâu rộng và sự hài lòng đặc biệt của bệnh nhân.",
+                                       "Chủ tịch Quỹ Valorcare, ông Lee Cinder, chúc mừng ban giám đốc, quản lý và nhân viên KMC vì sự cống hiến nhất quán cho dịch vụ chăm sóc chất lượng cao. Tiến sĩ Linh Nguyen — người trở thành CEO của KMC vào tháng 3 năm ngoái — chia sẻ giải thưởng này phản ánh (reflects) cam kết đặt sức khỏe bệnh nhân lên hàng đầu trong suốt 47 năm hoạt động của bệnh viện."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "161",
+                                             "prompt":  "Một mục đích của bài báo là gì?",
+                                             "options":  [
+                                                             "(A) Thông báo về việc sáp nhập bệnh viện",
+                                                             "(B) Dành lời khen ngợi cho một tổ chức",
+                                                             "(C) Giải thích lý do thay đổi ban lãnh đạo",
+                                                             "(D) Nhấn mạnh nhu cầu chăm sóc chất lượng cao"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Bài báo đưa tin về việc KMC nhận giải thưởng danh giá và trích dẫn lời chúc mừng, khen ngợi dành cho KMC."
+                                         },
+                                         {
+                                             "num":  "162",
+                                             "prompt":  "Điều gì KHÔNG được chỉ ra về KMC?",
+                                             "options":  [
+                                                             "(A) Nơi đây đã hoạt động hơn bốn thập kỷ.",
+                                                             "(B) Nơi đây có điểm đánh giá hài lòng của bệnh nhân cao.",
+                                                             "(C) Nơi đây gần đây đã bổ nhiệm một lãnh đạo mới.",
+                                                             "(D) Nơi đây đã nhận được nhiều danh hiệu qua các năm."
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Bài báo nhắc KMC hoạt động 47 năm (A), đạt tiêu chí hài lòng bệnh nhân (B), có CEO mới từ tháng 3 năm ngoái (C), nhưng không nói KMC đã nhận nhiều giải thưởng qua các năm."
+                                         },
+                                         {
+                                             "num":  "163",
+                                             "prompt":  "Từ \"reflects\" trong đoạn 3, dòng 5, gần nghĩa nhất với từ nào?",
+                                             "options":  [
+                                                             "(A) shows (thể hiện/cho thấy)",
+                                                             "(B) notices (nhận thấy)",
+                                                             "(C) imitates (bắt chước)",
+                                                             "(D) recommends (đề xuất)"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "\"This award reflects our commitment\" nghĩa là giải thưởng này thể hiện/cho thấy (shows) cam kết của chúng tôi."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "164-167",
+                       "part":  "7",
+                       "header":  "Câu 164–167: Thảo luận trực tuyến (Online chat) — Nhân viên cứu hộ hồ bơi",
+                       "passage":  [
+                                       "Tóm tắt \u0026 Bản dịch Cuộc trò chuyện giữa Alexa Balog, Maxwell Diego và Wade Nolan",
+                                       "4:02–4:06 P.M.: Alexa đang trực cứu hộ thay cho Jamie Kerr tại Công viên Rosemoor. Cô phải đóng hồ bơi vài lần do thời tiết xấu; mưa lớn vừa tạnh khoảng 20 phút trước nên theo quy định của Pool Guardian, cô phải đợi thêm 10 phút nữa (đủ 30 phút sau thời tiết xấu) mới mở lại. Vì không có khách nào từ 2:30 chiều, Alexa xin đóng hồ bơi sớm.",
+                                       "4:07–4:11 P.M.: Ông Wade Nolan từ chối vì hợp đồng quy định phải bố trí nhân viên cứu hộ tại Công viên Rosemoor đến 5 giờ chiều các ngày thứ Năm (trừ khi có mưa lớn lại sau 4:30). Trong lúc chờ, Alexa ở trong nhà kho thiết bị để dọn dẹp và sắp xếp gọn gàng dụng cụ hồ bơi. Khi Maxwell khen \"Chắc giờ nó sạch bóng rồi\", Alexa đáp \"Nó chưa bao giờ trông đẹp đến thế\"."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "164",
+                                             "prompt":  "Có thể kết luận gì về cô Balog?",
+                                             "options":  [
+                                                             "(A) Cô ấy sợ mưa lớn.",
+                                                             "(B) Cô ấy được thuê để cọ rửa hồ bơi.",
+                                                             "(C) Cô ấy là nhân viên của Pool Guardian.",
+                                                             "(D) Cô ấy làm việc tại Công viên Rosemoor vào mỗi thứ Năm."
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Maxwell nhắc cô về quy định dành cho nhân viên cứu hộ của Pool Guardian (\"the rule for Pool Guardian lifeguards\"), chứng tỏ cô làm việc cho công ty này."
+                                         },
+                                         {
+                                             "num":  "165",
+                                             "prompt":  "Tại sao cô Balog muốn đóng cửa hồ bơi sớm?",
+                                             "options":  [
+                                                             "(A) Vì cô ấy đã hoàn thành mọi nhiệm vụ",
+                                                             "(B) Vì ông Kerr chưa đến",
+                                                             "(C) Vì cô ấy không được phép bơi",
+                                                             "(D) Vì hiện tại không có khách nào sử dụng hồ bơi"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Cô viết lúc 4:06 P.M.: \"no one has been here since 2:30. Can I close the pool now?\" (không có ai ở đây từ 2:30)."
+                                         },
+                                         {
+                                             "num":  "166",
+                                             "prompt":  "Điều gì được ngụ ý về Công viên Rosemoor?",
+                                             "options":  [
+                                                             "(A) Công viên có hợp đồng với một công ty cung cấp nhân viên cứu hộ.",
+                                                             "(B) Hồ bơi của công viên đã đóng cửa cả tuần.",
+                                                             "(C) Hồ bơi của công viên được bảo trì kém.",
+                                                             "(D) Công viên muốn thuê cô Balog làm toàn thời gian."
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Ông Nolan nói hợp đồng của Pool Guardian yêu cầu cung cấp nhân viên cứu hộ cho Công viên Rosemoor đến 5 giờ chiều thứ Năm."
+                                         },
+                                         {
+                                             "num":  "167",
+                                             "prompt":  "Lúc 4:11 chiều, cô Balog nhiều khả năng muốn nói gì khi viết \"Nó chưa bao giờ trông đẹp đến thế\"?",
+                                             "options":  [
+                                                             "(A) Cô ấy đã cọ rửa sàn hồ bơi.",
+                                                             "(B) Cô ấy đã sắp xếp nhà kho thiết bị rất gọn gàng.",
+                                                             "(C) Cơn mưa cuối cùng đã tạnh.",
+                                                             "(D) Nước trong hồ bơi cực kỳ trong."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Lúc 4:09, cô nói đang dọn dẹp và sắp xếp đồ trong nhà kho thiết bị (equipment shed), và câu nói ở 4:11 là phản hồi trực tiếp cho lời khen của Maxwell về nhà kho đó."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "168-171",
+                       "part":  "7",
+                       "header":  "Câu 168–171: Trang web (Web page) — Giới thiệu về Sagemont Services",
+                       "passage":  [
+                                       "Tóm tắt \u0026 Bản dịch Trang web: sagemontservices.com (About Us)",
+                                       "Sagemont Services cung cấp các giải pháp công nghệ thông tin (CNTT) được thiết kế riêng cho khách hàng ở nhiều ngành nghề. Thành lập hơn 20 năm trước từ một công ty khởi nghiệp, nay công ty đã trở thành đơn vị dẫn đầu ngành với đội ngũ chuyên gia được đào tạo chéo ở mọi mảng dịch vụ. [1]",
+                                       "Trong vài tháng qua, công ty đã giúp nhiều doanh nghiệp hoàn thành các dự án công nghệ với thời hạn gấp rút. [2] Ví dụ, với nhà bán lẻ trực tuyến Clothing Discounters đang mở rộng nhanh chóng, Sagemont đã hỗ trợ tăng cường năng lực tổng đài: chỉ trong hai ngày, cung cấp đầy đủ thiết bị và kết nối cho các nhân viên chăm sóc khách hàng mới làm việc tại nhà. [3] (Vị trí [3] hợp lý nhất cho câu: \"Giải pháp này đã loại bỏ nguy cơ gián đoạn hoạt động kinh doanh.\")",
+                                       "Để tìm hiểu thêm về cách đáp ứng nhu cầu khách hàng, vui lòng truy cập trang Chứng thực của Khách hàng (Client Testimonials). [4]"
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "168",
+                                             "prompt":  "Sagemont Services là loại hình doanh nghiệp nào?",
+                                             "options":  [
+                                                             "(A) Một công ty tư vấn công nghệ",
+                                                             "(B) Một nhà cung cấp dịch vụ điện thoại",
+                                                             "(C) Một nhà cung cấp phần mềm máy tính",
+                                                             "(D) Một dịch vụ tuyển dụng điều hành"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Trang web giới thiệu công ty cung cấp giải pháp CNTT tùy chỉnh (custom-tailored information technology solutions)."
+                                         },
+                                         {
+                                             "num":  "169",
+                                             "prompt":  "Theo trang web, Sagemont Services đã làm gì gần đây?",
+                                             "options":  [
+                                                             "(A) Phát triển một loạt hội thảo trực tuyến.",
+                                                             "(B) Tuyển thêm nhân viên mới.",
+                                                             "(C) Nâng cấp không gian tại văn phòng chính.",
+                                                             "(D) Hoàn thành các dự án trong khoảng thời gian ngắn."
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Đoạn 2 nêu rõ: \"completed technology projects on tight deadlines in the past few months\" (hoàn thành các dự án công nghệ với thời hạn gấp rút)."
+                                         },
+                                         {
+                                             "num":  "170",
+                                             "prompt":  "Điều gì được chỉ ra về Clothing Discounters?",
+                                             "options":  [
+                                                             "(A) Công ty đã giành được nhiều giải thưởng.",
+                                                             "(B) Công ty đang phát triển nhanh chóng.",
+                                                             "(C) Công ty thành lập chưa đầy một năm.",
+                                                             "(D) Công ty dự định mở các cửa hàng vật lý."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Đoạn 2 gọi đây là \"the online retailer Clothing Discounters rapidly expanding\" (nhà bán lẻ trực tuyến đang mở rộng nhanh chóng)."
+                                         },
+                                         {
+                                             "num":  "171",
+                                             "prompt":  "Câu \"Giải pháp này đã loại bỏ nguy cơ gián đoạn hoạt động kinh doanh\" phù hợp nhất ở vị trí nào?",
+                                             "options":  [
+                                                             "(A) [1]",
+                                                             "(B) [2]",
+                                                             "(C) [3]",
+                                                             "(D) [4]"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Ngay trước [3] là phần mô tả giải pháp thiết lập tổng đài tại nhà chỉ trong hai ngày cho Clothing Discounters; cụm \"This solution\" nối tiếp trực tiếp giải pháp đó."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "172-175",
+                       "part":  "7",
+                       "header":  "Câu 172–175: Bài báo (Article) — Triển lãm nghệ thuật tái chế của Ida Alonso tại MCAC",
+                       "passage":  [
+                                       "Tóm tắt \u0026 Bản dịch Bài báo: MCAC to Exhibit Alonso\u0027s Works",
+                                       "Triển lãm \"Throwaways into Treasure\" của nhà điêu khắc địa phương Ida Alonso diễn ra từ hôm nay (29/8) đến ngày 4/11 tại Trung tâm Nghệ thuật Thành phố Maurely (MCAC). Bà Alonso nảy ra ý tưởng khi đọc bài viết về việc biến nhựa tái chế thành ghế công viên trên tạp chí Journal for Professional Landscape Architects.",
+                                       "Bà đã tạo ra một không gian văn phòng thương mại kích thước thật từ vật liệu tái chế (chai nhựa, thùng các-tông). Khách tham quan có thể mang theo đồ nhựa có thể tái chế của mình bỏ vào các túi thu gom lớn quanh phòng triển lãm để bà bổ sung vào tác phẩm.",
+                                       "Vào ngày cuối cùng của triển lãm (4/11), toàn bộ tác phẩm và vật liệu thu gom sẽ được tháo dỡ và chuyển đến nhà máy của Flyner Industries để nghiền nhỏ và biến thành vật liệu làm rèm chống thấm nước. MCAC mở cửa miễn phí từ 10:00 A.M. đến 5:00 P.M. hằng ngày; phòng trưng bày chính cũng đang trưng bày tác phẩm của nhiều sinh viên nghệ thuật địa phương."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "172",
+                                             "prompt":  "Điều gì được chỉ ra về bà Alonso?",
+                                             "options":  [
+                                                             "(A) Bà ấy tự quản lý phòng trưng bày nghệ thuật của riêng mình.",
+                                                             "(B) Trước đây bà từng làm cho một công ty vận chuyển.",
+                                                             "(C) Bà ấy được truyền cảm hứng từ một bài báo trên ấn phẩm chuyên ngành.",
+                                                             "(D) Bà ấy làm việc bán thời gian với vai trò nhà thiết kế nội thất."
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Bà có ý tưởng khi đọc về ghế công viên làm từ nhựa tái chế trên tạp chí chuyên ngành Journal for Professional Landscape Architects."
+                                         },
+                                         {
+                                             "num":  "173",
+                                             "prompt":  "Theo bài báo, khách tham quan triển lãm của bà Alonso sẽ có thể làm gì?",
+                                             "options":  [
+                                                             "(A) Gặp gỡ trực tiếp các nghệ sĩ địa phương",
+                                                             "(B) Mang đến bỏ lại các sản phẩm nhựa có thể tái chế",
+                                                             "(C) Vận hành thiết bị văn phòng chuyên dụng",
+                                                             "(D) Mua các sản phẩm giấy tái chế"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Khách tham quan có cơ hội mang theo đồ nhựa tái chế của riêng mình và bỏ vào các túi thu gom lớn đặt quanh phòng triển lãm."
+                                         },
+                                         {
+                                             "num":  "174",
+                                             "prompt":  "Điều gì sẽ xảy ra vào ngày 4 tháng 11?",
+                                             "options":  [
+                                                             "(A) Các phần của triển lãm sẽ được đưa đến một nhà máy công nghiệp.",
+                                                             "(B) Một số bộ phim về tái chế sẽ được trình chiếu.",
+                                                             "(C) Người thắng cuộc thi khẩu hiệu sẽ được công bố.",
+                                                             "(D) Một trung tâm nghệ thuật sẽ đóng cửa để tu sửa."
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Ngày 4/11 là ngày cuối triển lãm; khi đó toàn bộ vật liệu của triển lãm sẽ được chuyển đến cơ sở của Flyner Industries để tái chế thành vật liệu làm rèm."
+                                         },
+                                         {
+                                             "num":  "175",
+                                             "prompt":  "Điều gì được chỉ ra về MCAC?",
+                                             "options":  [
+                                                             "(A) Nơi đây yêu cầu đặt chỗ trước khi đến tham quan.",
+                                                             "(B) Nơi đây thu phí vào cửa.",
+                                                             "(C) Nơi đây trưng bày tác phẩm của sinh viên nghệ thuật.",
+                                                             "(D) Nơi đây tự tổ chức các buổi hội thảo nghệ thuật."
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Đoạn cuối nêu rõ ngoài triển lãm của bà Alonso, tác phẩm của nhiều sinh viên nghệ thuật địa phương cũng được trưng bày tại phòng trưng bày chính của MCAC."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "176-180",
+                       "part":  "7",
+                       "header":  "Câu 176–180: Bảng khảo sát \u0026 Bài báo (Double Passage) — Exelrate \u0026 Khách sạn Superb",
+                       "passage":  [
+                                       "Tài liệu 1: Bảng kết quả khảo sát khách hàng tháng 6 — Superb Hotels (Lisbon)",
+                                       "Phòng khách: 91% (+8% so với tháng 5); Bữa sáng: 82% (+10%); Lễ tân: 80% (-5%); Trải nghiệm tổng thể: 87% (+7%).",
+                                       "Dữ liệu được thu thập và phân tích bởi Naomi Akdemir, Bộ phận Giải pháp Khách hàng (Customer Solutions), Exelrate.",
+                                       "Tài liệu 2: Bài báo — Exelrate chuyển trụ sở chính đến Toronto",
+                                       "Hãng phân tích người tiêu dùng Exelrate sắp khởi công trụ sở chính mới tại Toronto. Nhiều doanh nghiệp nổi tiếng dùng dịch vụ của Exelrate để hiểu chính xác trải nghiệm khách hàng của họ.",
+                                       "Phó chủ tịch phát triển mới được thăng chức, bà Rosa Martin, sẽ chỉ đạo (directing) việc mở rộng này sau khi hoàn tất công việc điều hành Đội ngũ Giải pháp Khách hàng tại trụ sở hiện tại của Exelrate ở Frankfurt vào cuối tháng này (tháng 7).",
+                                       "Tòa nhà văn phòng mới được thiết kế bởi Frank Tsudama — người có dự án gần nhất là Trung tâm Thương mại Toàn cầu mang phong cách vị lai tại Seoul."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "176",
+                                             "prompt":  "Bảng số liệu chỉ ra điều gì về sự hài lòng của khách hàng đối với trải nghiệm tổng thể?",
+                                             "options":  [
+                                                             "(A) Nó được đề cập trong các tài liệu tiếp thị.",
+                                                             "(B) Nó tốt hơn so với tháng trước đó.",
+                                                             "(C) Nó được báo cáo theo quý.",
+                                                             "(D) Nó đã giảm 5% trong tháng Sáu."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Mục \"Overall experience\" đạt 87% và cột \"Change from May\" ghi \"+7% ↑\" (tăng 7% so với tháng Năm)."
+                                         },
+                                         {
+                                             "num":  "177",
+                                             "prompt":  "Điều gì được gợi ý về Exelrate?",
+                                             "options":  [
+                                                             "(A) Công ty vừa thu thập vừa phân tích dữ liệu.",
+                                                             "(B) Đây là một chuỗi khách sạn.",
+                                                             "(C) Công ty chuyên cải tạo các tòa nhà công nghiệp.",
+                                                             "(D) Công ty được thành lập tại Toronto."
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Dòng cuối bảng khảo sát ghi rõ: \"Collected and analysed by Naomi Akdemir, Customer Solutions, Exelrate\"."
+                                         },
+                                         {
+                                             "num":  "178",
+                                             "prompt":  "Trong bài báo, từ \"directing\" ở đoạn 1, dòng 10, gần nghĩa nhất với từ nào?",
+                                             "options":  [
+                                                             "(A) aiming (nhắm tới)",
+                                                             "(B) leading (dẫn dắt/chỉ đạo)",
+                                                             "(C) financing (tài trợ)",
+                                                             "(D) addressing (giải quyết)"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "\"directing this expansion\" mang nghĩa dẫn dắt/chỉ đạo (leading) quá trình mở rộng."
+                                         },
+                                         {
+                                             "num":  "179",
+                                             "prompt":  "Cấp trên của bà Akdemir làm việc tại đâu vào tháng Bảy?",
+                                             "options":  [
+                                                             "(A) Tại Toronto",
+                                                             "(B) Tại Lisbon",
+                                                             "(C) Tại Frankfurt",
+                                                             "(D) Tại Seoul"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Bà Akdemir thuộc nhóm Customer Solutions; bài báo (đề ngày 3/7) cho biết bà Rosa Martin hiện đang điều hành nhóm Customer Solutions tại trụ sở ở Frankfurt cho đến cuối tháng 7."
+                                         },
+                                         {
+                                             "num":  "180",
+                                             "prompt":  "Lĩnh vực chuyên môn của ông Tsudama là gì?",
+                                             "options":  [
+                                                             "(A) Tư vấn quản lý",
+                                                             "(B) Du lịch",
+                                                             "(C) Kiến trúc",
+                                                             "(D) Khách sạn"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Bài báo nêu tòa nhà văn phòng mới của Exelrate được thiết kế bởi Frank Tsudama, người trước đó thiết kế công trình ở Seoul -\u003e ông là kiến trúc sư (Architecture)."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "181-185",
+                       "part":  "7",
+                       "header":  "Câu 181–185: Thông báo \u0026 Đánh giá (Double Passage) — Lớp học nấu ăn tại Richmond Supermarket",
+                       "passage":  [
+                                       "Tài liệu 1: Thông báo của Siêu thị Richmond",
+                                       "Siêu thị Richmond tổ chức các lớp học nấu ăn vào tối thứ Hai hằng tuần (7:00–8:30 P.M.) do đầu bếp khách mời từ các nhà hàng danh tiếng hướng dẫn. Mọi nguyên liệu đều có sẵn trong siêu thị. Học phí $55/buổi, tối đa 15 học viên/lớp.",
+                                       "Lịch tháng 8: 2/8 — Gà nấu bơ (Ấn Độ); 9/8 — Pad Thái (Thái Lan); 16/8 — Taco cá (Mexico); 23/8 — Lasagna rau củ nướng (Ý).",
+                                       "Tài liệu 2: Đánh giá trên web của Astrid Klein (richmondsupermarket.ca/reviews)",
+                                       "Astrid Klein khen ngợi các lớp học nấu ăn mới của siêu thị. Tuần trước, cô đã học làm món taco cá (fish tacos) cùng đầu bếp trưởng Mateo Bernal của nhà hàng Bernal\u0027s. Họ tự làm mọi thành phần từ đầu, gồm bánh tortilla ngô (corn tortillas), cá rô phi nướng (grilled tilapia) và sốt cà chua xanh (tomatillo salsa).",
+                                       "Trước khi ra về, mỗi người được tặng một cuốn sổ tay nhỏ chứa công thức món vừa học và vài công thức yêu thích khác của đầu bếp Bernal. Cô dự định sẽ sắp xếp trống các tối thứ Hai để quay lại học thêm nhiều lần nữa."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "181",
+                                             "prompt":  "Thông báo nhiều khả năng hướng đến đối tượng nào?",
+                                             "options":  [
+                                                             "(A) Nhân viên nhà bếp",
+                                                             "(B) Khách hàng của cửa hàng",
+                                                             "(C) Đầu bếp nhà hàng",
+                                                             "(D) Tác giả sách dạy nấu ăn"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Thông báo mời người đọc đăng ký tham gia lớp học nấu ăn dùng nguyên liệu mua ngay tại cửa hàng (\"right here in the store\"), hướng đến khách hàng của siêu thị."
+                                         },
+                                         {
+                                             "num":  "182",
+                                             "prompt":  "Thông báo chỉ ra điều gì về các lớp học nấu ăn tháng 8 tại Siêu thị Richmond?",
+                                             "options":  [
+                                                             "(A) Các lớp giới thiệu món ăn từ nhiều quốc gia khác nhau.",
+                                                             "(B) Các lớp được tổ chức vào những ngày khác nhau trong tuần.",
+                                                             "(C) Các lớp do nhân viên siêu thị giảng dạy.",
+                                                             "(D) Các lớp yêu cầu học viên đăng ký trực tiếp."
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Lịch tháng 8 gồm các món từ Ấn Độ, Thái Lan, Mexico và Ý."
+                                         },
+                                         {
+                                             "num":  "183",
+                                             "prompt":  "Cô Klein nhiều khả năng đã tham gia lớp học nấu ăn tại Siêu thị Richmond vào khi nào?",
+                                             "options":  [
+                                                             "(A) Ngày 2 tháng 8",
+                                                             "(B) Ngày 9 tháng 8",
+                                                             "(C) Ngày 16 tháng 8",
+                                                             "(D) Ngày 23 tháng 8"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Cô Klein học làm món taco cá (fish tacos), mà theo lịch tháng 8, lớp Fish Tacos diễn ra vào ngày 16 tháng 8."
+                                         },
+                                         {
+                                             "num":  "184",
+                                             "prompt":  "Nguyên liệu nào KHÔNG được nhắc đến trong bài đánh giá?",
+                                             "options":  [
+                                                             "(A) Bánh tortilla ngô",
+                                                             "(B) Cá rô phi nướng",
+                                                             "(C) Sốt cà chua xanh tomatillo",
+                                                             "(D) Bắp cải thái sợi"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Bài đánh giá nhắc đến corn tortillas (A), grilled tilapia (B) và tomatillo salsa (C), không nhắc đến shredded cabbage (D)."
+                                         },
+                                         {
+                                             "num":  "185",
+                                             "prompt":  "Cô Klein nói cô ấy dự định làm gì?",
+                                             "options":  [
+                                                             "(A) Đi du lịch đến Mexico",
+                                                             "(B) Đi ăn tại nhà hàng Bernal\u0027s",
+                                                             "(C) Tham gia thêm nhiều lớp học nấu ăn",
+                                                             "(D) Sưu tầm công thức vào một cuốn sổ tay"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Câu cuối bài đánh giá: \"I\u0027m going to clear my Monday evenings so I can go back again and again!\" (Tôi sẽ sắp xếp trống các tối thứ Hai để quay lại học nữa)."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "186-190",
+                       "part":  "7",
+                       "header":  "Câu 186–190: Bài báo, Lịch trình \u0026 E-mail (Triple Passage) — Hội nghị ICVA tại Berlin",
+                       "passage":  [
+                                       "Tài liệu 1: Bài báo — Bổ nhiệm Trưởng khoa mới tại Viện Mắt Callard",
+                                       "Ngày 17/1, Viện Mắt Callard thông báo Bác sĩ Jennifer Robbins đã nhận chức vụ trưởng khoa (dean), có hiệu lực ngay lập tức. Bà lấy bằng y khoa tại Trường Y Labato, hoàn thành chương trình nội trú sau tiến sĩ tại Trung tâm Y tế Petersen, và từng sáng lập phòng khám nhãn khoa tại Bệnh viện Morseville.",
+                                       "Ngày 17/4, Tiến sĩ Robbins sẽ có mặt tại Berlin để nhận Huy chương Kramer vì Thành tựu Y khoa Xuất sắc tại hội nghị thường niên của Trung tâm Quốc tế vì Sự tiến bộ Nhãn khoa (ICVA).",
+                                       "Tài liệu 2: Lịch trình Ngày 1 Hội nghị ICVA (Thứ Hai, 17/4 — Berlin)",
+                                       "8:00–10:00 A.M.: Ăn sáng (Maiwald Lounge) | 10:00–11:00 A.M.: Chào mừng \u0026 Bài phát biểu chính (Jahn Conference Hall) | 11:15 A.M.–1:15 P.M.: Phiên 1: Công nghệ mới | 1:30–3:30 P.M.: Hội thảo nhóm ăn trưa (Edwards Room) | 3:45–5:45 P.M.: Phiên 2: Chăm sóc mắt chất lượng | 7:30–9:00 P.M.: Tiệc tối (Regal Ballroom) | 9:00–9:30 P.M.: Tráng miệng \u0026 Lễ trao giải (Regal Ballroom).",
+                                       "Tài liệu 3: E-mail từ Paulina Raskin (Chủ tịch ICVA) gửi Tiến sĩ Dae-Ho Sohn (22/4)",
+                                       "Bà Raskin cảm ơn Tiến sĩ Sohn đã phát biểu tại hội nghị ICVA ở Berlin tuần trước, nhấn mạnh rằng điểm nhấn của hội nghị chính là bài phát biểu chính (keynote address) của ông về những tiến bộ gần đây trong kỹ thuật phẫu thuật mắt, đồng thời trân trọng sự đóng góp của ông với tư cách thành viên Hội đồng Quản trị ICVA."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "186",
+                                             "prompt":  "Điều gì được chỉ ra về Tiến sĩ Robbins trong bài báo?",
+                                             "options":  [
+                                                             "(A) Bà ấy đang bắt đầu một công việc mới.",
+                                                             "(B) Bà ấy sở hữu một ngôi nhà ở York.",
+                                                             "(C) Bà ấy chuyên thiết kế kính mắt.",
+                                                             "(D) Bà ấy từng giảng dạy các lớp học ở Berlin."
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Bài báo đưa tin bà vừa nhận chức vụ trưởng khoa (dean) tại Viện Mắt Callard, có hiệu lực ngay lập tức."
+                                         },
+                                         {
+                                             "num":  "187",
+                                             "prompt":  "Tiến sĩ Robbins đã hoàn thành chương trình nội trú sau tiến sĩ ở đâu?",
+                                             "options":  [
+                                                             "(A) Tại Viện Mắt Callard",
+                                                             "(B) Tại Trường Y Labato",
+                                                             "(C) Tại Trung tâm Y tế Petersen",
+                                                             "(D) Tại Bệnh viện Morseville"
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Đoạn 2 nêu rõ: \"completed a postdoctoral residency at Petersen Medical Center\"."
+                                         },
+                                         {
+                                             "num":  "188",
+                                             "prompt":  "Tiến sĩ Robbins nhiều khả năng đã nhận Huy chương Kramer ở đâu?",
+                                             "options":  [
+                                                             "(A) Tại Maiwald Lounge",
+                                                             "(B) Tại Jahn Conference Hall",
+                                                             "(C) Tại Edwards Room",
+                                                             "(D) Tại Regal Ballroom"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Bài báo nói bà nhận giải vào ngày 17/4 tại hội nghị ICVA; theo lịch trình ngày 17/4, Lễ trao giải (awards ceremony) diễn ra lúc 9:00–9:30 P.M. tại Regal Ballroom."
+                                         },
+                                         {
+                                             "num":  "189",
+                                             "prompt":  "Tại sao bà Raskin gửi e-mail cho Tiến sĩ Sohn?",
+                                             "options":  [
+                                                             "(A) Để mời ông tham gia hội đồng quản trị của ICVA",
+                                                             "(B) Để mời ông phát biểu tại một hội nghị",
+                                                             "(C) Để yêu cầu thông tin về kỹ thuật phẫu thuật của ông",
+                                                             "(D) Để bày tỏ lòng biết ơn vì sự tham gia của ông tại một sự kiện"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Bà viết: \"I just wanted to thank you again for speaking at the ICVA conference in Berlin last week.\""
+                                         },
+                                         {
+                                             "num":  "190",
+                                             "prompt":  "Tiến sĩ Sohn nhiều khả năng đã có bài phát biểu vào lúc nào trong ngày 17 tháng 4?",
+                                             "options":  [
+                                                             "(A) Lúc 8:00 sáng",
+                                                             "(B) Lúc 10:00 sáng",
+                                                             "(C) Lúc 11:15 sáng",
+                                                             "(D) Lúc 3:45 chiều"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "E-mail khen ngợi bài phát biểu chính (keynote address) của ông; theo lịch trình ngày 17/4, mục \"Welcome and keynote address\" diễn ra lúc 10:00–11:00 A.M."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "191-195",
+                       "part":  "7",
+                       "header":  "Câu 191–195: Trang web \u0026 Hai E-mail (Triple Passage) — Ký gửi xe đạp tại Freewheel Oasis",
+                       "passage":  [
+                                       "Tài liệu 1: Trang web freewheeloasis.com/trade-in-and-consignment",
+                                       "Freewheel Oasis có 2 chương trình giúp bán xe đạp dễ hơn: Đổi cũ lấy mới (trade-in) và Ký gửi (consignment). Khách gửi e-mail đến programs@freewheeloasis.com để đặt lịch hẹn (mở cửa Thứ Hai – Thứ Bảy, 9:00 A.M. – 5:00 P.M.) và sẽ nhận phản hồi từ quản lý dịch vụ khách hàng (customer service manager).",
+                                       "Tại buổi hẹn, kỹ thuật viên kiểm tra tình trạng xe và nhân viên bán hàng định giá. Với ký gửi, công ty bán xe theo mức giá thỏa thuận và giữ lại phí dịch vụ 15% khi xe bán được, phần còn lại chuyển cho khách.",
+                                       "Tài liệu 2: E-mail từ Nicola Johnson (2/11)",
+                                       "Nicola có chiếc xe đạp leo núi mua được 6 năm (chỉ dùng 3 năm đầu), tự bán không thành công nên muốn đặt lịch hẹn ký gửi. Cô sắp chuyển sang Kuwait làm việc và sẽ rời đi vào ngày 30/11, nên hỏi liệu xe có bán kịp trước lúc đó không và nếu không thì cô nhận tiền bán xe bằng cách nào.",
+                                       "Tài liệu 3: E-mail phản hồi từ Peter Moran (2/11)",
+                                       "Peter Moran xếp lịch hẹn cho Nicola vào thứ Sáu, 4/11 lúc 3:00 chiều. Ông giải thích chính sách ký gửi: khi xe bán xong, tiền nợ khách hàng bắt buộc phải chuyển vào tài khoản ngân hàng của người đó; ngoài ra Freewheel Oasis không thể cam kết bán được xe trước một ngày cụ thể do chủ xe yêu cầu."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "191",
+                                             "prompt":  "Theo trang web, điều gì được gợi ý về Freewheel Oasis?",
+                                             "options":  [
+                                                             "(A) Cửa hàng đang có đợt giảm giá xe đạp cũ.",
+                                                             "(B) Cửa hàng thực hiện kiểm tra đối với một số xe đạp nhất định.",
+                                                             "(C) Cửa hàng gần đây ngày càng được ưa chuộng.",
+                                                             "(D) Cửa hàng mở cửa hằng ngày."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Trang web nêu khi khách mang xe đến hẹn đổi/ký gửi, kỹ thuật viên sẽ đánh giá tình trạng xe (\"a technician will assess the condition of your bicycle\")."
+                                         },
+                                         {
+                                             "num":  "192",
+                                             "prompt":  "Cô Johnson chỉ ra điều gì trong e-mail của mình?",
+                                             "options":  [
+                                                             "(A) Cô ấy thường xuyên đi công tác nước ngoài.",
+                                                             "(B) Cô ấy đã có chiếc xe đạp từ sáu năm trước.",
+                                                             "(C) Cô ấy muốn đặt lịch hẹn vào ngày 30 tháng 11.",
+                                                             "(D) Cô ấy đã tự sửa chữa chiếc xe đạp."
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Cô viết: \"I have a mountain bicycle that is now six years old\" (xe đạp của tôi hiện đã 6 năm tuổi)."
+                                         },
+                                         {
+                                             "num":  "193",
+                                             "prompt":  "Có thể kết luận gì về cô Johnson?",
+                                             "options":  [
+                                                             "(A) Cô ấy hiện đang làm việc tại Kuwait.",
+                                                             "(B) Cô ấy từng giao dịch với Freewheel Oasis trước đây.",
+                                                             "(C) Cô ấy đồng ý để Freewheel Oasis thu phí dịch vụ.",
+                                                             "(D) Cô ấy dự định mua một chiếc xe đạp từ Freewheel Oasis."
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Trang web ghi rõ hình thức ký gửi sẽ thu phí dịch vụ 15%; cô Johnson chọn ký gửi thay vì đổi xe mới nên đương nhiên chấp nhận mức phí này."
+                                         },
+                                         {
+                                             "num":  "194",
+                                             "prompt":  "Một mục đích trong e-mail của ông Moran là gì?",
+                                             "options":  [
+                                                             "(A) Hỏi thêm thông tin về một yêu cầu dịch vụ",
+                                                             "(B) Yêu cầu dời lại một lịch hẹn",
+                                                             "(C) Cho biết ngày hoàn thành một dịch vụ",
+                                                             "(D) Nêu rõ một quy định của công ty"
+                                                         ],
+                                             "answer":  "D",
+                                             "explanation":  "Đoạn 2 trong e-mail của ông Moran giải thích chính sách/quy định ký gửi (\"Our consignment policy stipulates...\") về việc chuyển tiền qua ngân hàng và không cam kết ngày bán."
+                                         },
+                                         {
+                                             "num":  "195",
+                                             "prompt":  "Ông Moran nhiều khả năng là ai?",
+                                             "options":  [
+                                                             "(A) Quản lý dịch vụ khách hàng",
+                                                             "(B) Kế toán ngân hàng",
+                                                             "(C) Nhân viên bán hàng",
+                                                             "(D) Kỹ thuật viên sửa chữa xe đạp"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "Trang web nêu khách hàng gửi e-mail đến programs@freewheeloasis.com sẽ nhận được phản hồi từ quản lý dịch vụ khách hàng (customer service manager) — và ông Moran chính là người trả lời e-mail đó."
+                                         }
+                                     ]
+                   },
+                   {
+                       "id":  "196-200",
+                       "part":  "7",
+                       "header":  "Câu 196–200: Hai E-mail \u0026 Danh sách kiểm tra (Triple Passage) — Hồ sơ nhân viên mới tại Techsolve",
+                       "passage":  [
+                                       "Tài liệu 1: E-mail từ Simon Cady (Phòng Nhân sự Techsolve) gửi Yumiko Kuroda (12/5, 1:30 P.M.)",
+                                       "Ông Cady nhắc cô Kuroda vẫn còn thiếu vài giấy tờ cho hồ sơ nhân sự. Sáng hôm đó tại buổi đào tạo nhân viên mới, công ty đã phát danh sách kiểm tra (checklist) và nay gửi kèm bản scan.",
+                                       "Phòng an ninh cần giấy tờ tùy thân (bản sao bằng lái xe, hộ chiếu hoặc giấy tờ tùy thân chính thức). Công ty cũng cần thông tin tài khoản ngân hàng để chuyển lương. Mục cuối cùng trên danh sách chỉ cần nếu cô tham gia đội bóng mềm (softball) của công ty. Cuối thư, ông mời cô tham dự buổi dã ngoại công ty vào thứ Sáu tuần thứ ba của tháng 5 tại Công viên Briarwood.",
+                                       "Tài liệu 2: Danh sách kiểm tra hồ sơ nhân viên mới (Yumiko Kuroda — Nhập liệu, bắt đầu 15/5)",
+                                       "1. Giấy tờ tùy thân (chưa đánh dấu); 2. Mẫu thông tin cá nhân (đã tích ✓); 3. Mẫu khấu trừ thuế (đã tích ✓); 4. Mẫu thông tin tài khoản ngân hàng (chưa đánh dấu); 5. Mẫu chọn bảo hiểm (đã tích ✓); 6. Giấy miễn trừ trách nhiệm (nếu cần) (chưa đánh dấu).",
+                                       "Tài liệu 3: E-mail phản hồi từ Yumiko Kuroda (12/5, 3:21 P.M.)",
+                                       "Cô cảm ơn ông Cady đã gửi bản sao danh sách nhận được ở buổi định hướng sáng nay. Vì không lái xe nên cô không có bằng lái, nhưng sẽ nộp bản sao trang hộ chiếu. Cô cho biết: \"Tôi chuẩn bị đi tìm/thu thập thông tin cần thiết cho mục thứ tư trên danh sách\" và sẽ mang mọi thứ đến văn phòng vào thứ Hai.",
+                                       "Cô sẽ cân nhắc việc tham gia đội bóng mềm, và rất hào hứng với buổi dã ngoại tại Công viên Briarwood để làm quen đồng nghiệp (hỏi thêm xem nhân viên có mang đồ ăn đến hay có đơn vị phục vụ)."
+                                   ],
+                       "questions":  [
+                                         {
+                                             "num":  "196",
+                                             "prompt":  "Mục đích chính của e-mail đầu tiên là gì?",
+                                             "options":  [
+                                                             "(A) Mời cô Kuroda nhận việc",
+                                                             "(B) Yêu cầu một số giấy tờ hồ sơ",
+                                                             "(C) Mời cô Kuroda đi xem một trận bóng",
+                                                             "(D) Đặt một lịch hẹn"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Ông Cady viết ngay đầu thư: \"We still need a few things for your personnel file\" và đính kèm checklist các giấy tờ cần bổ sung."
+                                         },
+                                         {
+                                             "num":  "197",
+                                             "prompt":  "Sáng ngày 12 tháng 5, cô Kuroda nhiều khả năng đã ở đâu?",
+                                             "options":  [
+                                                             "(A) Tại buổi đào tạo dành cho nhân viên mới",
+                                                             "(B) Tại một buổi phỏng vấn xin việc",
+                                                             "(C) Tại văn phòng an ninh",
+                                                             "(D) Tại buổi họp mặt cựu sinh viên đại học"
+                                                         ],
+                                             "answer":  "A",
+                                             "explanation":  "E-mail ngày 12/5 của ông Cady viết: \"At the training for new hires this morning, we provided you with a checklist...\"."
+                                         },
+                                         {
+                                             "num":  "198",
+                                             "prompt":  "Tại sao cô Kuroda có thể cần nộp mẫu miễn trừ trách nhiệm (release form)?",
+                                             "options":  [
+                                                             "(A) Nếu cô ấy vay một khoản tiền",
+                                                             "(B) Nếu cô ấy chơi trong một đội thể thao",
+                                                             "(C) Nếu cô ấy tham dự một sự kiện xã giao",
+                                                             "(D) Nếu cô ấy được thăng chức"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Mục 6 trên checklist là \"Release of liability form (if required)\"; e-mail giải thích: \"The final item on the list will only be needed if you join the company softball team.\""
+                                         },
+                                         {
+                                             "num":  "199",
+                                             "prompt":  "Cô Kuroda cho biết điều gì về buổi dã ngoại của công ty?",
+                                             "options":  [
+                                                             "(A) Cô ấy không biết buổi dã ngoại diễn ra ở đâu.",
+                                                             "(B) Cô ấy không biết liệu mình có đi được không.",
+                                                             "(C) Cô ấy háo hức được gặp gỡ đồng nghiệp tại đó.",
+                                                             "(D) Cô ấy sẵn lòng đứng ra tổ chức tiệc ăn uống cho buổi đó."
+                                                         ],
+                                             "answer":  "C",
+                                             "explanation":  "Cô viết: \"I... look forward to the opportunity to get to know my coworkers better\" (rất mong chờ cơ hội làm quen đồng nghiệp)."
+                                         },
+                                         {
+                                             "num":  "200",
+                                             "prompt":  "Cô Kuroda nhiều khả năng sẽ làm gì tiếp theo?",
+                                             "options":  [
+                                                             "(A) Ăn trưa cùng đồng nghiệp",
+                                                             "(B) Tìm thông tin chi tiết về tài khoản ngân hàng của mình",
+                                                             "(C) Gửi e-mail một danh sách cho ông Cady",
+                                                             "(D) Hỏi ông Cady về việc xin cấp hộ chiếu"
+                                                         ],
+                                             "answer":  "B",
+                                             "explanation":  "Cô viết: \"I am about to gather the necessary information for the fourth item on the list\" — mà mục thứ 4 trên checklist chính là \"Bank account information form\"."
+                                         }
+                                     ]
+                   }
+               ]
+}
