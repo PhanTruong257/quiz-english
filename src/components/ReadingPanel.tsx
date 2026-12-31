@@ -10,6 +10,7 @@ import {
   EyeOff,
   FileText,
   FolderOpen,
+  Languages,
   XCircle,
 } from "lucide-react";
 
@@ -17,6 +18,8 @@ type PartFilter = "ALL" | "5" | "6" | "7";
 
 interface ReadingQuestion {
   num: string;
+  promptEn?: string;
+  optionsEn?: string[];
   prompt: string;
   options: string[];
   answer: string;
@@ -27,6 +30,7 @@ interface ReadingBlock {
   id: string;
   part: "5" | "6" | "7";
   header: string;
+  passageEn?: string[];
   passage: string[];
   questions: ReadingQuestion[];
 }
@@ -66,6 +70,7 @@ export default function ReadingPanel() {
   const [pdfType, setPdfType] = useState<"reading" | "reading_vi">("reading");
   const [localPdfUrl, setLocalPdfUrl] = useState<string>("");
 
+  const [showVi, setShowVi] = useState<boolean>(false);
   const [showAnswers, setShowAnswers] = useState<boolean>(false);
   const [revealedMap, setRevealedMap] = useState<Record<string, boolean>>({});
   const [selectedMap, setSelectedMap] = useState<Record<string, string>>({});
@@ -85,6 +90,7 @@ export default function ReadingPanel() {
         if (json?.blocks?.length) {
           setCurrentId(json.blocks[0].id);
         }
+        setShowVi(false);
         setShowAnswers(false);
         setRevealedMap({});
         setSelectedMap({});
@@ -114,6 +120,7 @@ export default function ReadingPanel() {
 
   const handleSelectBlock = (id: string) => {
     setCurrentId(id);
+    setShowVi(false);
     setShowAnswers(false);
     setRevealedMap({});
     setSelectedMap({});
@@ -168,7 +175,11 @@ export default function ReadingPanel() {
   };
 
   const currentIdx = filteredBlocks.findIndex((b) => b.id === (currentBlock?.id ?? currentId));
-  const hasPassage = Boolean(currentBlock && currentBlock.passage.length > 0);
+  const enPassageLines = currentBlock?.passageEn ?? [];
+  const viPassageLines = currentBlock?.passage ?? [];
+  const hasPassage = Boolean(
+    currentBlock && (enPassageLines.length > 0 || viPassageLines.length > 0)
+  );
 
   return (
     <div className="w-full max-w-[1600px] mx-auto p-3 sm:p-5 flex flex-col gap-3 sm:gap-4 lg:h-[calc(100vh-1rem)]">
@@ -231,7 +242,7 @@ export default function ReadingPanel() {
             </div>
           </div>
 
-          {/* Right: Tabs + Prev/Next + Show Answers */}
+          {/* Right: Tabs + Dịch TV + Hiện đáp án + Prev/Next */}
           <div className="flex flex-wrap items-center gap-1.5">
             <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl">
               <button
@@ -261,19 +272,37 @@ export default function ReadingPanel() {
             </div>
 
             {panelTab === "reading" ? (
-              <button
-                type="button"
-                onClick={() => setShowAnswers((v) => !v)}
-                className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
-                  showAnswers
-                    ? "bg-emerald-600 text-white border-emerald-600"
-                    : "bg-amber-50 text-amber-700 border-amber-300 hover:bg-amber-100"
-                }`}
-                title="Phím tắt: O"
-              >
-                {showAnswers ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
-                {showAnswers ? "Ẩn đáp án" : "Hiện đáp án"}
-              </button>
+              <>
+                <button
+                  type="button"
+                  onClick={() => setShowVi((v) => !v)}
+                  className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition ${
+                    showVi
+                      ? "bg-indigo-50 text-indigo-700 border-indigo-200"
+                      : "bg-white text-slate-600 border-slate-200 hover:bg-slate-100"
+                  }`}
+                >
+                  <Languages className="w-3.5 h-3.5" />
+                  Dịch TV: {showVi ? "Bật" : "Tắt"}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setShowAnswers((v) => !v)}
+                  className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
+                    showAnswers
+                      ? "bg-emerald-600 text-white border-emerald-600"
+                      : "bg-amber-50 text-amber-700 border-amber-300 hover:bg-amber-100"
+                  }`}
+                  title="Phím tắt: O"
+                >
+                  {showAnswers ? (
+                    <EyeOff className="w-3.5 h-3.5" />
+                  ) : (
+                    <Eye className="w-3.5 h-3.5" />
+                  )}
+                  {showAnswers ? "Ẩn đáp án" : "Hiện đáp án"}
+                </button>
+              </>
             ) : (
               <>
                 <button
@@ -380,7 +409,7 @@ export default function ReadingPanel() {
             hasPassage ? "grid-cols-1 lg:grid-cols-12" : "grid-cols-1"
           }`}
         >
-          {/* Left: Passage / Document (Only for Part 6 & Part 7) */}
+          {/* Left: Passage / Document (English first, optional Vietnamese translation) */}
           {hasPassage && (
             <div className="lg:col-span-6 bg-white rounded-2xl border border-slate-200 shadow-sm flex flex-col min-h-0 overflow-hidden">
               <div className="px-4 py-3 border-b border-slate-100 bg-slate-50 flex items-center justify-between gap-2 shrink-0">
@@ -388,18 +417,52 @@ export default function ReadingPanel() {
                   {currentBlock.header}
                 </span>
                 <span className="text-[11px] font-semibold text-slate-500 shrink-0">
-                  Đoạn văn / Tài liệu
+                  {enPassageLines.length > 0 ? "English Passage" : "Bản dịch TV"}
                 </span>
               </div>
               <div
                 ref={passageScrollRef}
                 className="flex-1 overflow-y-auto p-4 sm:p-5 space-y-3 lg:max-h-none max-h-[45vh]"
               >
-                {currentBlock.passage.map((line, i) => (
-                  <p key={i} className="text-sm sm:text-[15px] text-slate-800 leading-relaxed whitespace-pre-line">
-                    {maskPart6Blank(line, showAnswers, revealedMap)}
-                  </p>
-                ))}
+                {enPassageLines.length > 0 ? (
+                  <div className="space-y-2.5">
+                    {enPassageLines.map((line, i) => (
+                      <p
+                        key={i}
+                        className="text-sm sm:text-[15px] text-slate-900 leading-relaxed whitespace-pre-line"
+                      >
+                        {line}
+                      </p>
+                    ))}
+                  </div>
+                ) : (
+                  <div className="space-y-2.5">
+                    {viPassageLines.map((line, i) => (
+                      <p
+                        key={i}
+                        className="text-sm sm:text-[15px] text-slate-800 leading-relaxed whitespace-pre-line"
+                      >
+                        {maskPart6Blank(line, showAnswers, revealedMap)}
+                      </p>
+                    ))}
+                  </div>
+                )}
+
+                {showVi && enPassageLines.length > 0 && viPassageLines.length > 0 && (
+                  <div className="mt-4 pt-4 border-t border-slate-200 space-y-2.5 bg-indigo-50/40 -mx-4 sm:-mx-5 px-4 sm:px-5 pb-2">
+                    <div className="text-xs font-bold uppercase tracking-wider text-indigo-700">
+                      Bản dịch tiếng Việt
+                    </div>
+                    {viPassageLines.map((line, i) => (
+                      <p
+                        key={i}
+                        className="text-sm text-slate-700 leading-relaxed whitespace-pre-line"
+                      >
+                        {maskPart6Blank(line, showAnswers, revealedMap)}
+                      </p>
+                    ))}
+                  </div>
+                )}
               </div>
             </div>
           )}
@@ -412,7 +475,7 @@ export default function ReadingPanel() {
           >
             <div className="px-4 py-3 border-b border-slate-100 bg-slate-50 flex flex-wrap items-center justify-between gap-2 shrink-0">
               <span className="text-xs sm:text-sm font-bold text-slate-800">
-                {hasPassage ? "Câu hỏi & Đáp án" : currentBlock.header}
+                {hasPassage ? "Questions & Answers" : currentBlock.header}
               </span>
               {showAnswers ? (
                 <div className="flex flex-wrap gap-1">
@@ -437,18 +500,28 @@ export default function ReadingPanel() {
                 const chosen = selectedMap[q.num];
                 const isRevealed = showAnswers || Boolean(revealedMap[q.num]);
 
+                const hasEnQ = Boolean(q.promptEn || (q.optionsEn && q.optionsEn.length > 0));
+                const displayPrompt = q.promptEn || q.prompt;
+                const displayOptions =
+                  q.optionsEn && q.optionsEn.length > 0 ? q.optionsEn : q.options;
+
                 return (
                   <div
                     key={q.num}
                     className="rounded-xl border border-slate-200 bg-slate-50/40 p-3.5 sm:p-4 space-y-2.5"
                   >
                     <div className="flex items-start justify-between gap-2">
-                      <p className="text-sm font-semibold text-slate-900 leading-relaxed">
-                        <span className="inline-block px-1.5 py-0.5 mr-1.5 rounded bg-indigo-100 text-indigo-700 text-xs font-bold">
-                          {q.num}
-                        </span>
-                        {q.prompt}
-                      </p>
+                      <div className="space-y-1">
+                        <p className="text-sm font-semibold text-slate-900 leading-relaxed">
+                          <span className="inline-block px-1.5 py-0.5 mr-1.5 rounded bg-indigo-100 text-indigo-700 text-xs font-bold">
+                            {q.num}
+                          </span>
+                          {displayPrompt}
+                        </p>
+                        {showVi && hasEnQ && q.prompt && q.prompt !== displayPrompt && (
+                          <p className="text-xs text-slate-600 pl-1">{q.prompt}</p>
+                        )}
+                      </div>
                       {!showAnswers && (
                         <button
                           type="button"
@@ -466,10 +539,11 @@ export default function ReadingPanel() {
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-                      {q.options.map((opt, idx) => {
+                      {displayOptions.map((opt, idx) => {
                         const letter = getOptionLetter(opt, idx);
                         const isCorrect = letter === q.answer;
                         const isChosen = chosen === letter;
+                        const viOpt = q.options[idx];
 
                         let cls =
                           "border-slate-200 bg-white text-slate-700 hover:bg-indigo-50/60 hover:border-indigo-200";
@@ -495,7 +569,18 @@ export default function ReadingPanel() {
                             }
                             className={`px-3 py-2 rounded-lg border text-left text-xs sm:text-sm transition flex items-center justify-between gap-2 ${cls}`}
                           >
-                            <span>{opt}</span>
+                            <div>
+                              <div>{opt}</div>
+                              {showVi &&
+                                q.optionsEn &&
+                                q.optionsEn.length > 0 &&
+                                viOpt &&
+                                viOpt !== opt && (
+                                  <div className="text-[11px] text-slate-500 font-normal mt-0.5">
+                                    {viOpt}
+                                  </div>
+                                )}
+                            </div>
                             {isRevealed && isCorrect && (
                               <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                             )}

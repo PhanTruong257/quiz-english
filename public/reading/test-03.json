@@ -5,12 +5,22 @@
                        "id":  "101-105",
                        "part":  "5",
                        "header":  "Câu 101–105 — Hoàn thành câu (Part 5)",
+                       "passageEn":  {
+
+                                     },
                        "passage":  [
 
                                    ],
                        "questions":  [
                                          {
                                              "num":  "101",
+                                             "promptEn":  "Despite — youth, Ms. Cho is already quite popular on social media,",
+                                             "optionsEn":  [
+                                                               "(A) she",
+                                                               "(B) her",
+                                                               "(C) hers",
+                                                               "(D) herself"
+                                                           ],
                                              "prompt":  "Mặc dù còn trẻ (tuổi trẻ của cô ấy), cô Cho đã khá nổi tiếng trên mạng xã hội.",
                                              "options":  [
                                                              "(A) she (cô ấy - đại từ chủ ngữ)",
@@ -23,6 +33,13 @@
                                          },
                                          {
                                              "num":  "102",
+                                             "promptEn":  "Most Of the materials distributed at last month\u0027s accounting conference are now online.",
+                                             "optionsEn":  [
+                                                               "(A) available",
+                                                               "(B) intended",
+                                                               "(C) comparable",
+                                                               "(D) decisive"
+                                                           ],
                                              "prompt":  "Hầu hết các tài liệu được phát tại hội nghị kế toán tháng trước hiện đã có sẵn trực tuyến.",
                                              "options":  [
                                                              "(A) available (có sẵn)",
@@ -35,6 +52,13 @@
                                          },
                                          {
                                              "num":  "103",
+                                             "promptEn":  "A full-scale — will be conducted by the accounting department.",
+                                             "optionsEn":  [
+                                                               "(A) reviewer",
+                                                               "(B) review",
+                                                               "(C) reviewed",
+                                                               "(D) reviews"
+                                                           ],
                                              "prompt":  "Một cuộc rà soát/đánh giá toàn diện sẽ được tiến hành bởi phòng kế toán.",
                                              "options":  [
                                                              "(A) reviewer (người đánh giá)",
@@ -47,6 +71,13 @@
                                          },
                                          {
                                              "num":  "104",
+                                             "promptEn":  "Poshy Shoes vice president Lucille Jeris has been to president of the Company.",
+                                             "optionsEn":  [
+                                                               "(A) provided",
+                                                               "(B) decorated",
+                                                               "(C) promoted",
+                                                               "(D) responded"
+                                                           ],
                                              "prompt":  "Phó chủ tịch của Poshy Shoes, bà Lucille Jeris, đã được thăng chức lên làm chủ tịch công ty.",
                                              "options":  [
                                                              "(A) provided (được cung cấp)",
@@ -59,6 +90,13 @@
                                          },
                                          {
                                              "num":  "105",
+                                             "promptEn":  "The report found that employees who take regular breaks are more than those who take no breaks.",
+                                             "optionsEn":  [
+                                                               "(A) production",
+                                                               "(B) productively",
+                                                               "(C) productivity",
+                                                               "(D) productive"
+                                                           ],
                                              "prompt":  "Báo cáo nhận thấy những nhân viên nghỉ giải lao đều đặn làm việc năng suất hơn những người không nghỉ.",
                                              "options":  [
                                                              "(A) production (sự sản xuất)",
@@ -75,12 +113,22 @@
                        "id":  "106-110",
                        "part":  "5",
                        "header":  "Câu 106–110 — Hoàn thành câu (Part 5)",
+                       "passageEn":  {
+
+                                     },
                        "passage":  [
 
                                    ],
                        "questions":  [
                                          {
                                              "num":  "106",
+                                             "promptEn":  "Customers Of Twins Photocopiers are encouraged to contact a if their machines need repairs.",
+                                             "optionsEn":  [
+                                                               "(A) replacement",
+                                                               "(B) technician",
+                                                               "(C) renewal",
+                                                               "(D) structure"
+                                                           ],
                                              "prompt":  "Khách hàng của Twins Photocopiers được khuyến khích liên hệ với kỹ thuật viên nếu máy cần sửa chữa.",
                                              "options":  [
                                                              "(A) replacement (sự thay thế)",
@@ -93,6 +141,13 @@
                                          },
                                          {
                                              "num":  "107",
+                                             "promptEn":  "The heavy traffic on the way to the airport caused Ms. Ikeda to miss her flight.",
+                                             "optionsEn":  [
+                                                               "(A) nearly",
+                                                               "(B) near",
+                                                               "(C) nears",
+                                                               "(D) nearness"
+                                                           ],
                                              "prompt":  "Tình trạng kẹt xe nghiêm trọng trên đường ra sân bay suýt chút nữa đã khiến cô Ikeda lỡ chuyến bay.",
                                              "options":  [
                                                              "(A) nearly (suýt nữa, gần như)",
@@ -105,6 +160,13 @@
                                          },
                                          {
                                              "num":  "108",
+                                             "promptEn":  "A news source suggested that the merger take place next year.",
+                                             "optionsEn":  [
+                                                               "(A) originally",
+                                                               "(B) probably",
+                                                               "(C) regularly",
+                                                               "(D) thoughtfully"
+                                                           ],
                                              "prompt":  "Một nguồn tin cho biết vụ sáp nhập có lẽ sẽ diễn ra vào năm tới.",
                                              "options":  [
                                                              "(A) originally (ban đầu)",
@@ -117,6 +179,8 @@
                                          },
                                          {
                                              "num":  "109",
+                                             "promptEn":  "The Seaborne Inn has — beautiful guest rooms that can be tx)0ked on a monthly",
+                                             "optionsEn":  "(A) various",
                                              "prompt":  "Nhà nghỉ Seaborne Inn có nhiều phòng khách đẹp khác nhau có thể đặt theo tháng.",
                                              "options":  [
                                                              "(A) various (nhiều, đa dạng)",
@@ -129,6 +193,10 @@
                                          },
                                          {
                                              "num":  "110",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Cửa hàng bán lẻ của Ahearn Accessories nằm tại giao lộ đại lộ Gordon và phố Hutch.",
                                              "options":  [
                                                              "(A) until (cho đến khi)",
@@ -145,12 +213,29 @@
                        "id":  "111-115",
                        "part":  "5",
                        "header":  "Câu 111–115 — Hoàn thành câu (Part 5)",
+                       "passageEn":  {
+
+                                     },
                        "passage":  [
 
                                    ],
                        "questions":  [
                                          {
                                              "num":  "111",
+                                             "promptEn":  "",
+                                             "optionsEn":  [
+                                                               "(B) among",
+                                                               "(C) throughout",
+                                                               "(D) itself Ahearn Accessories\u0027 retail shop is located — Gordon Avenue and Hutch Street.",
+                                                               "(A) until",
+                                                               "(B) against",
+                                                               "(C) at",
+                                                               "(D) aside from A maÜity of the city\u0027s residents rated its transportation app as",
+                                                               "(A) acceptability",
+                                                               "(B) acceptable",
+                                                               "(C) acceptance",
+                                                               "(D) accepting"
+                                                           ],
                                              "prompt":  "Đa số cư dân thành phố đánh giá ứng dụng giao thông của thành phố là ở mức chấp nhận được.",
                                              "options":  [
                                                              "(A) acceptability (tính chấp nhận được - N)",
@@ -163,6 +248,13 @@
                                          },
                                          {
                                              "num":  "112",
+                                             "promptEn":  "Dr. Cheung — Silk Valley Hospital at next weekends medical fair.",
+                                             "optionsEn":  [
+                                                               "(A) represent",
+                                                               "(B) did represent",
+                                                               "(C) is representing",
+                                                               "(D) had represented"
+                                                           ],
                                              "prompt":  "Bác sĩ Cheung sẽ đại diện cho Bệnh viện Silk Valley tại hội chợ y tế vào cuối tuần tới.",
                                              "options":  [
                                                              "(A) represent (đại diện - nguyên thể)",
@@ -175,6 +267,13 @@
                                          },
                                          {
                                              "num":  "113",
+                                             "promptEn":  "Frankie\u0027s Boutique had a financially — quarter after taking measures to reduce",
+                                             "optionsEn":  [
+                                                               "(A) plain",
+                                                               "(B) profitable",
+                                                               "(C) full",
+                                                               "(D) additional"
+                                                           ],
                                              "prompt":  "Cửa hàng Frankie\u0027s Boutique đã có một quý sinh lời về mặt tài chính sau khi áp dụng các biện pháp cắt giảm chi phí.",
                                              "options":  [
                                                              "(A) plain (đơn giản/rõ ràng)",
@@ -187,6 +286,33 @@
                                          },
                                          {
                                              "num":  "114",
+                                             "promptEn":  "Because it submitted the lowest bid. Deb s Gifting has been chosen as the — Of this year\u0027s holiday cards.",
+                                             "optionsEn":  [
+                                                               "(A) supply",
+                                                               "(B) supplier",
+                                                               "(C) supplies",
+                                                               "(D) supplying the meeting are listed in the appendix.",
+                                                               "(A) who",
+                                                               "(B) they",
+                                                               "(C) when",
+                                                               "(D) some . Our app is — designed to provide data-driven to investment professionals.",
+                                                               "(A) specify",
+                                                               "(B) specific",
+                                                               "(C) specificity",
+                                                               "(D)  . The results Of the study suggest that more people — with night driving than previously believed.",
+                                                               "(A) struggles",
+                                                               "(B) struggling",
+                                                               "(C) to struggle",
+                                                               "(D) struggle Each department has been asked to develop an action plan in — to the budget cuts announced last week.",
+                                                               "(A) resWTe",
+                                                               "(B) effect",
+                                                               "(C) apology",
+                                                               "(D) confirmation Our popular online training materials have — been shown to improve job seekers\u0027 skills.",
+                                                               "(A) consistently",
+                                                               "(B) emotionally",
+                                                               "(C) spaciously",
+                                                               "(D) randomly GO næ NEXT PAGE TEST 3 81"
+                                                           ],
                                              "prompt":  "Vì đã nộp mức giá thầu thấp nhất, Deb\u0027s Gifting được chọn làm nhà cung cấp thiệp lễ hội năm nay.",
                                              "options":  [
                                                              "(A) supply (nguồn cung/cung cấp)",
@@ -199,6 +325,10 @@
                                          },
                                          {
                                              "num":  "115",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Viện Whitetail là tổ chức duy nhất theo dõi quần thể hươu tại các khu vực ngoại ô đang mở rộng nhanh chóng.",
                                              "options":  [
                                                              "(A) leadership (sự lãnh đạo)",
@@ -215,12 +345,19 @@
                        "id":  "116-120",
                        "part":  "5",
                        "header":  "Câu 116–120 — Hoàn thành câu (Part 5)",
+                       "passageEn":  {
+
+                                     },
                        "passage":  [
 
                                    ],
                        "questions":  [
                                          {
                                              "num":  "116",
+                                             "promptEn":  "117 118",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Các thành viên ủy ban đã tham dự cuộc họp được liệt kê trong phần phụ lục.",
                                              "options":  [
                                                              "(A) who (người mà - đại từ quan hệ)",
@@ -233,6 +370,10 @@
                                          },
                                          {
                                              "num":  "117",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Ứng dụng mới của chúng tôi được thiết kế chuyên biệt để cung cấp thông tin phân tích dựa trên dữ liệu cho các chuyên gia đầu tư.",
                                              "options":  [
                                                              "(A) specify (chỉ rõ - V)",
@@ -245,6 +386,10 @@
                                          },
                                          {
                                              "num":  "118",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Kết quả nghiên cứu cho thấy có nhiều người gặp khó khăn với việc lái xe ban đêm hơn so với nhận định trước đây.",
                                              "options":  [
                                                              "(A) struggles (số ít)",
@@ -257,6 +402,10 @@
                                          },
                                          {
                                              "num":  "119",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Mỗi phòng ban đã được yêu cầu xây dựng kế hoạch hành động nhằm ứng phó với đợt cắt giảm ngân sách được công bố tuần trước.",
                                              "options":  [
                                                              "(A) response (sự phản hồi/ứng phó)",
@@ -269,6 +418,13 @@
                                          },
                                          {
                                              "num":  "120",
+                                             "promptEn":  "The Whitetail Institute is the only — that tracks deer populations in rapidly expanding suburban areas.",
+                                             "optionsEn":  [
+                                                               "(A) leadership",
+                                                               "(B) ",
+                                                               "(C) official",
+                                                               "(D) organization The committee members"
+                                                           ],
                                              "prompt":  "Các tài liệu đào tạo trực tuyến phổ biến của chúng tôi đã liên tục được chứng minh là giúp cải thiện kỹ năng của người tìm việc.",
                                              "options":  [
                                                              "(A) consistently (một cách nhất quán/liên tục)",
@@ -285,12 +441,22 @@
                        "id":  "121-125",
                        "part":  "5",
                        "header":  "Câu 121–125 — Hoàn thành câu (Part 5)",
+                       "passageEn":  {
+
+                                     },
                        "passage":  [
 
                                    ],
                        "questions":  [
                                          {
                                              "num":  "121",
+                                             "promptEn":  "Ms. Yamada, director of the Midlands Chamber of Commerce, was recently appointed to the State trade commission.",
+                                             "optionsEn":  [
+                                                               "(A) formed",
+                                                               "(B) former",
+                                                               "(C) formalize",
+                                                               "(D) formality"
+                                                           ],
                                              "prompt":  "Bà Yamada, cựu giám đốc Phòng Thương mại Midlands, gần đây đã được bổ nhiệm vào ủy ban thương mại bang.",
                                              "options":  [
                                                              "(A) formed (được thành lập)",
@@ -303,6 +469,13 @@
                                          },
                                          {
                                              "num":  "122",
+                                             "promptEn":  "The software uses computer memory efficiently, allowing users to open — five files simultaneously.",
+                                             "optionsEn":  [
+                                                               "(A) far from",
+                                                               "(B) as for",
+                                                               "(C) up to",
+                                                               "(D) out Of"
+                                                           ],
                                              "prompt":  "Phần mềm sử dụng bộ nhớ máy tính hiệu quả, cho phép người dùng mở tối đa năm tệp cùng một lúc.",
                                              "options":  [
                                                              "(A) far from (khác xa)",
@@ -315,6 +488,13 @@
                                          },
                                          {
                                              "num":  "123",
+                                             "promptEn":  "A monthly newsletter is an excellent way to your group\u0027s activities and events.",
+                                             "optionsEn":  [
+                                                               "(A) realize",
+                                                               "(B) propose",
+                                                               "(C) Observe",
+                                                               "(D) promote"
+                                                           ],
                                              "prompt":  "Bản tin hằng tháng là một cách tuyệt vời để quảng bá các hoạt động và sự kiện của nhóm bạn.",
                                              "options":  [
                                                              "(A) realize (nhận ra)",
@@ -327,6 +507,13 @@
                                          },
                                          {
                                              "num":  "124",
+                                             "promptEn":  "the hotel does not have a restaurant On site, there are many dining options nearby.",
+                                             "optionsEn":  [
+                                                               "(A) While",
+                                                               "(B) Such as",
+                                                               "(C) Unless",
+                                                               "(D) Without"
+                                                           ],
                                              "prompt":  "Mặc dù khách sạn không có nhà hàng ngay trong khuôn viên, nhưng có rất nhiều lựa chọn ăn uống ở gần đó.",
                                              "options":  [
                                                              "(A) While (Mặc dù / Trong khi)",
@@ -339,6 +526,13 @@
                                          },
                                          {
                                              "num":  "125",
+                                             "promptEn":  "a slight decline in revenue from the previous quarter. Blakely Components is moving forward with its expansion plan.",
+                                             "optionsEn":  [
+                                                               "(A) Aside",
+                                                               "(B) Despite",
+                                                               "(C) Becoming",
+                                                               "(D) Often"
+                                                           ],
                                              "prompt":  "Mặc dù doanh thu giảm nhẹ so với quý trước, Blakely Components vẫn tiếp tục triển khai kế hoạch mở rộng.",
                                              "options":  [
                                                              "(A) Aside (Ngoài ra - thiếu \u0027from\u0027)",
@@ -355,12 +549,22 @@
                        "id":  "126-130",
                        "part":  "5",
                        "header":  "Câu 126–130 — Hoàn thành câu (Part 5)",
+                       "passageEn":  {
+
+                                     },
                        "passage":  [
 
                                    ],
                        "questions":  [
                                          {
                                              "num":  "126",
+                                             "promptEn":  "Abelia Dairy Company has undergone several changes in leadership - the past ten years.",
+                                             "optionsEn":  [
+                                                               "(A) over",
+                                                               "(B) into",
+                                                               "(C) since",
+                                                               "(D) beside"
+                                                           ],
                                              "prompt":  "Công ty Abelia Dairy đã trải qua nhiều thay đổi về ban lãnh đạo trong suốt mười năm qua.",
                                              "options":  [
                                                              "(A) over (trong suốt)",
@@ -373,6 +577,13 @@
                                          },
                                          {
                                              "num":  "127",
+                                             "promptEn":  "Opal Citys Community Theater is holding for its spring production during the first week of December.",
+                                             "optionsEn":  [
+                                                               "(A) to audition",
+                                                               "(B) auditioned",
+                                                               "(C) auditions",
+                                                               "(D) audition"
+                                                           ],
                                              "prompt":  "Nhà hát Cộng đồng Opal City đang tổ chức các buổi thử vai cho vở diễn mùa xuân vào tuần đầu tiên của tháng Mười Hai.",
                                              "options":  [
                                                              "(A) to audition (để thử vai)",
@@ -385,6 +596,13 @@
                                          },
                                          {
                                              "num":  "128",
+                                             "promptEn":  "Mr. Kane said he packed so this morning that he forgot to bring a suit and tie for tomorrow\u0027s dinner.",
+                                             "optionsEn":  [
+                                                               "(A) enormously",
+                                                               "(B) briefly",
+                                                               "(C) hastily",
+                                                               "(D) mysteriously"
+                                                           ],
                                              "prompt":  "Ông Kane nói rằng sáng nay ông đã thu dọn hành lý vội vã đến mức quên mang theo bộ vest và cà vạt cho bữa tối ngày mai.",
                                              "options":  [
                                                              "(A) enormously (vô cùng)",
@@ -397,6 +615,13 @@
                                          },
                                          {
                                              "num":  "129",
+                                             "promptEn":  "Long before the training program began, Ms. Morris the schedule to allow her team to attend.",
+                                             "optionsEn":  [
+                                                               "(A) was revised",
+                                                               "(B) is revising",
+                                                               "(C) had revised",
+                                                               "(D) has to revise"
+                                                           ],
                                              "prompt":  "Từ rất lâu trước khi chương trình đào tạo bắt đầu, bà Morris đã điều chỉnh lại lịch trình để nhóm của bà có thể tham dự.",
                                              "options":  [
                                                              "(A) was revised (đã được sửa - bị động)",
@@ -409,6 +634,12 @@
                                          },
                                          {
                                              "num":  "130",
+                                             "promptEn":  "Mr. Swan will return to the planning meeting the interns have arrived,",
+                                             "optionsEn":  [
+                                                               "(A) once (3) unlike",
+                                                               "(C) whereas",
+                                                               "(D) regarding"
+                                                           ],
                                              "prompt":  "Ông Swan sẽ quay lại cuộc họp lập kế hoạch ngay khi các thực tập sinh đã đến nơi.",
                                              "options":  [
                                                              "(A) once (ngay khi)",
@@ -425,6 +656,18 @@
                        "id":  "131-134",
                        "part":  "6",
                        "header":  "Đoạn văn 1 (Câu 131–134): Quảng cáo ngân hàng Avanti",
+                       "passageEn":  [
+                                         "Questions 131-134 refer to the following bank advertisement.",
+                                         "Take advantage of double rewards for a limited time!",
+                                         "Stretch your holiday season\u0027s shopping spree into January, and we will reward you with $4 cash",
+                                         "back on every of $50 or more. Additionally, cashback rewards will be — deposited into a",
+                                         "132.",
+                                         "separate Avanti savings account and earn a 3% annual interest rate. Enroll in our double-rewards",
+                                         "program on Avanti\u0027s mobile or desktop app. — , stop by an Avanti branch for assistance.",
+                                         "133.",
+                                         "— . On February 1, cashback rewards will return to $2 per $50 transaction.",
+                                         "134."
+                                     ],
                        "passage":  [
                                        "Bản dịch tóm tắt nội dung (Tiếng Việt):",
                                        "Tiêu đề: Tận hưởng ưu đãi hoàn tiền gấp đôi trong thời gian có hạn!",
@@ -434,6 +677,10 @@
                        "questions":  [
                                          {
                                              "num":  "131",
+                                             "promptEn":  "\u002732.",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Chọn từ thích hợp điền vào chỗ trống (131): \u0027on every ------- of $50 or more\u0027",
                                              "options":  [
                                                              "(A) purchase (giao dịch mua)",
@@ -446,6 +693,10 @@
                                          },
                                          {
                                              "num":  "132",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Chọn từ thích hợp điền vào chỗ trống (132): \u0027will be ------- deposited\u0027",
                                              "options":  [
                                                              "(A) automate (tự động hóa - V)",
@@ -458,6 +709,16 @@
                                          },
                                          {
                                              "num":  "133",
+                                             "promptEn":  "",
+                                             "optionsEn":  [
+                                                               "(A) purchase",
+                                                               "(B) purchaser",
+                                                               "(C) purchased",
+                                                               "(D) purchasing",
+                                                               "(A) automate",
+                                                               "(B) automatic",
+                                                               "(C) automation"
+                                                           ],
                                              "prompt":  "Chọn từ nối thích hợp cho chỗ trống (133).",
                                              "options":  [
                                                              "(A) Alternatively (Hoặc cách khác)",
@@ -470,6 +731,18 @@
                                          },
                                          {
                                              "num":  "134",
+                                             "promptEn":  "",
+                                             "optionsEn":  [
+                                                               "(A) The use Of double rewards is a practice in the banking industry.",
+                                                               "(B) Don\u0027t wait—the double-rewards promotion ends on January 31.",
+                                                               "(C) Please make sure to check your credit card balance weekly.",
+                                                               "(D) Thank you for providing feedback on your recent transaction.",
+                                                               "(D) automatically",
+                                                               "(A) Alternatively",
+                                                               "(B) Likewise",
+                                                               "(C) Nevertheless",
+                                                               "(D) Frequently GO ON ro THE NEXT PAGE TEST 3 83"
+                                                           ],
                                              "prompt":  "Chọn câu phù hợp nhất điền vào chỗ trống (134).",
                                              "options":  [
                                                              "(A) Việc áp dụng hoàn tiền gấp đôi là thông lệ phổ biến trong ngành ngân hàng.",
@@ -486,6 +759,27 @@
                        "id":  "135-138",
                        "part":  "6",
                        "header":  "Đoạn văn 2 (Câu 135–138): E-mail nội bộ Công ty Croce",
+                       "passageEn":  [
+                                         "Questions 135-138 refer to the following e-mail.",
+                                         "To: Shipping Team",
+                                         "From: Martina West",
+                                         "Date: February 21",
+                                         "Subject: Exciting news",
+                                         "Dear Team,",
+                                         "I am excited to share the news that Winnie Liu, our longtime team captain, will be moving on.",
+                                         "Fortunately, she will not be leaving the company. , Winnie will serve as our new regional",
+                                         "135.",
+                                         "distribution manager. We are thrilled about her .",
+                                         "136.",
+                                         "We would like to show our appreciation for everything Winnie has done for our department,",
+                                         "especially for our team. We will be hosting a party for Winnie in the break room at 3:00 P.M. on",
+                                         "February 28, her — day with us. , We look forward to seeing you there.",
+                                         "137.",
+                                         "Best,",
+                                         "Martina West",
+                                         "Shipping Manager",
+                                         "Croce Company"
+                                     ],
                        "passage":  [
                                        "Bản dịch tóm tắt nội dung (Tiếng Việt):",
                                        "Người nhận: Nhóm Vận chuyển | Người gửi: Martina West (Quản lý Vận chuyển, Croce Company) | Ngày: 21/2 | Chủ đề: Tin vui",
@@ -495,6 +789,13 @@
                        "questions":  [
                                          {
                                              "num":  "135",
+                                             "promptEn":  "",
+                                             "optionsEn":  [
+                                                               "(A) Originally",
+                                                               "(B) Instead",
+                                                               "(C) Regardless",
+                                                               "(D) Moreover"
+                                                           ],
                                              "prompt":  "Chọn từ nối thích hợp cho chỗ trống (135).",
                                              "options":  [
                                                              "(A) Originally (Ban đầu)",
@@ -507,6 +808,13 @@
                                          },
                                          {
                                              "num":  "136",
+                                             "promptEn":  "",
+                                             "optionsEn":  [
+                                                               "(A) availability",
+                                                               "(B) promotion",
+                                                               "(C) cooperation",
+                                                               "(D) generosity"
+                                                           ],
                                              "prompt":  "Chọn danh từ thích hợp điền vào chỗ trống (136): \u0027thrilled about her -------\u0027",
                                              "options":  [
                                                              "(A) availability (sự sẵn sàng/có mặt)",
@@ -519,6 +827,13 @@
                                          },
                                          {
                                              "num":  "137",
+                                             "promptEn":  "",
+                                             "optionsEn":  [
+                                                               "(A) final",
+                                                               "(B) finalize",
+                                                               "(C) finalized",
+                                                               "(D) finally"
+                                                           ],
                                              "prompt":  "Chọn từ thích hợp điền vào chỗ trống (137): \u0027her ------- day with us\u0027",
                                              "options":  [
                                                              "(A) final (cuối cùng - Adj)",
@@ -531,6 +846,13 @@
                                          },
                                          {
                                              "num":  "138",
+                                             "promptEn":  "",
+                                             "optionsEn":  [
+                                                               "(A) Our day will start at 8:00 A.M., as usual.",
+                                                               "(B) She was the best candidate for the job.",
+                                                               "(C) Please join us for coffee and cake.",
+                                                               "(D) The break room is currently closed for maintenance."
+                                                           ],
                                              "prompt":  "Chọn câu phù hợp nhất điền vào chỗ trống (138).",
                                              "options":  [
                                                              "(A) Ngày làm việc của chúng ta sẽ bắt đầu lúc 8:00 sáng như thường lệ.",
@@ -547,6 +869,20 @@
                        "id":  "139-142",
                        "part":  "6",
                        "header":  "Đoạn văn 3 (Câu 139–142): Bài blog về gọi vốn khởi nghiệp",
+                       "passageEn":  [
+                                         "Questions 139-142 refer to the following blog post.",
+                                         "How to Pitch Your Start-up to a Potential Investor",
+                                         "When planning a presentation for potential investors, do not keep them in suspense,",
+                                         ". This has the added benefit of grabbing investors\u0027 attention. Your company\u0027s young,",
+                                         "139.",
+                                         "dynamic team may be its greatest asset. On the other hand, if your team has years of valuable",
+                                         "experience together and this is — to the product or service you Offer, mention that early as",
+                                         "140.",
+                                         "well. Finally, if — sets your company apart is its unique vision, make it your leading statement,",
+                                         "If you can convince your audience that your company\u0027s product or service is destined for success,",
+                                         "you will likely acquire the — you seek.",
+                                         "142."
+                                     ],
                        "passage":  [
                                        "Bản dịch tóm tắt nội dung (Tiếng Việt):",
                                        "Tiêu đề: Cách thuyết trình công ty khởi nghiệp trước nhà đầu tư tiềm năng",
@@ -556,6 +892,13 @@
                        "questions":  [
                                          {
                                              "num":  "139",
+                                             "promptEn":  "",
+                                             "optionsEn":  [
+                                                               "(A) Investors Often expect a share Of Ownership.",
+                                                               "(B) Reveal your company\u0027s greatest strength from the outset.",
+                                                               "(C) Make sure to cite any sources you quote during your presentation.",
+                                                               "(D) An infusion of cash is often necessary for growth"
+                                                           ],
                                              "prompt":  "Chọn câu phù hợp nhất điền vào chỗ trống (139).",
                                              "options":  [
                                                              "(A) Nhà đầu tư thường kỳ vọng được chia cổ phần sở hữu.",
@@ -568,6 +911,14 @@
                                          },
                                          {
                                              "num":  "140",
+                                             "promptEn":  "",
+                                             "optionsEn":  [
+                                                               "(A) capable",
+                                                               "(B) progressive",
+                                                               "(C) first",
+                                                               "(D) relevant",
+                                                               "(A) it"
+                                                           ],
                                              "prompt":  "Chọn tính từ thích hợp điền vào chỗ trống (140): \u0027this is ------- to the product\u0027",
                                              "options":  [
                                                              "(A) capable (có khả năng)",
@@ -580,6 +931,12 @@
                                          },
                                          {
                                              "num":  "141",
+                                             "promptEn":  "",
+                                             "optionsEn":  [
+                                                               "(B) that",
+                                                               "(C) what",
+                                                               "(D) anything"
+                                                           ],
                                              "prompt":  "Chọn từ thích hợp điền vào chỗ trống (141): \u0027if ------- sets your company apart is...\u0027",
                                              "options":  [
                                                              "(A) it",
@@ -592,6 +949,13 @@
                                          },
                                          {
                                              "num":  "142",
+                                             "promptEn":  "",
+                                             "optionsEn":  [
+                                                               "(A) funding",
+                                                               "(B) property",
+                                                               "(C) materials",
+                                                               "(D) awards TEST 3 85"
+                                                           ],
                                              "prompt":  "Chọn danh từ thích hợp điền vào chỗ trống (142): \u0027acquire the ------- you seek\u0027",
                                              "options":  [
                                                              "(A) funding (nguồn vốn/tài trợ)",
@@ -608,6 +972,28 @@
                        "id":  "143-146",
                        "part":  "6",
                        "header":  "Đoạn văn 4 (Câu 143–146): E-mail nâng cấp cổng thông tin lương",
+                       "passageEn":  [
+                                         "Questions 143-146 refer to the following e-mail.",
+                                         "To: Botswana Mining Staff",
+                                         "From: Phildah Ramogapi, Human Resources Director",
+                                         "Date: 4 April",
+                                         "Subject: payroll portal upgrade",
+                                         "Good morning,",
+                                         "Botswana Mining\u0027s online payroll portal will be unavailable between 8 and 12 April to allow for a",
+                                         "software upgrade, Please refrain from accessing the — over these five days.",
+                                         "143.",
+                                         "The updated site users to perform advanced operations, including setting up and managing",
+                                         "144.",
+                                         "direct deposit preferences and accessing tax documents. It will also feature a live-chat function so",
+                                         "that users can directly contact a human resources team member when needed,",
+                                         "145.",
+                                         "If you need to access your payroll and benefits details — the period mentioned above, please",
+                                         "146.",
+                                         "send an e-mail to hr@botswanamining.co.bw or visit Our Office in room 107 Of the Ujirna Tower.",
+                                         "Regards,",
+                                         "Phildah Ramogapi",
+                                         "Human Resources Director"
+                                     ],
                        "passage":  [
                                        "Bản dịch tóm tắt nội dung (Tiếng Việt):",
                                        "Người nhận: Nhân viên Botswana Mining | Người gửi: Phildah Ramogapi (Giám đốc Nhân sự) | Ngày: 4/4 | Chủ đề: Nâng cấp cổng thông tin bảng lương",
@@ -618,6 +1004,10 @@
                        "questions":  [
                                          {
                                              "num":  "143",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Chọn danh từ thích hợp điền vào chỗ trống (143): \u0027refrain from accessing the -------\u0027",
                                              "options":  [
                                                              "(A) course (khóa học)",
@@ -630,6 +1020,15 @@
                                          },
                                          {
                                              "num":  "144",
+                                             "promptEn":  "86",
+                                             "optionsEn":  [
+                                                               "(A) course (8) system",
+                                                               "(C) account",
+                                                               "(D) plan",
+                                                               "(A) enabled (8) enabling",
+                                                               "(C) will enable",
+                                                               "(D) would have enabled"
+                                                           ],
                                              "prompt":  "Chọn dạng động từ thích hợp điền vào chỗ trống (144): \u0027The updated site ------- users to perform...\u0027",
                                              "options":  [
                                                              "(A) enabled (quá khứ)",
@@ -642,6 +1041,10 @@
                                          },
                                          {
                                              "num":  "145",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Chọn câu phù hợp nhất điền vào chỗ trống (145).",
                                              "options":  [
                                                              "(A) Buổi tụ họp này sẽ thúc đẩy sự đổi mới trong nhân viên.",
@@ -654,6 +1057,17 @@
                                          },
                                          {
                                              "num":  "146",
+                                             "promptEn":  "",
+                                             "optionsEn":  [
+                                                               "(A) This gathering will promote innovation among our employees.",
+                                                               "(B) Our shareholders will be pleased with this new product.",
+                                                               "(C) Productivity reductions will likely occur next month.",
+                                                               "(D) This function will optimize the services offered by the department.",
+                                                               "(A) apart from",
+                                                               "(B) along with",
+                                                               "(C) during",
+                                                               "(D) toward"
+                                                           ],
                                              "prompt":  "Chọn giới từ thích hợp điền vào chỗ trống (146): \u0027------- the period mentioned above\u0027",
                                              "options":  [
                                                              "(A) apart from (ngoài ra)",
@@ -670,6 +1084,18 @@
                        "id":  "147-148",
                        "part":  "7",
                        "header":  "Câu 147–148: Quảng cáo dịch vụ ô tô Sumner Auto Supply",
+                       "passageEn":  [
+                                         "Questions 147-148 refer to the following advertisement.",
+                                         "Sumner Auto Supply",
+                                         "Service Special",
+                                         "S29.95",
+                                         "Service includes:",
+                                         "• Conventional oil change",
+                                         "• premium Oil filter change",
+                                         "Complimentary car inspection",
+                                         "This offer is valid only at our Smithville and Parkertown locations through",
+                                         "August 31. Customers must present this coupon at the time of service. Limit one"
+                                     ],
                        "passage":  [
                                        "Quảng cáo — Gói dịch vụ đặc biệt Sumner Auto Supply ($29.95)",
                                        "Gói dịch vụ bao gồm: thay dầu thông thường, thay lọc dầu cao cấp, và kiểm tra xe miễn phí.",
@@ -678,6 +1104,13 @@
                        "questions":  [
                                          {
                                              "num":  "147",
+                                             "promptEn":  "customer. What service is NOT included with the",
+                                             "optionsEn":  [
+                                                               "(A) An oil change",
+                                                               "(B) A filter change",
+                                                               "(C) A car inspection",
+                                                               "(D) A car wash"
+                                                           ],
                                              "prompt":  "Dịch vụ nào KHÔNG được bao gồm trong gói ưu đãi đặc biệt?",
                                              "options":  [
                                                              "(A) Thay dầu",
@@ -690,6 +1123,13 @@
                                          },
                                          {
                                              "num":  "148",
+                                             "promptEn":  "What is about the coupon?",
+                                             "optionsEn":  [
+                                                               "(A) It can be used at all Sumner Auto Supply locations.",
+                                                               "(B) It is available only to first-time customers.",
+                                                               "(C) It must be used before the end of August.",
+                                                               "(D) It can be used multiple times. TEST 3 87"
+                                                           ],
                                              "prompt":  "Điều gì được nêu về phiếu giảm giá (coupon)?",
                                              "options":  [
                                                              "(A) Có thể sử dụng tại tất cả các chi nhánh Sumner Auto Supply.",
@@ -706,6 +1146,25 @@
                        "id":  "149-150",
                        "part":  "7",
                        "header":  "Câu 149–150: Bài báo — Melbury Daily News Briefs",
+                       "passageEn":  [
+                                         "Questions 149-150 refer to the following article.",
+                                         "Melbury Daily News Briefs",
+                                         "(2 February—Commuters are relieved that",
+                                         "the River Avenue Railway Station is finally",
+                                         "going to be renovated. The 100-year-old",
+                                         "station is one of the busiest in the city, and it",
+                                         "is in desperate need Of repair.",
+                                         "At its 31 January meeting, the city council",
+                                         "gave final approval to renovation plans",
+                                         "submitted by the municipal engineering",
+                                         "department. including a new entrance and",
+                                         "roof. Also planned are murals for the station\u0027s",
+                                         "interior walls. Local artists have been",
+                                         "commissioned to submit proposals in March.",
+                                         "Work will begin in two weeks and take",
+                                         "approximately eight months to complete. -Ihe",
+                                         "station Will remain open throughout."
+                                     ],
                        "passage":  [
                                        "Bài báo (Ngày 2 tháng Hai): Cải tạo Ga đường sắt River Avenue",
                                        "Người đi lại hằng ngày cảm thấy nhẹ nhõm khi Ga đường sắt River Avenue cuối cùng cũng sắp được cải tạo. Nhà ga 100 năm tuổi này là một trong những ga đông đúc nhất thành phố và đang rất cần được sửa chữa.",
@@ -715,6 +1174,13 @@
                        "questions":  [
                                          {
                                              "num":  "149",
+                                             "promptEn":  "What is the main purpose Of the article?",
+                                             "optionsEn":  [
+                                                               "(A) TO report on the closure Of a railway station",
+                                                               "(B) To publicize the start Of a renovation project",
+                                                               "(C) To describe the significance of a historic building",
+                                                               "(D) To emphasize the important role of local artists"
+                                                           ],
                                              "prompt":  "Mục đích chính của bài báo là gì?",
                                              "options":  [
                                                              "(A) Đưa tin về việc đóng cửa một nhà ga đường sắt",
@@ -727,6 +1193,13 @@
                                          },
                                          {
                                              "num":  "150",
+                                             "promptEn":  "According to the article, what will happen in March?",
+                                             "optionsEn":  [
+                                                               "(A) Service on a new railway line will begin.",
+                                                               "(B) A railway station\u0027s roof will be replaced.",
+                                                               "(C) The city council will vote on a parking plan for River Avenue.",
+                                                               "(D) Artists will deliver wall decoration ideas."
+                                                           ],
                                              "prompt":  "Theo bài báo, điều gì sẽ diễn ra vào tháng Ba?",
                                              "options":  [
                                                              "(A) Dịch vụ trên một tuyến đường sắt mới sẽ bắt đầu.",
@@ -743,6 +1216,47 @@
                        "id":  "151-152",
                        "part":  "7",
                        "header":  "Câu 151–152: E-mail — Bảo tàng Nghệ thuật Oregon",
+                       "passageEn":  [
+                                         "Questions 151-152 refer to the following e-mail.",
+                                         "From",
+                                         "Date:",
+                                         "Subject:",
+                                         "*E-mail*",
+                                         "Tom Sanchez",
+                                         "Jun Osman \u003c-osman @ore onarlmuseum_o \u003e",
+                                         "Se tember 19",
+                                         "New museum Win o enin",
+                                         "Dear Mr. Sanchez:",
+                                         "Your presence is requested at the official opening Of the Oregon Art Museum\u0027s Prosner",
+                                         "Wing. The ceremony will be held On November 3 at 6:00 PIM. Appetizers and drinks Will",
+                                         "be served. Our first featured artist, Taro Mifune, will be on hand to mingle with the",
+                                         "crowd and discuss his exhibit, Oregonian Reflections.",
+                                         "This private celebration is limited to invaluable museum members like you. You may",
+                                         "bring one guest to the event. TO ensure we have an accurate count Of attendees, please",
+                                         "151",
+                                         "respond no later than October 20.",
+                                         "• Sincerely,",
+                                         "Jun Osman",
+                                         "Director, Oregon Art Museum",
+                                         ". What is the purpose of the e-mail?",
+                                         "(A) To request that Mr. Sanchez pay for a",
+                                         "painting",
+                                         "(B) To recruit a celebrity to act as master Of",
+                                         "ceremonies",
+                                         "(C) To invite Mr. Sanchez to an event",
+                                         "(D) To announce the opening of a new",
+                                         "museum",
+                                         "152. What is indicated about Mr. Sanchez?",
+                                         "(A) He will cater an event at a museum.",
+                                         "(a) He is employed at the Oregon Art",
+                                         "Museum.",
+                                         "(C) He displays his art throughout Oregon.",
+                                         "(D) He has a membership at an art",
+                                         "museum.",
+                                         "GO ON ro THE NEXT PAGE",
+                                         "89",
+                                         "TEST 3"
+                                     ],
                        "passage":  [
                                        "E-mail: Từ Jun Osman (Giám đốc Bảo tàng Nghệ thuật Oregon) gửi Tom Sanchez (19/9)",
                                        "Chủ đề: Khai trương khu trưng bày mới của bảo tàng.",
@@ -752,6 +1266,10 @@
                        "questions":  [
                                          {
                                              "num":  "151",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Mục đích của e-mail là gì?",
                                              "options":  [
                                                              "(A) Yêu cầu ông Sanchez trả tiền cho một bức tranh",
@@ -764,6 +1282,10 @@
                                          },
                                          {
                                              "num":  "152",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Điều gì được chỉ ra về ông Sanchez?",
                                              "options":  [
                                                              "(A) Ông sẽ cung cấp dịch vụ ăn uống cho một sự kiện tại bảo tàng.",
@@ -780,6 +1302,31 @@
                        "id":  "153-154",
                        "part":  "7",
                        "header":  "Câu 153–154: Chuỗi tin nhắn văn bản — Avani Mehta \u0026 Ed Beiger",
+                       "passageEn":  [
+                                         "Questions 153-154 refer to the following text-message chain.",
+                                         "Avani Mehta (8:57 A.M.)",
+                                         "Hi, Ed. I\u0027m on the bus on my way to the warehouse.",
+                                         "- Remember that mobile app I told you about—the one for",
+                                         "- finding available storage locations? I\u0027m using it now, and I",
+                                         "think I\u0027ve found something for us at IO Maple Street.",
+                                         "Ed Beiger (8:59 A.M.)",
+                                         "Great. Are you sure it\u0027s not just an event space?",
+                                         "Avani Mehta (9:01 A.M.)",
+                                         "The description says it\u0027s ideal for retailers needing Storage",
+                                         "space, and it offers temporary rental terms.",
+                                         "Ed Beiger (9:02 A.M.)",
+                                         "1 That could work. Let\u0027s check Out the particulars together",
+                                         "later today after we complete our inventory work.",
+                                         "Avani Mehta (9:04 A.M.)",
+                                         "Sure. Our van is already loaded with our overstocked",
+                                         "items. You could drive it over. If the location turns out to",
+                                         "be a good fit, we can use the app to book the space and",
+                                         "unload the van right there and then.",
+                                         "Ed Beiger (9:05 A.M.)",
+                                         "That\u0027s exactly what I was thinking.",
+                                         "Avani Mehta (9:06 A.M.)",
+                                         "Wonderful. See you soon."
+                                     ],
                        "passage":  [
                                        "Tin nhắn giữa Avani Mehta và Ed Beiger (8:57 – 9:06 sáng)",
                                        "Avani (8:57): Chào Ed. Tôi đang trên xe buýt đến nhà kho. Nhớ ứng dụng di động tìm kho chứa trống mà tôi từng kể không? Tôi đang dùng nó và thấy một chỗ ở số 10 Maple Street.",
@@ -793,6 +1340,13 @@
                        "questions":  [
                                          {
                                              "num":  "153",
+                                             "promptEn":  "What are the writers mainly discussing?",
+                                             "optionsEn":  [
+                                                               "(A) Renting a temporary space",
+                                                               "(B) Hiring seasonal workers",
+                                                               "(C) Planning a sales event",
+                                                               "(D) Developing a mobile phone app"
+                                                           ],
                                              "prompt":  "Hai người viết tin nhắn chủ yếu đang thảo luận về vấn đề gì?",
                                              "options":  [
                                                              "(A) Thuê một không gian tạm thời",
@@ -805,6 +1359,13 @@
                                          },
                                          {
                                              "num":  "154",
+                                             "promptEn":  "At 9:05 A.M.. what does Mr. Beiger most likely mean when he writes, •That\u0027s exactly what I was thinking\u0027?",
+                                             "optionsEn":  [
+                                                               "(A) He will be at a warehouse by the time Ms. Mehta arrives.",
+                                                               "(B) He will load a van with overstocked",
+                                                               "(C) He is willing to drive a van to a location.",
+                                                               "(D) He will download a mobile phone app."
+                                                           ],
                                              "prompt":  "Lúc 9:05 sáng, ông Beiger nhiều khả năng có ý gì khi viết \u0027That\u0027s exactly what I was thinking\u0027?",
                                              "options":  [
                                                              "(A) Ông sẽ có mặt tại nhà kho trước khi cô Mehta đến.",
@@ -821,6 +1382,32 @@
                        "id":  "155-157",
                        "part":  "7",
                        "header":  "Câu 155–157: Trang web — Dannla Brothers",
+                       "passageEn":  [
+                                         "Questions 155-157 refer to the following Web page.",
+                                         "https://wrw.dannlabrothers.com/about",
+                                         "Home",
+                                         "About Us",
+                                         "Products",
+                                         "Testimonials",
+                                         "Dannla Brothers can help you make the most of your screen time.",
+                                         "Computers are an important part of our lives, and laptops in particular have",
+                                         "become the default type of computer in the workplace. They enable users to work",
+                                         "not only from home or the office but virtually anywhere. NO matter where you",
+                                         "choose to work, Dannla Brothers has products to maximize your productivity in",
+                                         "front of the screen. We manufacture ergonomic laptop stands, comfortable chairs,",
+                                         "and adjustable standing desks, among Other products.",
+                                         "Because you use our products all day every business day, we constantly strive to",
+                                         "improve their design. Built to last, every item we sell is backed by a ten-year",
+                                         "guarantee on construction and finish. We invite you to visit our Testimonials page",
+                                         "to review independent assessments Of our products by noted business and",
+                                         "technology publications.",
+                                         "TO view our offerings and their features, visit our Products page. Note that we Offer",
+                                         "free standard shipping on all orders over S150. Expedited delivery is available for",
+                                         "an extra fee. If you represent a business organization seeking to provide ergonomic",
+                                         "solutions to your entire staff. we can offer a substantial volume discount. TO receive",
+                                         "a tree price quote for a bulk order. please e-mail us at info@dannlabrothers.com.",
+                                         "We will respond to your inquiry within 24 hours."
+                                     ],
                        "passage":  [
                                        "Trang web Giới thiệu (About Us) — https://www.dannlabrothers.com/about",
                                        "Tiêu đề: Dannla Brothers có thể giúp bạn tận dụng tối đa thời gian trước màn hình.",
@@ -831,6 +1418,13 @@
                        "questions":  [
                                          {
                                              "num":  "155",
+                                             "promptEn":  "What kind Of business is Dannla Brothers?",
+                                             "optionsEn":  [
+                                                               "(A) A maker of computer fumiture",
+                                                               "(B) A provider of Internet service",
+                                                               "(C) A seller of used computer equipment",
+                                                               "(D) A distributor of computer components"
+                                                           ],
                                              "prompt":  "Dannla Brothers là loại hình doanh nghiệp nào?",
                                              "options":  [
                                                              "(A) Nhà sản xuất nội thất máy tính",
@@ -843,6 +1437,13 @@
                                          },
                                          {
                                              "num":  "156",
+                                             "promptEn":  "What are vßitors to the Web page encouraged to do?",
+                                             "optionsEn":  [
+                                                               "(A) Purchase an extended warranty",
+                                                               "(B) Submit photos of their workspace",
+                                                               "(C) Attend technology seminars",
+                                                               "(D) Read product reviews"
+                                                           ],
                                              "prompt":  "Khách truy cập trang web được khuyến khích làm gì?",
                                              "options":  [
                                                              "(A) Mua gói bảo hành mở rộng",
@@ -855,6 +1456,13 @@
                                          },
                                          {
                                              "num":  "157",
+                                             "promptEn":  "According to the Web page, why should someone send an e-mail?",
+                                             "optionsEn":  [
+                                                               "(A) To schedule a tour Of a facility",
+                                                               "(B) To learn about faster delivery options",
+                                                               "(C) To obtain a price quote for a large order",
+                                                               "(D) To receive product assembly information GO ON ro THE NEXT PAGE TEST3 91"
+                                                           ],
                                              "prompt":  "Theo trang web, tại sao một người nên gửi e-mail?",
                                              "options":  [
                                                              "(A) Để đặt lịch tham quan cơ sở",
@@ -871,6 +1479,30 @@
                        "id":  "158-160",
                        "part":  "7",
                        "header":  "Câu 158–160: Bản ghi nhớ nội bộ (MEMO) — Osmond Microtronics Ltd.",
+                       "passageEn":  [
+                                         "Questions 158-160 refer to the following memo.",
+                                         "MEMO",
+                                         "From:",
+                                         "Date:",
+                                         "All staff",
+                                         "Joan Paulsen, CEO, Osmond Microtronics Ltd.",
+                                         "19 May",
+                                         "Subject: Follow-up",
+                                         "It was a pleasure to see so many of you at our company-wide meeting last",
+                                         "week. Let me congratulate you again on our sales increase as well as the",
+                                         "launch of our newest products, which are already regaining significant",
+                                         "market share from our competitors.",
+                                         "I would like to announce that several executive positions have been filled.",
+                                         "Frank Gruen will be our chief financial officer, Patricia Lesner will serve",
+                                         "as vice president of research and development, Lana Avon will be our",
+                                         "director of marketing, and product designer Lewis Sung will now oversee",
+                                         "his department as director of product design.",
+                                         "One position remains open: director of human resources. Although Marcus",
+                                         "Bromley\u0027s executive assignment was intended to remain unchanged, he",
+                                         "recently decided to retire. We shall miss his analytical skills and bright",
+                                         "sense of humour. Mr. Bromley plans to settle permanently in his native",
+                                         "Pretoria in June. We all wish him a well-deserved happy future."
+                                     ],
                        "passage":  [
                                        "MEMO: Từ Joan Paulsen (CEO, Osmond Microtronics Ltd.) gửi Toàn thể nhân viên (19/5)",
                                        "Chủ đề: Thông tin tiếp nối sau cuộc họp.",
@@ -881,6 +1513,10 @@
                        "questions":  [
                                          {
                                              "num":  "158",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Bà Paulsen đã làm gì tại cuộc họp gần đây?",
                                              "options":  [
                                                              "(A) Thảo luận về việc sáp nhập của một số đối thủ",
@@ -893,6 +1529,17 @@
                                          },
                                          {
                                              "num":  "159",
+                                             "promptEn":  "92 What did Ms. Paulsen do at a recent meeting?",
+                                             "optionsEn":  [
+                                                               "(A) She discussed the merger Of some competitors.",
+                                                               "(B) She shared upcoming plans for marketing new products.",
+                                                               "(C) She congratulated staff on the sales figures.",
+                                                               "(D) She introduced some newly hired executives. Who received a job promotion from within Osmond Microtronics Ltd. ?",
+                                                               "(A) Mr. Gruen",
+                                                               "(B) Ms. Lesner",
+                                                               "(C) Ms. Avon",
+                                                               "(D) Mr. sung"
+                                                           ],
                                              "prompt":  "Ai là người được thăng chức từ nội bộ Osmond Microtronics Ltd.?",
                                              "options":  [
                                                              "(A) Ông Gruen",
@@ -905,6 +1552,13 @@
                                          },
                                          {
                                              "num":  "160",
+                                             "promptEn":  "Why does Ms. Paulsen mention Pretoria?",
+                                             "optionsEn":  [
+                                                               "(A) A colleague is planning to rnove there.",
+                                                               "(B) Osmond Microtronics Ltd. will be relocating there.",
+                                                               "(C) Most competitors are headquartered there.",
+                                                               "(D) The company\u0027s products are now available there."
+                                                           ],
                                              "prompt":  "Tại sao bà Paulsen nhắc đến Pretoria?",
                                              "options":  [
                                                              "(A) Một đồng nghiệp dự định chuyển đến đó.",
@@ -921,6 +1575,31 @@
                        "id":  "161-163",
                        "part":  "7",
                        "header":  "Câu 161–163: E-mail — Delahunt, Greene, and Associates (DGA)",
+                       "passageEn":  [
+                                         "Questions 161-163 refer to the following e-maiL",
+                                         "To:",
+                                         "From:",
+                                         "Date:",
+                                         "Subject:",
+                                         "Hen Able \u003chcn",
+                                         "I Martha McGrath cmmc reene.com\u003e",
+                                         "I December 2",
+                                         "I Your rcsentation",
+                                         "Dear Dr. Able:",
+                                         "— Ill Thank you for leadin a professional development seminar at Delahunt. Greene.",
+                                         "and Asscriates (DGA\u0027 last wee . We appreciate new perspectives, particularly from",
+                                         "individuals who work in academia. Our public relations staff was impressed With your",
+                                         "insights into effective cross-cultural communication. We were particularly intrigued by",
+                                         "your study on the importance of word choice in international communication. — 12",
+                                         "Would you mind providing us with a copy of the article you referenced?",
+                                         "DGA would like to explore additional ways we could partner with you or other researchers",
+                                         "Please suggest a convenient time When I could call you",
+                                         "at the Borman Institute. — 131",
+                                         "to discuss how we can work together in the future. Until then. thanks again for sharing",
+                                         "your time and thoughts with us. — —",
+                                         "All the best,",
+                                         "Martha McGrath. DGA Public Relations Director"
+                                     ],
                        "passage":  [
                                        "E-mail: Từ Martha McGrath (Giám đốc Quan hệ Công chúng DGA) gửi Tiến sĩ Henry Able (2/12)",
                                        "Chủ đề: Bài thuyết trình của ông.",
@@ -930,6 +1609,13 @@
                        "questions":  [
                                          {
                                              "num":  "161",
+                                             "promptEn":  "What is most likely true about Dr. Able?",
+                                             "optionsEn":  [
+                                                               "(A) He does consulting work for govemment agencies.",
+                                                               "(B) He conducts research at an institution.",
+                                                               "(C) He has spoken at DGA on other occasions in the past.",
+                                                               "(D) He has vast experience as a corporate"
+                                                           ],
                                              "prompt":  "Điều gì nhiều khả năng đúng về Tiến sĩ Able?",
                                              "options":  [
                                                              "(A) Ông làm công tác tư vấn cho các cơ quan chính phủ.",
@@ -942,6 +1628,13 @@
                                          },
                                          {
                                              "num":  "162",
+                                             "promptEn":  "What does Ms. McGrath indicate that she would like to do in the future?",
+                                             "optionsEn":  [
+                                                               "(A) Teach at the Borman Institute",
+                                                               "(B) Give a presentation at a sennar",
+                                                               "(C) Offer DL Able a position at DGA",
+                                                               "(D) Collaborate with Dr. Able\u0027s team"
+                                                           ],
                                              "prompt":  "Bà McGrath cho biết bà muốn làm gì trong tương lai?",
                                              "options":  [
                                                              "(A) Giảng dạy tại Viện Borman",
@@ -954,6 +1647,12 @@
                                          },
                                          {
                                              "num":  "163",
+                                             "promptEn":  "In which of the positions marked (11, [21, and [41 does the following sentence best belong? -We would love to read your complete research report",
+                                             "optionsEn":  [
+                                                               "(A) [11",
+                                                               "(B) [21",
+                                                               "(C) [31 GO TO NEXT PAGE TEST 3 93"
+                                                           ],
                                              "prompt":  "Câu \u0027We would love to read your complete research report.\u0027 (Chúng tôi rất muốn đọc toàn bộ báo cáo nghiên cứu của ông) phù hợp nhất ở vị trí nào?",
                                              "options":  [
                                                              "(A) [1]",
@@ -970,6 +1669,24 @@
                        "id":  "164-167",
                        "part":  "7",
                        "header":  "Câu 164–167: Tin tuyển dụng — Neveck Associates",
+                       "passageEn":  [
+                                         "Questions 164-167 refer to the following job posting.",
+                                         "Report Reviewer",
+                                         "Neveck Associates is looking to hire a report reviewer to join our New York regional",
+                                         "team. This is a work-from-home position that involves collaborating with engineers to",
+                                         "review and revise their technical reports. The regular work hours for this full-time",
+                                         "position are Monday through Friday, 9:00 A.M. to 5:00 P.M. Salary is commensurate",
+                                         "with experience. — [11",
+                                         "The job involves editing engineering reports to ensure they meet quality specifications",
+                                         "and comply with industry standards. — [21 The report reviewer will also need to",
+                                         "track edits and discuss feedback patterns with authors at internal weekly meetings.",
+                                         "[3) Strong interpersonal skills and the ability to communicate across company",
+                                         "departments are essential.",
+                                         "— [4] Applicants must have a bachelor\u0027s degree and at least two years of work",
+                                         "experience in a relevant area, Formal training in technical writing would",
+                                         "be a plus. Interested applicants should send a cover letter and résumé to",
+                                         "hiringmanager@neveckassociates.com."
+                                     ],
                        "passage":  [
                                        "Tin tuyển dụng: Nhân viên Rà soát Báo cáo (Report Reviewer) — Neveck Associates",
                                        "Neveck Associates cần tuyển nhân viên rà soát báo cáo gia nhập nhóm khu vực New York. Đây là vị trí làm việc tại nhà (work-from-home), phối hợp với các kỹ sư để xem xét và chỉnh sửa báo cáo kỹ thuật. Giờ làm việc toàn thời gian từ thứ Hai đến thứ Sáu, 9:00 sáng đến 5:00 chiều. Mức lương tương xứng với kinh nghiệm. — [1] —.",
@@ -979,6 +1696,13 @@
                        "questions":  [
                                          {
                                              "num":  "164",
+                                             "promptEn":  "What is indicated about the available position?",
+                                             "optionsEn":  [
+                                                               "(A) It is a remote position.",
+                                                               "(B) It is a managerial role.",
+                                                               "(C) It is a part-time job.",
+                                                               "(D) It is a trainee position."
+                                                           ],
                                              "prompt":  "Điều gì được nêu về vị trí đang tuyển dụng?",
                                              "options":  [
                                                              "(A) Đây là vị trí làm việc từ xa.",
@@ -991,6 +1715,13 @@
                                          },
                                          {
                                              "num":  "165",
+                                             "promptEn":  "What is listed as a job requirement?",
+                                             "optionsEn":  [
+                                                               "(A) A background in engineering",
+                                                               "(B) Three years of editorial experience",
+                                                               "(C) Good communication skills",
+                                                               "(D) Previous experience at Neveck Associates"
+                                                           ],
                                              "prompt":  "Yêu cầu công việc nào được liệt kê?",
                                              "options":  [
                                                              "(A) Nền tảng về kỹ thuật",
@@ -1003,6 +1734,13 @@
                                          },
                                          {
                                              "num":  "166",
+                                             "promptEn":  "What does the job posting NOT mention?",
+                                             "optionsEn":  [
+                                                               "(A) The job responsibilities",
+                                                               "(B) The work schedule",
+                                                               "(C) The starting date",
+                                                               "(D) The education requirements"
+                                                           ],
                                              "prompt":  "Tin tuyển dụng KHÔNG đề cập đến điều gì?",
                                              "options":  [
                                                              "(A) Trách nhiệm công việc",
@@ -1015,6 +1753,11 @@
                                          },
                                          {
                                              "num":  "167",
+                                             "promptEn":  "In which Of the positions marked t 1], (21, [31, and 14] does the following sentence best belong? \"Health insurance and retirement benefits are included.\"",
+                                             "optionsEn":  [
+                                                               "(C) (31",
+                                                               "(D) (41"
+                                                           ],
                                              "prompt":  "Câu \u0027Health insurance and retirement benefits are included.\u0027 (Bao gồm bảo hiểm y tế và phúc lợi hưu trí) phù hợp nhất ở vị trí nào?",
                                              "options":  [
                                                              "(A) [1]",
@@ -1031,6 +1774,26 @@
                        "id":  "168-171",
                        "part":  "7",
                        "header":  "Câu 168–171: Bài báo — Khu vườn mới tại Công viên Raxford",
+                       "passageEn":  [
+                                         "Questions 168-171 refer to the following article.",
+                                         "Ne\u0027-v Garden Corning Soon to",
+                                         "Raxford Park",
+                                         "ELBART CITY (March",
+                                         "community group Friends of Green",
+                                         "Spaces (FGS) is raising funds to build a",
+                                         "new garden in Raxrord Park. The group,",
+                                         "which relies entirely on donations,",
+                                         "collaborates with the city parks",
+                                         "depanment on restoration and",
+                                         "enhancement. It also Offers guided nature",
+                                         "tours and other educational programs.",
+                                         "\u0027The goal of the current project,\" said",
+                                         "FGS director Carol Reynoso. \"is 10 create",
+                                         "an attractive space to draw in more of the",
+                                         "region\u0027s abundant birdlife.\"",
+                                         "Ms. Reynoso, a 25-year member of the",
+                                         "FGS, is a lifelong resident of Elbart City."
+                                     ],
                        "passage":  [
                                        "Bài báo (30/3): New Garden Coming Soon to Raxford Park — Elbart City",
                                        "Nhóm cộng đồng địa phương Friends of Green Spaces (FGS) đang gây quỹ để xây dựng một khu vườn mới tại Công viên Raxford. Nhóm hoạt động hoàn toàn dựa trên tiền quyên góp, hợp tác với sở công viên thành phố trong việc phục hồi và tôn tạo cảnh quan, đồng thời tổ chức các chuyến tham quan thiên nhiên có hướng dẫn viên và các chương trình giáo dục khác.",
@@ -1040,6 +1803,13 @@
                        "questions":  [
                                          {
                                              "num":  "168",
+                                             "promptEn":  "What is mentioned about the FGS?",
+                                             "optionsEn":  [
+                                                               "(A) It was established ten years ago.",
+                                                               "(B) It has discontinued its guided walks.",
+                                                               "(C) It offers nature-related courses.",
+                                                               "(D) It is funded by the city government. Why does the FGS want to build a garden"
+                                                           ],
                                              "prompt":  "Điều gì được đề cập về nhóm FGS?",
                                              "options":  [
                                                              "(A) Nhóm được thành lập cách đây mười năm.",
@@ -1052,6 +1822,13 @@
                                          },
                                          {
                                              "num":  "169",
+                                             "promptEn":  "in Raxford Park?",
+                                             "optionsEn":  [
+                                                               "(A) To display flowers native to the region",
+                                                               "(B) To grow vegetables for school lunches",
+                                                               "(C) To create an outdoor nature laboratory",
+                                                               "(D) To attract a wide variety of birds Who will select the plants for the new"
+                                                           ],
                                              "prompt":  "Tại sao FGS muốn xây dựng một khu vườn ở Công viên Raxford?",
                                              "options":  [
                                                              "(A) Để trưng bày các loài hoa bản địa trong vùng",
@@ -1064,6 +1841,12 @@
                                          },
                                          {
                                              "num":  "170",
+                                             "promptEn":  "garden?",
+                                             "optionsEn":  [
+                                                               "(A) Ms. Reynoso (8) Members of the local community",
+                                                               "(C) IJniversity professors",
+                                                               "(D) Schoolchildren and their teachers She is especially enthusiastic about the project because the city\u0027s elementary school borders the park. This means that the schoolchildlen will be able to enjoy the garden every day. Ms. Reynoso said that enough funds have already been seculVd to enable the FGS to begin garden construction in mid-April. The selection of plants will be made by Elbart University faculty. FGS volunteers will do the planting after parks department crews have laid fresh topsoil on the area designated for the garden. An opening ceremony is planned for May,"
+                                                           ],
                                              "prompt":  "Ai sẽ chọn cây trồng cho khu vườn mới?",
                                              "options":  [
                                                              "(A) Bà Reynoso",
@@ -1076,6 +1859,13 @@
                                          },
                                          {
                                              "num":  "171",
+                                             "promptEn":  "What work will be done by Elbart City employees?",
+                                             "optionsEn":  [
+                                                               "(A) Raising funds",
+                                                               "(B) Organizing an opening ceremony",
+                                                               "(C) Purchasing supplies",
+                                                               "(D) Preparing the ground for planting GO ON ro THE PAGE TEST3 95"
+                                                           ],
                                              "prompt":  "Nhân viên của Thành phố Elbart sẽ thực hiện công việc gì?",
                                              "options":  [
                                                              "(A) Gây quỹ",
@@ -1092,6 +1882,28 @@
                        "id":  "172-175",
                        "part":  "7",
                        "header":  "Câu 172–175: Thảo luận trực tuyến — Chuẩn bị thuyết trình trước Hội đồng quản trị",
+                       "passageEn":  [
+                                         "Questions 172-175 refer to the following online chat discussion.",
+                                         "Eva Parkin (3:00 P.M.] Hi, all. Thanks for meeting to discuss our presentation to the board of",
+                                         "directors next Friday. Well only have a few minutes to make Our case, so we must be",
+                                         "prepared.",
+                                         "Nijad Naifeh (3:01 P.M.] heard there\u0027s a possibility that the board won\u0027t increase our",
+                                         "budget, I thought they believed in aggressive marketing.",
+                                         "Eva Parkin [3:02 P.M.] They do, but they have questions about Our product. They are",
+                                         "concerned about Our recent sales downturn.",
+                                         "Nijad Naifeh (3:03 P.M.I But this has been a trend in the industry as a whole. Sales usually",
+                                         "slow down this time of year.",
+                                         "Eva Parkin (3:04 P.M.I That\u0027s a great point. Could you send me any related data?",
+                                         "Nijad Naifeh (3:05 P.M.I I have the details onscreen right now. Give me a minute.",
+                                         "Eva Parkin (3:06 P.M.I The board will also ask why our proposed marketing budget focuses",
+                                         "on social media rather than newspapers or radio. Lili, can you help with that?",
+                                         "Lili Tuan (3:07 P.M.I Sure. What would you like me to talk about?",
+                                         "Eva Parkin [3:08 P.M.] They wonder whether we have enough experience in this kind of",
+                                         "advertising. Since this was your specialty at your last job, could you talk about possible",
+                                         "strategies we could use here?",
+                                         "Lili Tuan 13:09 P.M.I Yes, no problem. I can list a few at the meeting.",
+                                         "96"
+                                     ],
                        "passage":  [
                                        "Nhóm chat trực tuyến: Eva Parkin, Nijad Naifeh, Lili Tuan (3:00 – 3:09 chiều)",
                                        "Eva (3:00): Chào mọi người. Cảm ơn đã họp để bàn về bài thuyết trình trước hội đồng quản trị vào thứ Sáu tới. Chúng ta chỉ có vài phút để trình bày nên phải chuẩn bị thật kỹ.",
@@ -1106,6 +1918,13 @@
                        "questions":  [
                                          {
                                              "num":  "172",
+                                             "promptEn":  "What does Ms. Parkin want the board of directors to do?",
+                                             "optionsEn":  [
+                                                               "(A) Increase her team\u0027s marketing budget",
+                                                               "(B) Adopt a more aggressive pay scale",
+                                                               "(C) Approve a new organizational structure",
+                                                               "(D) Support a product-development strategy"
+                                                           ],
                                              "prompt":  "Bà Parkin muốn hội đồng quản trị làm gì?",
                                              "options":  [
                                                              "(A) Tăng ngân sách tiếp thị cho nhóm của bà",
@@ -1118,6 +1937,13 @@
                                          },
                                          {
                                              "num":  "173",
+                                             "promptEn":  "What do the writers indicate about their product?",
+                                             "optionsEn":  [
+                                                               "(A) It needs to be updated.",
+                                                               "(B) It is sold only in retail stores.",
+                                                               "(C) It is not as popular as competitors\u0027 products.",
+                                                               "(D) It does not sell well at a certain time Of"
+                                                           ],
                                              "prompt":  "Các nhân vật cho biết điều gì về sản phẩm của họ?",
                                              "options":  [
                                                              "(A) Sản phẩm cần được cập nhật.",
@@ -1130,6 +1956,10 @@
                                          },
                                          {
                                              "num":  "174",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Lúc 3:05 chiều, ông Naifeh ngụ ý điều gì khi viết \u0027I have the details onscreen right now\u0027?",
                                              "options":  [
                                                              "(A) Ông có thể sửa một số lỗi dữ liệu.",
@@ -1142,6 +1972,17 @@
                                          },
                                          {
                                              "num":  "175",
+                                             "promptEn":  "At 3:05 P.M., what does Mr. Naifeh imply when he writes. \"l have the details onscreen right now\"?",
+                                             "optionsEn":  [
+                                                               "(A) He can correct some data errors.",
+                                                               "(B) He can fulfill Ms. Parkin\u0027s request.",
+                                                               "(C) He has been taking thorough notes.",
+                                                               "(D) He will share information on a competitor\u0027s product. What kind of advertising did Ms. Tuan focus on at her previous job?",
+                                                               "(A) Radio",
+                                                               "(B) Television",
+                                                               "(C) Newspaper",
+                                                               "(D) Social media TESTS 97"
+                                                           ],
                                              "prompt":  "Cô Tuan đã tập trung vào loại hình quảng cáo nào ở công việc trước đây?",
                                              "options":  [
                                                              "(A) Radio",
@@ -1158,6 +1999,42 @@
                        "id":  "176-180",
                        "part":  "7",
                        "header":  "Câu 176–180: Trang web \u0026 Đánh giá trực tuyến — Branxley Cycles",
+                       "passageEn":  [
+                                         "Questions 176-180 refer to the following Web page and online review.",
+                                         "https://www.branxleycycles.com.my/about",
+                                         "Home",
+                                         "About Our Products",
+                                         "About",
+                                         "Shop",
+                                         "Contact",
+                                         "We make three-wheeled cargo bicycles for commercial and personal use. All our",
+                                         "bicycles are made by hand in our production facility in Kuala Lumpur with parts",
+                                         "made by local craftspeople. For more than 40 years, we have been building",
+                                         "high-quality, eco-friendly bicycles that are good for the health of both people and",
+                                         "the planet. We are proud of our products, and we invite our customers to take",
+                                         "photos of their Branxley bicycles in action and share the images via social media.",
+                                         "Update—30 August",
+                                         "We have experienced a dramatic surge in orders. Even with our staff working",
+                                         "Overtime to catch up, it may take longer than usual for customers to receive their",
+                                         "bicycles. Currently, we are expecting a delivery time Of IO to 12 weeks for all",
+                                         "bicycles ordered on or after August 15. We appreciate your understanding in this",
+                                         "matter.",
+                                         "https:hwww_consumerreviewsplus.com.my",
+                                         "Review of Branxley Cycles",
+                                         "I have been a cycling enthusiast most Of my life, Recently, I decided I needed a",
+                                         "bicycle to bring bulky items home from stores. I searched online and inquired at",
+                                         "local shops, but no one had quite what I wanted. After talking with a coworker, I",
+                                         "learned about Branxley Cycles. I contacted the company via e-mail. and all my",
+                                         "questions were answered promptly and thoroughly. I ordered a three-wheeled cargo",
+                                         "bicycle from them on August 20 that was delivered in only two weeks. Branxley",
+                                         "Cycles cargo bicycles have become very popular with area businesses; I see them",
+                                         "everywhere now, It is hard to believe the company can meet the demand, but they",
+                                         "manage to do it. I am very happy with my Branxley Cycles purchase, and I",
+                                         "recommend it to everybody that comments on it as I ride it around town.",
+                                         "—Jason Stewart, September 20",
+                                         "98",
+                                         "According to the Web page, what is true"
+                                     ],
                        "passage":  [
                                        "Văn bản 1: Trang web Branxley Cycles (https://www.branxleycycles.com.my/about)",
                                        "Giới thiệu sản phẩm: Công ty sản xuất xe đạp chở hàng ba bánh cho mục đích thương mại và cá nhân. Tất cả xe được làm thủ công tại cơ sở ở Kuala Lumpur với các bộ phận do thợ thủ công địa phương chế tạo. Hơn 40 năm qua, công ty luôn tạo ra những chiếc xe chất lượng cao, thân thiện với môi trường, đồng thời khuyến khích khách hàng chụp ảnh xe Branxley đang sử dụng và chia sẻ lên mạng xã hội.",
@@ -1169,6 +2046,13 @@
                        "questions":  [
                                          {
                                              "num":  "176",
+                                             "promptEn":  "about Branxley Cycles?",
+                                             "optionsEn":  [
+                                                               "(A) It is under new management.",
+                                                               "(B) It has just opened a showroom.",
+                                                               "(C) It makes its products with locally sourced parts.",
+                                                               "(D) It has won several awards for its products."
+                                                           ],
                                              "prompt":  "Theo trang web, điều gì đúng về Branxley Cycles?",
                                              "options":  [
                                                              "(A) Công ty đang có ban quản lý mới.",
@@ -1181,6 +2065,13 @@
                                          },
                                          {
                                              "num":  "177",
+                                             "promptEn":  "What does Branxley Cycles encourage its customers to do?",
+                                             "optionsEn":  [
+                                                               "(A) Participate in group rides",
+                                                               "(B) Post photos online",
+                                                               "(C) Visit a manufacturing facility",
+                                                               "(D) Attend a sales event"
+                                                           ],
                                              "prompt":  "Branxley Cycles khuyến khích khách hàng làm gì?",
                                              "options":  [
                                                              "(A) Tham gia các buổi đạp xe theo nhóm",
@@ -1193,6 +2084,13 @@
                                          },
                                          {
                                              "num":  "178",
+                                             "promptEn":  "According to the review, how did Mr. Stewart learn about Branxley Cycles?",
+                                             "optionsEn":  [
+                                                               "(A) By talking to a colleague at work",
+                                                               "(B) By visiting a local store",
+                                                               "(C) By searching online",
+                                                               "(D) By traveling around the country"
+                                                           ],
                                              "prompt":  "Theo bài đánh giá, ông Stewart biết đến Branxley Cycles bằng cách nào?",
                                              "options":  [
                                                              "(A) Bằng cách nói chuyện với một đồng nghiệp tại nơi làm việc",
@@ -1205,6 +2103,10 @@
                                          },
                                          {
                                              "num":  "179",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Có thể kết luận điều gì về người viết bài đánh giá?",
                                              "options":  [
                                                              "(A) Ông làm nghề giao hàng tại quê nhà.",
@@ -1217,6 +2119,17 @@
                                          },
                                          {
                                              "num":  "180",
+                                             "promptEn":  "What can be concluded about the",
+                                             "optionsEn":  [
+                                                               "(A) He works as a delivery person in his",
+                                                               "(B) He likes to build bicycles as a hobby.",
+                                                               "(C) He was given a personal tour of a bicycle factory.",
+                                                               "(D) He received his order sooner than he In the review, the word -meet\u0027 in paragraph 1 , line 8, is closest in meaning to",
+                                                               "(A) reach",
+                                                               "(B) satisfy",
+                                                               "(C) encounter",
+                                                               "(D) connect TEST 3 99"
+                                                           ],
                                              "prompt":  "Trong bài đánh giá, từ \u0027meet\u0027 ở đoạn 1, dòng 8 gần nghĩa nhất với từ nào?",
                                              "options":  [
                                                              "(A) reach (đạt tới)",
@@ -1233,6 +2146,45 @@
                        "id":  "181-185",
                        "part":  "7",
                        "header":  "Câu 181–185: Bài báo \u0026 Bài đánh giá du lịch — Edinburgh",
+                       "passageEn":  [
+                                         "Questions 181-185 refer to the following article and review.",
+                                         "EDINBURGH (2 July—Jackson Milne says",
+                                         "being part Of a family business feels good. He",
+                                         "jokes that he has a prime seat in his",
+                                         "Organisation—and, in a way, he does. The",
+                                         "century-old company Milne Associates",
+                                         "designs and supplies seats to theatres here in",
+                                         "Edinburgh as well as in London and New",
+                                         "York. It was founded by his great-grandfather",
+                                         "Angus Milne. Jackson Milne has worked in",
+                                         "every area Of the business, from the factory",
+                                         "floor to the executive suite. He became the",
+                                         "company\u0027s director of design last year.",
+                                         "\"Making these seats can be quite challenging.",
+                                         "especially ones for older buildings,\"",
+                                         "said",
+                                         "Mr. Milne. who designed the seats for the",
+                                         "135-year-old Wolff Theatre. That is where the",
+                                         "hit musical Skyscraping is now playing to",
+                                         "packed houses most nights.",
+                                         "• \u0027Our priority is creating pieces that are",
+                                         "functional and in harmony with their",
+                                         "surroundings,\" he said. \"We try to balance",
+                                         "aesthetics, practicality. and convenience.\"",
+                                         "City Travel Review: Plenty to See and Do in Edinburgh",
+                                         "I had a delightful day in Edinburgh last week. I hadn\u0027t been to the city in quite a",
+                                         "while—moræ than 25 years—and so much has changed! One day was not enough to",
+                                         "see everything, so I\u0027m already planning another trip for later in the summer.",
+                                         "My friend and I took the train there, and our first order of business was a guided",
+                                         "tour of Old Town. It was marvellous! We had lunch at the Red Rose Café, which I",
+                                         "highly recommend to anyone who appreciates delicious food at a reasonable price.",
+                                         "The day\u0027s highlight was attending a performance of Skyscraping. It was wonderful!",
+                                         "I enjoyed everything about it—the acting, the story, and the songs. The Wolff",
+                                         "Theatre is a lovely historical venue. After our long day around town, we were",
+                                         "grateful for the theatre\u0027s new, comfortable seating.",
+                                         "—Punam Nandi, 15 July",
+                                         "100"
+                                     ],
                        "passage":  [
                                        "Văn bản 1: Bài báo (Edinburgh, ngày 2 tháng Bảy) — Công ty Milne Associates",
                                        "Jackson Milne chia sẻ niềm vui khi làm việc trong doanh nghiệp gia đình. Công ty hơn 100 năm tuổi Milne Associates — do ông cố Angus Milne thành lập — chuyên thiết kế và cung cấp ghế cho các nhà hát tại Edinburgh, London và New York. Jackson đã làm qua mọi bộ phận từ xưởng sản xuất đến ban điều hành và trở thành Giám đốc Thiết kế từ năm ngoái.",
@@ -1244,6 +2196,13 @@
                        "questions":  [
                                          {
                                              "num":  "181",
+                                             "promptEn":  "What is the purpose of the article?",
+                                             "optionsEn":  [
+                                                               "(A) To report on the opening of a family- owned store",
+                                                               "(B) To profile a successful local business",
+                                                               "(C) To discuss changes in seating designs",
+                                                               "(D) TO promote a current theater production"
+                                                           ],
                                              "prompt":  "Mục đích của bài báo là gì?",
                                              "options":  [
                                                              "(A) Đưa tin về việc khai trương một cửa hàng gia đình",
@@ -1256,6 +2215,13 @@
                                          },
                                          {
                                              "num":  "182",
+                                             "promptEn":  "What is indicated in the article about Angus Milne?",
+                                             "optionsEn":  [
+                                                               "(A) He used to travel to New York every year.",
+                                                               "(B) He moved his firm from London to Edinburgh.",
+                                                               "(C) He created a company 100 years ago.",
+                                                               "(D) He wrote a popular musical."
+                                                           ],
                                              "prompt":  "Điều gì được nêu trong bài báo về ông Angus Milne?",
                                              "options":  [
                                                              "(A) Ông từng đi New York hằng năm.",
@@ -1268,6 +2234,13 @@
                                          },
                                          {
                                              "num":  "183",
+                                             "promptEn":  "What does Ms. Nandi mention in her review?",
+                                             "optionsEn":  [
+                                                               "(A) She went on a tour with her family in early July.",
+                                                               "(B) She wants to return to Edinburgh.",
+                                                               "(C) She has seen Skyscraping multiple times.",
+                                                               "(D) She used to live in Edinburgh\u0027s Old Town."
+                                                           ],
                                              "prompt":  "Cô Nandi đề cập điều gì trong bài đánh giá của mình?",
                                              "options":  [
                                                              "(A) Cô đi tham quan cùng gia đình vào đầu tháng Bảy.",
@@ -1280,6 +2253,13 @@
                                          },
                                          {
                                              "num":  "184",
+                                             "promptEn":  "In the review, the word \"appreciates\" in paragraph 2, line 3, is closest in meaning to",
+                                             "optionsEn":  [
+                                                               "(A) values",
+                                                               "(B) increases",
+                                                               "(C) comprehends",
+                                                               "(D) knows"
+                                                           ],
                                              "prompt":  "Trong bài đánh giá, từ \u0027appreciates\u0027 ở đoạn 2, dòng 3 gần nghĩa nhất với từ nào?",
                                              "options":  [
                                                              "(A) values (đánh giá cao/trân trọng)",
@@ -1292,6 +2272,13 @@
                                          },
                                          {
                                              "num":  "185",
+                                             "promptEn":  "What can be concluded about Ms. Nandi?",
+                                             "optionsEn":  [
+                                                               "(A) She was not looking forward to her trip to Edinburgh.",
+                                                               "(B) She thinks the Red Rose café is overpriced.",
+                                                               "(C) She frequently sees shows at the Wolff Theatre.",
+                                                               "(D) She had a good experience with a product from Milne Associates. GO ON ro THE NEXT PAGE TEST 3 101"
+                                                           ],
                                              "prompt":  "Có thể kết luận điều gì về cô Nandi?",
                                              "options":  [
                                                              "(A) Cô không mong đợi chuyến đi đến Edinburgh.",
@@ -1308,6 +2295,107 @@
                        "id":  "186-190",
                        "part":  "7",
                        "header":  "Câu 186–190: Trang web \u0026 Hai E-mail — Bảo tàng Lịch sử Tự nhiên Orvale",
+                       "passageEn":  [
+                                         "Questions 186-190 refer to the following Web page and e-mails.",
+                                         "https://www.orvalenaturalhistorymuseum.org/upcomingevents",
+                                         "Home",
+                                         "Exhibits",
+                                         "Upcoming Events",
+                                         "Contact Us",
+                                         "The Orvale Natural History Museum\u0027s monthly lecture series will continue on",
+                                         "October 18 with a lecture by resident archaeologist Dr. Maria Fiallo. The lecture,",
+                                         "titled \"Earthenware Relics from the Central Prairie,\" will take place at 7:00 P.M. in",
+                                         "the Chovey Community Room near the north entrance of the museum. Dr. Fiallo",
+                                         "will discuss last month\u0027s unearthing of several pottery pieces in the Central Prairie",
+                                         "region, marking the first find of its kind in this area. \u0027Surprisingly,\" said Dr. Fiallo,",
+                                         "•the site was literally stumbled upon by a farmer digging a well on his land.",
+                                         "Thankfully, he alerted our museum\u0027s research team as soon as he spotted the",
+                                         "pieces.\"",
+                                         "Audiences will get to see some of the earthenware up close at the event, as well",
+                                         "as other types Of everyday objects. However, many Of the pieces will be shown in",
+                                         "photographs, as they are too delicate to be moved around. Dr. Fiallo says she is",
+                                         "looking forward to sharing this latest discovery. \"The findings give us a glimpse into",
+                                         "how people went about their daily lives over 800 years ago,\" she said.",
+                                         "The lecture is free and open to the public.",
+                                         "From",
+                                         "Date:",
+                                         "Subject:",
+                                         "•Mail Messa e",
+                                         "Richard Choi",
+                                         "Deborah Voll",
+                                         "October II",
+                                         "Lecture series",
+                                         "Hi, Richard,",
+                                         "I was just contacted by Professor Allen Whitford from Orvale University\u0027s archaeology",
+                                         "department. He would like to bring two of his classes to Dr. Fiallo•s lecture on",
+                                         "October 18. Both classes are studying how to identify and analyze historical artifacts, so",
+                                         "he was very happy with the topic of our lecture this month. What\u0027s more. Professor",
+                                         "Whitford is a former research colleague of Dr. Fiallo. I am inclined to indicate my",
+                                         "support, but I just want to make sure we can accommodate the approximately 30",
+                                         "students he is planning to bring—in addition, of course, to members of the public who",
+                                         "want to attend.",
+                                         "We will need more than 75 seats, so let\u0027s discuss moving the lecture to another location",
+                                         "in the museum. There are a couple of alternative spaces, right? I would like to reply to",
+                                         "Professor Whitford as soon as possible.",
+                                         "Thanks!",
+                                         "Deb",
+                                         "102",
+                                         "From:",
+                                         "Subject:",
+                                         "*E-mail*",
+                                         "Maria Fiallo \u0027museum.or",
+                                         "Allen Whitford Ledu\u003e",
+                                         "October 19",
+                                         "Lecture",
+                                         "Dear Dr. Fiallo.",
+                                         "Thanks so much for your informative lecture yesterday evening. My students were",
+                                         "thrilled to see some of the pottery up close on the display table. They were eslx•cially",
+                                         "impressed by the stone tools included among the items. That these artifacts were so",
+                                         "close by all this time was truly amazing for my students to contemplate. I am so glad",
+                                         "the pieces are safe at the Orvale Natural History Museum. which I know to be a good",
+                                         "steward of such treasures.",
+                                         "I hope you will consider my invitation to collaborate with my team and me here at",
+                                         "Orvale University on some exciting research projects we have planned. Let me know if",
+                                         "you are interested. and I will forward the details.",
+                                         "186.",
+                                         "187.",
+                                         "188.",
+                                         "Sincerely,",
+                                         "Allen Whitford",
+                                         "According to the Web page, who made a",
+                                         "recent discovery?",
+                                         "(A) A farmer",
+                                         "(B) An archaeologist",
+                                         "(C) A historian",
+                                         "Why are objects unavailable to see in",
+                                         "person during a lecture?",
+                                         "(A) They are being cleaned.",
+                                         "(B) They are too fragile.",
+                                         "(C) They are too large.",
+                                         "(D) They are at a different locatbn.",
+                                         "What is suggested about the Chovey",
+                                         "Community Room?",
+                                         "(A) It opens daily at 7:00 P.M.",
+                                         "(B) It requires a special pass to enter.",
+                                         "(C) It seats no more than 75 people.",
+                                         "(D) It is near the museum\u0027s south entrance.",
+                                         "189.",
+                                         "According to the second e-mail. what does",
+                                         "Professor Whitford want Dr. Fiallo to do?",
+                                         "(A) Set up a meeting with him at the",
+                                         "museum",
+                                         "(B) Bring some artifacts to his classroom",
+                                         "(C) Repeat her lecture at a university",
+                                         "(D) Collaborate on research projects",
+                                         "190. What is suggested about the tools that",
+                                         "Professor Whitford\u0027s students looked at?",
+                                         "(A) They will be donated to the university",
+                                         "for research purposes.",
+                                         "(B) They were under glass in a display",
+                                         "(C) They are more than 800 years old.",
+                                         "(D) They are still in use.",
+                                         "TEST 3 103"
+                                     ],
                        "passage":  [
                                        "Văn bản 1: Trang web Sự kiện sắp tới (orvalenaturalhistorymuseum.org/upcomingevents)",
                                        "Chuỗi bài giảng hằng tháng của Bảo tàng Lịch sử Tự nhiên Orvale sẽ tiếp tục vào ngày 18 tháng Mười lúc 7:00 tối tại Phòng Cộng đồng Chovey (gần lối vào phía bắc), với diễn giả là nhà khảo cổ học nội bộ Tiến sĩ Maria Fiallo.",
@@ -1322,6 +2410,10 @@
                        "questions":  [
                                          {
                                              "num":  "186",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Theo trang web, ai là người đã có phát hiện gần đây?",
                                              "options":  [
                                                              "(A) Một người nông dân",
@@ -1334,6 +2426,10 @@
                                          },
                                          {
                                              "num":  "187",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Tại sao một số hiện vật không thể xem trực tiếp trong buổi giảng?",
                                              "options":  [
                                                              "(A) Chúng đang được làm sạch.",
@@ -1346,6 +2442,10 @@
                                          },
                                          {
                                              "num":  "188",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Điều gì được gợi ý về Phòng Cộng đồng Chovey?",
                                              "options":  [
                                                              "(A) Phòng mở cửa hằng ngày lúc 7:00 tối.",
@@ -1358,6 +2458,10 @@
                                          },
                                          {
                                              "num":  "189",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Theo e-mail thứ hai, Giáo sư Whitford muốn Tiến sĩ Fiallo làm gì?",
                                              "options":  [
                                                              "(A) Sắp xếp cuộc gặp với ông tại bảo tàng",
@@ -1370,6 +2474,10 @@
                                          },
                                          {
                                              "num":  "190",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Điều gì được gợi ý về các công cụ mà sinh viên của Giáo sư Whitford đã xem?",
                                              "options":  [
                                                              "(A) Chúng sẽ được tặng cho trường đại học để nghiên cứu.",
@@ -1386,6 +2494,130 @@
                        "id":  "191-195",
                        "part":  "7",
                        "header":  "Câu 191–195: Lịch làm việc \u0026 Hai E-mail — Sarah Moreland \u0026 Cindy Weaver",
+                       "passageEn":  [
+                                         "Questions 191-195 refer to the following calendar and e-mails.",
+                                         "9:00",
+                                         "10:00RM.",
+                                         "12:00 P.M.",
+                                         "1:00 P.M.",
+                                         "2:00 PW",
+                                         "3:00 PW",
+                                         "From:",
+                                         "Subject:",
+                                         "Monday",
+                                         "7",
+                                         "Out of office",
+                                         "(traveling",
+                                         "from",
+                                         "eyewear",
+                                         "seminar",
+                                         "in Boston)",
+                                         "Tuesday",
+                                         "8",
+                                         "Budget",
+                                         "meeting",
+                                         "Applicant",
+                                         "interviews",
+                                         "JUNE",
+                                         "Wed nesday",
+                                         "9",
+                                         "Data security",
+                                         "training",
+                                         "E-mail review",
+                                         "and cleanup",
+                                         "Human resources",
+                                         "meeting",
+                                         "•E-mail*",
+                                         "Thursday",
+                                         "10",
+                                         "Out of office",
+                                         "(personal",
+                                         "appointments)",
+                                         "Sales review",
+                                         "meeting",
+                                         "Friday",
+                                         "11",
+                                         "Weekly planning",
+                                         "and review",
+                                         "Technology",
+                                         "updates",
+                                         "Cind • Weaver",
+                                         "Sarah Moreland",
+                                         "June 7. 6:31 A.M.",
+                                         "Dela •ed return",
+                                         "Hi, Cindy,",
+                                         "My return night has just been canceled. and the next available one is tomorrow",
+                                         "morning. I expect to return to the office just in time for the data security training. but I",
+                                         "need your help rearranging my calendar.",
+                                         "• The budget meeting needs to occur this week. so please contact the team to schedule",
+                                         "another time. You can use my Friday morning planning time but not my personal time",
+                                         "on Thursday morning.",
+                                         "• I\u0027d like to interview our selected applicants later this week. maybe on Friday afternoon",
+                                         "if the candidates are amenable; please call them to check. In connection with this. I",
+                                         "need to meet with human resources staff only after all the interviews are done; please",
+                                         "reschedule that meeting to sometime early next week.",
+                                         "• I have some important news for the marketing team about new eyewear promoted at",
+                                         "the seminar. Could you see if they can meet on Wednesday afternoon?",
+                                         "Many thanks.",
+                                         "Sarah Moreland",
+                                         "104",
+                                         "From:",
+                                         "Date:",
+                                         "Subject:",
+                                         "*E-mail*",
+                                         "Sarah Moreland",
+                                         "Cind Weaver",
+                                         "June 7, 2:31 P.M.",
+                                         "Re: Dela ed return",
+                                         "Good afternoon, Ms. Moreland,",
+                                         "I have been working on your calendar per your request. I have rescheduled your budget",
+                                         "meeting for 10:00 A.M. on Friday. Eric Kim says that he has no critical new information",
+                                         "to share with you at his 2:00 EM. meeting with you on Friday, so I can postpone that.",
+                                         "Fortunately, all job candidates have agreed 10 have their interviews on Friday afternoon,",
+                                         "and I have moved your human resources meeting to 9:00 A.M. next Monday,",
+                                         "I have been unable to get through to every marketing team member to set up a meeting",
+                                         "to discuss the new eyewear. I will keep trying.",
+                                         "191.",
+                                         "192.",
+                                         "193.",
+                                         "Best regards,",
+                                         "Cindy",
+                                         "When will Ms. Moreland return to the",
+                                         "Office?",
+                                         "(A) On Tuesday",
+                                         "(B) On Wednesday",
+                                         "(C) on Thursday",
+                                         "(D) on Friday",
+                                         "Who most likely is Ms. Weaver?",
+                                         "(A) A travel agent",
+                                         "(B) An eyewear salesperson",
+                                         "(C) An accountant",
+                                         "(D) An executive assistant",
+                                         "According to the first e-mail, what will likely",
+                                         "be discussed during the human resources",
+                                         "meeting?",
+                                         "(A) The results of some interviews",
+                                         "(B) Revisions to a budget",
+                                         "(C) The need for new scheduling software",
+                                         "(D) New eyewear models",
+                                         "194.",
+                                         "195.",
+                                         "What is the subject of Ms. Moreland\u0027s",
+                                         "meeting with Mr. Kim?",
+                                         "(A) Human resources policies",
+                                         "(g) Technology updates",
+                                         "(C) Weekly planning",
+                                         "(D) Marketing strategies",
+                                         "What does Ms. Weaver indicate she will",
+                                         "do?",
+                                         "(A) Reserve an additional night at a hotel",
+                                         "(B) Attempt to contact some marketing",
+                                         "team members",
+                                         "(C) Place a new eyewear order",
+                                         "(D) Check that Ms. Moreland\u0027s offce has",
+                                         "been cleaned",
+                                         "TEST3 105"
+                                     ],
                        "passage":  [
                                        "Văn bản 1: Lịch tuần tháng Sáu (Thứ Hai 7/6 – Thứ Sáu 11/6)",
                                        "Thứ Hai 7/6: Cả ngày ngoài văn phòng (di chuyển từ hội thảo kính mắt ở Boston).",
@@ -1403,6 +2635,10 @@
                        "questions":  [
                                          {
                                              "num":  "191",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Khi nào bà Moreland sẽ quay trở lại văn phòng?",
                                              "options":  [
                                                              "(A) Vào thứ Ba",
@@ -1415,6 +2651,10 @@
                                          },
                                          {
                                              "num":  "192",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Cô Weaver nhiều khả năng làm nghề gì?",
                                              "options":  [
                                                              "(A) Nhân viên đại lý du lịch",
@@ -1427,6 +2667,10 @@
                                          },
                                          {
                                              "num":  "193",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Theo e-mail đầu tiên, nội dung nào nhiều khả năng sẽ được thảo luận trong cuộc họp nhân sự?",
                                              "options":  [
                                                              "(A) Kết quả của các buổi phỏng vấn",
@@ -1439,6 +2683,10 @@
                                          },
                                          {
                                              "num":  "194",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Chủ đề cuộc họp giữa bà Moreland và ông Kim là gì?",
                                              "options":  [
                                                              "(A) Chính sách nhân sự",
@@ -1451,6 +2699,10 @@
                                          },
                                          {
                                              "num":  "195",
+                                             "promptEn":  "",
+                                             "optionsEn":  {
+
+                                                           },
                                              "prompt":  "Cô Weaver cho biết cô sẽ làm gì?",
                                              "options":  [
                                                              "(A) Đặt thêm một đêm khách sạn",
@@ -1467,6 +2719,63 @@
                        "id":  "196-200",
                        "part":  "7",
                        "header":  "Câu 196–200: Hai Trang web \u0026 E-mail — Music Link Plus / Dàn hợp xướng Gradey City",
+                       "passageEn":  [
+                                         "Questions 196-200 refer to the following Web pages and e-mail.",
+                                         "https://www_musiclinkplus.ie/home",
+                                         "Job Listings",
+                                         "Musician Profiles",
+                                         "Resources",
+                                         "Music Link Plus (MLP) supports job seekers and recruiters in the music industry.",
+                                         "For Job Seekers: Start by creating a free MLP profile. You will then receive full",
+                                         "access to employment Opportunities on our Job Listings page. Our Resources page",
+                                         "provides sheet music and singers\u0027 recordings to help you prepare for an audition.",
+                                         "The page also features complete instructions on how to Create and upload a video",
+                                         "recording to our Web site if a recruiter requests a video sample from you.",
+                                         "For Recruiters: Begin by opening an account by paying an initial fee Of €300,",
+                                         "after which you will be charged €150 annually. Your account entitles you to list",
+                                         "unlimited job postings. You will also be able to select the pieces you want your",
+                                         "candidates to perform from a wide menu that we provide. Candidates will be able",
+                                         "to upload their audition videos right on this Web site.",
+                                         "From:",
+                                         "Date:",
+                                         "Subject:",
+                                         "Janice Trapani. Choir Director",
+                                         "Kevin Ellis. General Manager",
+                                         "7 July",
+                                         "Planning for autumn",
+                                         "Hello, Janice.",
+                                         "I need to update you on a couple of issues affecting our autumn schedule.",
+                                         "• The arts commission has asked Our Gradey City Choir to debut a special piece Of",
+                                         "music in November. the Oratorio By the Meadow by Gradey City•s own Jeffrey Stolartz.",
+                                         "It is such an honour to be selected to perform this composition! This addition to our",
+                                         "schedule completes our autumn lineup.",
+                                         "• Unfortunately. I learned late last week that two singers need to be replaced before",
+                                         "rehearsals begin in August. Since we are already one week into July. I opened an",
+                                         "account with Music Link Plus (MLP) this morning to expedite our search. Tomorrow. I",
+                                         "plan to post our positions on their Job Listings page. Using this Web site Will allow us",
+                                         "to reach countless B\u0027tential applicants. Additionally. MLP gives us the option of having",
+                                         "candidates audition by providing video recordings. Given our time constraints. we",
+                                         "should consider having auditions done this way. However. if you feel that in-person",
+                                         "auditions are necessary. please let me know by the end of the day tcxlay.",
+                                         "Kevin",
+                                         "106",
+                                         "https://www.musiclinkplus.ie/joblistings",
+                                         "Home",
+                                         "Job Listings",
+                                         "Musician Profiles",
+                                         "Resources",
+                                         "Vocalist positions (Gradey City Choir)",
+                                         "posted on: 8 July",
+                                         "Application deadline: 21 July",
+                                         "Gradey City Choir seeks two singers for its autumn season: an alto and a tenor.",
+                                         "Successful candidates will join our dynamic choir under the direction Of Janice",
+                                         "Trapani and will be expected to report to Neufried Auditorium on 11 August for",
+                                         "autumn performance rehearsals.",
+                                         "Applicants must supply an audition video. Simply follow the instructions on the",
+                                         "Resources page. We have selected a portion from Franka Berman\u0027s Still Waters",
+                                         "Cantata for candidates to sing. Hiring decision notifications will be sent to your",
+                                         "personal e-mail address on 4 August."
+                                     ],
                        "passage":  [
                                        "Văn bản 1: Trang chủ Music Link Plus (musiclinkplus.ie/home)",
                                        "Music Link Plus (MLP) kết nối người tìm việc và nhà tuyển dụng trong ngành âm nhạc.",
@@ -1483,6 +2792,13 @@
                        "questions":  [
                                          {
                                              "num":  "196",
+                                             "promptEn":  "What is indicated about Mr. StolartzO",
+                                             "optionsEn":  [
+                                                               "(A) He is originally from Gradey City.",
+                                                               "(B) He will lead choir performances.",
+                                                               "(C) He used to sing in the Gradey City",
+                                                               "(D) He is a former choir director."
+                                                           ],
                                              "prompt":  "Điều gì được chỉ ra về ông Stolartz?",
                                              "options":  [
                                                              "(A) Ông xuất thân từ Gradey City.",
@@ -1495,6 +2811,13 @@
                                          },
                                          {
                                              "num":  "197",
+                                             "promptEn":  "According to the e-mail, what is Mr. Ellis concemed about?",
+                                             "optionsEn":  [
+                                                               "(A) Promoting autumn performances",
+                                                               "(B) Hiring singers at short notice",
+                                                               "(C) Learning parts of By the Meadow",
+                                                               "(D) Training a new choir director"
+                                                           ],
                                              "prompt":  "Theo e-mail, ông Ellis đang lo lắng về điều gì?",
                                              "options":  [
                                                              "(A) Quảng bá các buổi biểu diễn mùa thu",
@@ -1507,6 +2830,13 @@
                                          },
                                          {
                                              "num":  "198",
+                                             "promptEn":  "What is one thing Mr. Ellis did on July 7 ?",
+                                             "optionsEn":  [
+                                                               "(A) He asked MLP for a discount.",
+                                                               "(B) He scheduled two auditions.",
+                                                               "(C) He paid MLP a €300 tee.",
+                                                               "(D) He contacted Mr. Stolartz."
+                                                           ],
                                              "prompt":  "Một việc ông Ellis đã làm vào ngày 7 tháng Bảy là gì?",
                                              "options":  [
                                                              "(A) Ông xin giảm giá từ MLP.",
@@ -1519,6 +2849,13 @@
                                          },
                                          {
                                              "num":  "199",
+                                             "promptEn":  "When do practice sessions for the autumn performances begin?",
+                                             "optionsEn":  [
+                                                               "(A) on July 8",
+                                                               "(B) on July 21",
+                                                               "(C) On August 4",
+                                                               "(D) on August 11"
+                                                           ],
                                              "prompt":  "Khi nào các buổi tập luyện cho buổi biểu diễn mùa thu bắt đầu?",
                                              "options":  [
                                                              "(A) Vào ngày 8 tháng Bảy",
@@ -1531,6 +2868,13 @@
                                          },
                                          {
                                              "num":  "200",
+                                             "promptEn":  "What do applicants need to do to audition for the Gradey City Choir?",
+                                             "optionsEn":  [
+                                                               "(A) Sing a musical selection with a member of the Gradey City Choir",
+                                                               "(B) Request an interview appointment",
+                                                               "(C) Choose a piece of music they would like to perform",
+                                                               "(D) Visit the Resources page to upload a video recording Stop! This is the end of the test. If you finish before time is called, you may go back to parts 5, 6, and 7 and check your work. TEST 3 107"
+                                                           ],
                                              "prompt":  "Ứng viên cần làm gì để thử giọng cho Dàn hợp xướng Gradey City?",
                                              "options":  [
                                                              "(A) Hát một đoạn nhạc cùng một thành viên của dàn hợp xướng",
