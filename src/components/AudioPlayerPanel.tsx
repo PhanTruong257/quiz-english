@@ -73,7 +73,7 @@ export default function AudioPlayerPanel() {
   const [showPanel, setShowPanel] = useState<boolean>(true);
   const [panelTab, setPanelTab] = useState<"script" | "pdf">("script");
   const [showScriptText, setShowScriptText] = useState<boolean>(false);
-  const [showVi, setShowVi] = useState<boolean>(true);
+  const [showVi, setShowVi] = useState<boolean>(false);
   const [showAnswers, setShowAnswers] = useState<boolean>(false);
   const [pdfType, setPdfType] = useState<"transcript_vi" | "listening">("transcript_vi");
   const [transcripts, setTranscripts] = useState<Record<string, TrackTranscript>>({});
@@ -204,6 +204,7 @@ export default function AudioPlayerPanel() {
   const handleSelectTrack = (track: string) => {
     setCurrentTrack(track);
     setShowScriptText(false);
+    setShowVi(false);
     setShowAnswers(false);
     setIsPlaying(true);
     setTimeout(() => {
@@ -292,6 +293,7 @@ export default function AudioPlayerPanel() {
               onChange={(e) => {
                 setSelectedTest(e.target.value);
                 setShowScriptText(false);
+                setShowVi(false);
                 setShowAnswers(false);
                 setIsPlaying(false);
               }}
